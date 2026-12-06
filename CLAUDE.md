@@ -2,6 +2,15 @@
 
 Rules the channel owner has set. Follow them for every video.
 
+## ⚡ Standard workflow (do every time, automatically, without asking)
+1. Pick 5 accurate tips for the topic → write a 7-line narration script (intro, 5 tips, outro; ≤ 29 s spoken).
+2. `tools/make_voice.py` (AI male voice am_michael, speed 1.25) → `tools/make_short.py` (30 s, 1080×1920, voice + quiet music) → `tools/make_thumb_v.py` (vertical thumbnail). Check frames before publishing.
+3. Commit the MP4, thumbnail and details to `shorts/<date>-<topic>/` and push.
+4. **YouTube via Zapier:** upload Public (title, description, tags, category 28, not for kids) → set vertical thumbnail → add to matching playlist(s).
+5. **TikTok via Buffer:** `create_post` shareNow to @nexoratechx0 with caption + hashtags, AI-generated label on.
+6. Update the "Published so far" table in this file, commit and push.
+7. Report links to the owner. One new thread/session per new task.
+
 ## Video rules
 1. **Length: 30 seconds.** Format: vertical 1080×1920 (Reels / YouTube Shorts).
 2. **A narrated voice is required.** The voiceover must explain each step from start to finish. Music alone is not enough; keep it low under the voice.
