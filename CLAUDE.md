@@ -21,3 +21,12 @@ Rules the channel owner has set. Follow them for every video.
 |---|---|---|
 | 2026-12-06 | 5 Windows Shortcuts You're NOT Using 🔥 #shorts | https://youtube.com/shorts/litElF68U0M |
 | 2026-12-06 | 5 Excel Tricks That Save You HOURS ⚡ #shorts | https://youtube.com/shorts/zZCZxyzewxQ |
+| 2026-12-06 | 5 Chrome Shortcuts You NEED to Know 🚀 #shorts | https://youtube.com/shorts/qJjDWTJVSCY |
+
+## Thumbnails waiting to be set (after channel verification)
+- Windows: `shorts/2026-12-06-windows-shortcuts/nexoratechx_thumbnail.jpg` → video `litElF68U0M`
+- Excel: `shorts/2026-12-06-excel-tricks/nexoratechx_excel_thumbnail.jpg` → video `zZCZxyzewxQ`
+- Chrome: `shorts/2026-12-06-chrome-shortcuts/nexoratechx_chrome_thumbnail.jpg` → video `qJjDWTJVSCY`
+
+## Tools
+See `tools/README.md` — config-driven voice, video and thumbnail generators.
