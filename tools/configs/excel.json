@@ -90,7 +90,12 @@
     "Alt + =",
     72
    ]
+  ],
+  "v_keys": [
+   "Ctrl + E",
+   "Alt + ="
   ]
  },
- "thumb_out": "/home/user/nexoratechx_excel_thumbnail.jpg"
+ "thumb_out": "/home/user/nexoratechx_excel_thumbnail.jpg",
+ "thumb_v_out": "/home/user/nexoratechx_excel_thumbnail_vertical.jpg"
 }

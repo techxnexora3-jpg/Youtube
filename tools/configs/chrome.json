@@ -1,13 +1,49 @@
 {
- "accent": [66, 160, 255], "accent2": [251, 188, 5],
- "intro": ["5 CHROME", "SHORTCUTS", "that make you a pro"],
- "outro": ["Which one", "was new to you?"],
+ "accent": [
+  66,
+  160,
+  255
+ ],
+ "accent2": [
+  251,
+  188,
+  5
+ ],
+ "intro": [
+  "5 CHROME",
+  "SHORTCUTS",
+  "that make you a pro"
+ ],
+ "outro": [
+  "Which one",
+  "was new to you?"
+ ],
  "tips": [
-  ["Ctrl + L", "Jump to Address Bar", "Start a new search instantly"],
-  ["Ctrl + Shift + N", "Incognito Window", "Browse privately in one tap"],
-  ["Ctrl + 1-8", "Jump to Any Tab", "Go straight to tab 1 through 8"],
-  ["Ctrl + Shift + Del", "Clear Browsing Data", "History, cookies & cache, fast"],
-  ["Ctrl + Shift + B", "Bookmarks Bar", "Show or hide it instantly"]
+  [
+   "Ctrl + L",
+   "Jump to Address Bar",
+   "Start a new search instantly"
+  ],
+  [
+   "Ctrl + Shift + N",
+   "Incognito Window",
+   "Browse privately in one tap"
+  ],
+  [
+   "Ctrl + 1-8",
+   "Jump to Any Tab",
+   "Go straight to tab 1 through 8"
+  ],
+  [
+   "Ctrl + Shift + Del",
+   "Clear Browsing Data",
+   "History, cookies & cache, fast"
+  ],
+  [
+   "Ctrl + Shift + B",
+   "Bookmarks Bar",
+   "Show or hide it instantly"
+  ]
  ],
  "lines": [
   "Five Chrome shortcuts that make you a browser pro. Let's go!",
@@ -18,10 +54,48 @@
   "Five. Control, Shift, B shows or hides your bookmarks bar.",
   "Which shortcut was new to you? Comment below, and subscribe to Nexora Tech X!"
  ],
- "thumb": {"line1": "5 CHROME", "line2": "SHORTCUTS", "badge": "YOU NEED TO KNOW",
-  "keys": [[800,120,230,"Ctrl",80],[1050,150,0,"+",0],[1110,120,140,"L",80],[840,360,400,"Ctrl+Shift+N",52]]},
+ "thumb": {
+  "line1": "5 CHROME",
+  "line2": "SHORTCUTS",
+  "badge": "YOU NEED TO KNOW",
+  "keys": [
+   [
+    800,
+    120,
+    230,
+    "Ctrl",
+    80
+   ],
+   [
+    1050,
+    150,
+    0,
+    "+",
+    0
+   ],
+   [
+    1110,
+    120,
+    140,
+    "L",
+    80
+   ],
+   [
+    840,
+    360,
+    400,
+    "Ctrl+Shift+N",
+    52
+   ]
+  ],
+  "v_keys": [
+   "Ctrl + L",
+   "Ctrl + Shift + N"
+  ]
+ },
  "vo_dir": "/tmp/claude-0/s/138717735210/chrome/vo",
  "work_dir": "/tmp/claude-0/s/138717735210/chrome",
  "out": "/home/user/nexoratechx_chrome_short.mp4",
- "thumb_out": "/home/user/nexoratechx_chrome_thumbnail.jpg"
+ "thumb_out": "/home/user/nexoratechx_chrome_thumbnail.jpg",
+ "thumb_v_out": "/home/user/nexoratechx_chrome_thumbnail_vertical.jpg"
 }

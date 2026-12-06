@@ -1,0 +1,22 @@
+{
+ "accent": [
+  0,
+  229,
+  255
+ ],
+ "accent2": [
+  255,
+  46,
+  160
+ ],
+ "thumb": {
+  "line1": "5 WINDOWS",
+  "line2": "SHORTCUTS",
+  "badge": "YOU'RE NOT USING",
+  "v_keys": [
+   "Win + V",
+   "Win + Shift + S"
+  ]
+ },
+ "thumb_v_out": "/home/user/nexoratechx_windows_thumbnail_vertical.jpg"
+}

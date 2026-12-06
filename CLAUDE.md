@@ -14,7 +14,7 @@ Rules the channel owner has set. Follow them for every video.
 7. **Visibility: Public**, notify subscribers, not made for kids, category Science & Technology (28), language English.
 8. **Do not use Google Drive.**
 9. **Hosting route:** commit the files to `shorts/<date>-<topic>/` in this repo (public), then give Zapier YouTube "Upload Video" the raw.githubusercontent.com link.
-10. **Thumbnails:** channel is verified (2026-12-06). After uploading, set the thumbnail with Zapier YouTube "Update Video Thumbnail" (raw.githubusercontent.com link). Keep it as a separate step, not in the upload call.
+10. **Thumbnails:** channel is verified (2026-12-06). Shorts thumbnails must be **vertical 1080×1920** (`tools/make_thumb_v.py`); 16:9 thumbnails get cropped in Shorts. After uploading, set the thumbnail with Zapier YouTube "Update Video Thumbnail" (raw.githubusercontent.com link). Keep it as a separate step, not in the upload call.
 11. **Playlists:** every new video is added to its matching playlist(s) below right after upload.
 12. **One thread per task:** each new task (a new video, playlist work, etc.) gets its own new Claude session/thread. Make a new session using this repo.
 
