@@ -28,20 +28,19 @@ Rules the channel owner has set. Follow them for every video.
 12. **One thread per task:** each new task (a new video, playlist work, etc.) gets its own new Claude session/thread. Make a new session using this repo.
 13. **Work automatically — do not ask for confirmation.** Pick the topic details, script, design, title and playlist yourself and publish Public, following these rules. Only stop if something is truly blocked.
 14. **Platforms:** **YouTube → Zapier** (YouTube actions). **TikTok → Buffer connector** (Buffer MCP `https://mcp.buffer.com/mcp`, added at claude.ai/customize/connectors) — not Zapier. Post every video to both, TikTok using the same raw.githubusercontent.com MP4 link and a short caption with hashtags.
+15. **Posting times ("viral time"):** schedule, don't dump. **2 videos per day** on TikTok and YouTube, at **4:00 PM and 8:00 PM Asia/Riyadh** (13:00 and 17:00 UTC), weekdays first. Based on research: Shorts/TikTok peak on weekday evenings; post 1–2 h before the peak. Re-check YouTube Analytics once the channel has data and adjust.
+16. **Batch size:** when asked for a batch, make 2 videos per playlist. Buffer free plan allows max 10 scheduled posts at a time.
 
 ## TikTok (Buffer)
 Organization "My organization" `6b15264df4c7640bdcd191eb` · TikTok channel **@nexoratechx0** `6b15309b5ead0a865d2ff3e8`. Use `create_post` with mode `shareNow`, schedulingType `automatic`, video asset = raw.githubusercontent.com MP4, `metadata.tiktok.isAiGenerated: true` (AI voice). Free plan: 3 channels, 10 scheduled posts.
 
-## Playlists (all Public)
+## Playlists (all Public) — owner has 5
 | Playlist | ID |
 |---|---|
 | 💻 Computer Tips & Tricks \| Shortcuts, Hacks & Hidden Features | PLAeqGajIjBrA |
 | 📊 Microsoft Excel Tutorials \| Formulas, Shortcuts & Tricks | PLeoZ6PU0o1iE |
 | 📝 Microsoft Word & PowerPoint \| Tips, Tricks & Tutorials | PLFb9ZULlSg2g |
-| 🤖 AI Tools & ChatGPT Tutorials \| Prompts, Tips & Productivity | PLVYURdYL4Ndw |
-| ⚙️ Software Tips & Installation Guides \| Step-by-Step | PLFjdUhar0ZWk |
 | 🖥️ Windows Tips & Tricks \| Windows 10 & 11 Shortcuts | PLRvjyjR2nRFo |
-| 🎨 Graphic Design & Canva Tutorials \| Easy Designs for Beginners | PLdIP06OrmqXI |
 | 🌐 Internet Tips & Digital Skills \| Browser, Google & Online Tricks | PLDD9JdHkwvtw |
 
 Add a video: YouTube API `POST playlistItems?part=snippet` with `{"snippet":{"playlistId":ID,"resourceId":{"kind":"youtube#video","videoId":VID}}}` (Zapier YouTube API request).
