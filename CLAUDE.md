@@ -20,6 +20,9 @@ Rules the channel owner has set. Follow them for every video.
 13. **Work automatically — do not ask for confirmation.** Pick the topic details, script, design, title and playlist yourself and publish Public, following these rules. Only stop if something is truly blocked.
 14. **Platforms:** **YouTube → Zapier** (YouTube actions). **TikTok → Buffer connector** (Buffer MCP `https://mcp.buffer.com/mcp`, added at claude.ai/customize/connectors) — not Zapier. Post every video to both, TikTok using the same raw.githubusercontent.com MP4 link and a short caption with hashtags.
 
+## TikTok (Buffer)
+Organization "My organization" `6b15264df4c7640bdcd191eb` · TikTok channel **@nexoratechx0** `6b15309b5ead0a865d2ff3e8`. Use `create_post` with mode `shareNow`, schedulingType `automatic`, video asset = raw.githubusercontent.com MP4, `metadata.tiktok.isAiGenerated: true` (AI voice). Free plan: 3 channels, 10 scheduled posts.
+
 ## Playlists (all Public)
 | Playlist | ID |
 |---|---|
@@ -35,11 +38,11 @@ Rules the channel owner has set. Follow them for every video.
 Add a video: YouTube API `POST playlistItems?part=snippet` with `{"snippet":{"playlistId":ID,"resourceId":{"kind":"youtube#video","videoId":VID}}}` (Zapier YouTube API request).
 
 ## Published so far
-| Date | Title | Link | Playlists |
-|---|---|---|---|
-| 2026-12-06 | 5 Windows Shortcuts You're NOT Using 🔥 #shorts | https://youtube.com/shorts/litElF68U0M | Windows, Computer |
-| 2026-12-06 | 5 Excel Tricks That Save You HOURS ⚡ #shorts | https://youtube.com/shorts/zZCZxyzewxQ | Excel |
-| 2026-12-06 | 5 Chrome Shortcuts You NEED to Know 🚀 #shorts | https://youtube.com/shorts/qJjDWTJVSCY | Internet, Computer |
+| Date | Title | YouTube | Playlists | TikTok |
+|---|---|---|---|---|
+| 2026-12-06 | 5 Windows Shortcuts You're NOT Using 🔥 #shorts | https://youtube.com/shorts/litElF68U0M | Windows, Computer | ✅ |
+| 2026-12-06 | 5 Excel Tricks That Save You HOURS ⚡ #shorts | https://youtube.com/shorts/zZCZxyzewxQ | Excel | ✅ |
+| 2026-12-06 | 5 Chrome Shortcuts You NEED to Know 🚀 #shorts | https://youtube.com/shorts/qJjDWTJVSCY | Internet, Computer | ✅ |
 
 ## Tools
 See `tools/README.md` — config-driven voice, video and thumbnail generators.
