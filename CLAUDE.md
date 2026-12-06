@@ -14,8 +14,7 @@ Rules the channel owner has set. Follow them for every video.
 7. **Visibility: Public**, notify subscribers, not made for kids, category Science & Technology (28), language English.
 8. **Do not use Google Drive.**
 9. **Hosting route:** commit the files to `shorts/<date>-<topic>/` in this repo (public), then give Zapier YouTube "Upload Video" the raw.githubusercontent.com link.
-10. **Custom thumbnails are blocked** until the channel is verified at youtube.com/verify. Until then, upload without one (a thumbnail in the call makes the upload stop partway, and the tags are lost).
-
+10. **Thumbnails:** channel is verified (2026-12-06). After uploading, set the thumbnail with Zapier YouTube "Update Video Thumbnail" (raw.githubusercontent.com link). Keep it as a separate step, not in the upload call.
 11. **Playlists:** every new video is added to its matching playlist(s) below right after upload.
 12. **One thread per task:** each new task (a new video, playlist work, etc.) gets its own new Claude session/thread. Make a new session using this repo.
 
@@ -39,11 +38,6 @@ Add a video: YouTube API `POST playlistItems?part=snippet` with `{"snippet":{"pl
 | 2026-12-06 | 5 Windows Shortcuts You're NOT Using 🔥 #shorts | https://youtube.com/shorts/litElF68U0M | Windows, Computer |
 | 2026-12-06 | 5 Excel Tricks That Save You HOURS ⚡ #shorts | https://youtube.com/shorts/zZCZxyzewxQ | Excel |
 | 2026-12-06 | 5 Chrome Shortcuts You NEED to Know 🚀 #shorts | https://youtube.com/shorts/qJjDWTJVSCY | Internet, Computer |
-
-## Thumbnails waiting to be set (after channel verification)
-- Windows: `shorts/2026-12-06-windows-shortcuts/nexoratechx_thumbnail.jpg` → video `litElF68U0M`
-- Excel: `shorts/2026-12-06-excel-tricks/nexoratechx_excel_thumbnail.jpg` → video `zZCZxyzewxQ`
-- Chrome: `shorts/2026-12-06-chrome-shortcuts/nexoratechx_chrome_thumbnail.jpg` → video `qJjDWTJVSCY`
 
 ## Tools
 See `tools/README.md` — config-driven voice, video and thumbnail generators.
