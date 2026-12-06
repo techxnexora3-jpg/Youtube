@@ -18,6 +18,7 @@ Rules the channel owner has set. Follow them for every video.
 11. **Playlists:** every new video is added to its matching playlist(s) below right after upload.
 12. **One thread per task:** each new task (a new video, playlist work, etc.) gets its own new Claude session/thread. Make a new session using this repo.
 13. **Work automatically — do not ask for confirmation.** Pick the topic details, script, design, title and playlist yourself and publish Public, following these rules. Only stop if something is truly blocked.
+14. **TikTok:** post every video to TikTok too, **via Buffer** (Zapier Buffer "Add to Queue", share now, TikTok channel), using the same raw.githubusercontent.com MP4 link and a short TikTok caption with hashtags. Zapier has no direct TikTok posting.
 
 ## Playlists (all Public)
 | Playlist | ID |
