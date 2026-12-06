@@ -1,0 +1,70 @@
+{
+ "accent": [
+  60,
+  140,
+  255
+ ],
+ "accent2": [
+  255,
+  120,
+  60
+ ],
+ "intro": [
+  "5 WORD",
+  "SHORTCUTS",
+  "you'll use every day"
+ ],
+ "outro": [
+  "Which one",
+  "was new to you?"
+ ],
+ "tips": [
+  [
+   "Ctrl + Enter",
+   "Page Break",
+   "Start a new page instantly"
+  ],
+  [
+   "Shift + F3",
+   "Change Case",
+   "UPPER, lower or Title Case"
+  ],
+  [
+   "Ctrl + E",
+   "Center Text",
+   "Center any line in one tap"
+  ],
+  [
+   "Ctrl + ]",
+   "Bigger Font",
+   "Grow text size step by step"
+  ],
+  [
+   "Ctrl + K",
+   "Insert Link",
+   "Add a hyperlink fast"
+  ]
+ ],
+ "lines": [
+  "Five Microsoft Word shortcuts you'll use every day. Let's go!",
+  "One. Control, Enter inserts a page break.",
+  "Two. Shift, F3 switches between upper, lower, and title case.",
+  "Three. Control E centers your text.",
+  "Four. Control, right bracket makes the font bigger.",
+  "Five. Control K inserts a link.",
+  "Which one was new to you? Comment below, and subscribe to Nexora Tech X!"
+ ],
+ "vo_dir": "/tmp/claude-0/s/138717735210/batch/word-shortcuts/vo",
+ "work_dir": "/tmp/claude-0/s/138717735210/batch/word-shortcuts",
+ "out": "/tmp/claude-0/s/138717735210/batch/word-shortcuts/word-shortcuts.mp4",
+ "thumb": {
+  "line1": "5 WORD",
+  "line2": "SHORTCUTS",
+  "badge": "USE THEM DAILY",
+  "v_keys": [
+   "Shift + F3",
+   "Ctrl + Enter"
+  ]
+ },
+ "thumb_v_out": "/tmp/claude-0/s/138717735210/batch/word-shortcuts/word-shortcuts_thumbnail.jpg"
+}

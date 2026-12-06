@@ -1,0 +1,70 @@
+{
+ "accent": [
+  0,
+  170,
+  255
+ ],
+ "accent2": [
+  255,
+  210,
+  0
+ ],
+ "intro": [
+  "5 HIDDEN",
+  "WINDOWS",
+  "features you missed"
+ ],
+ "outro": [
+  "Which one",
+  "was new to you?"
+ ],
+ "tips": [
+  [
+   "Win + X",
+   "Power User Menu",
+   "Quick access to system tools"
+  ],
+  [
+   "Win + H",
+   "Voice Typing",
+   "Type with your voice"
+  ],
+  [
+   "Win + Alt + R",
+   "Screen Recording",
+   "Record with Xbox Game Bar"
+  ],
+  [
+   "Win + Ctrl + Shift + B",
+   "Fix Frozen Screen",
+   "Restarts the graphics driver"
+  ],
+  [
+   "Win + A",
+   "Quick Settings",
+   "Wi-Fi, sound & more (Win 11)"
+  ]
+ ],
+ "lines": [
+  "Five hidden Windows features you probably missed. Let's go!",
+  "One. Windows X opens the power user menu.",
+  "Two. Windows H starts voice typing.",
+  "Three. Windows, Alt, R records your screen with Game Bar.",
+  "Four. Frozen screen? Windows, Control, Shift, B restarts the graphics driver.",
+  "Five. Windows A opens quick settings.",
+  "Which one was new to you? Comment below, and subscribe to Nexora Tech X!"
+ ],
+ "vo_dir": "/tmp/claude-0/s/138717735210/batch/hidden-windows-features/vo",
+ "work_dir": "/tmp/claude-0/s/138717735210/batch/hidden-windows-features",
+ "out": "/tmp/claude-0/s/138717735210/batch/hidden-windows-features/hidden-windows-features.mp4",
+ "thumb": {
+  "line1": "5 HIDDEN",
+  "line2": "WINDOWS FEATURES",
+  "badge": "YOU MISSED",
+  "v_keys": [
+   "Win + H",
+   "Win + Alt + R"
+  ]
+ },
+ "thumb_v_out": "/tmp/claude-0/s/138717735210/batch/hidden-windows-features/hidden-windows-features_thumbnail.jpg"
+}

@@ -1,0 +1,70 @@
+{
+ "accent": [
+  66,
+  160,
+  255
+ ],
+ "accent2": [
+  251,
+  188,
+  5
+ ],
+ "intro": [
+  "5 GOOGLE",
+  "SEARCH TRICKS",
+  "find anything faster"
+ ],
+ "outro": [
+  "Which one",
+  "was new to you?"
+ ],
+ "tips": [
+  [
+   "\"quotes\"",
+   "Exact Phrase",
+   "Match words in exact order"
+  ],
+  [
+   "site:",
+   "Search One Site",
+   "site:youtube.com tutorial"
+  ],
+  [
+   "-word",
+   "Exclude a Word",
+   "jaguar -car"
+  ],
+  [
+   "filetype:",
+   "Find Files",
+   "filetype:pdf resume"
+  ],
+  [
+   "before:",
+   "Search by Date",
+   "news before:2020"
+  ]
+ ],
+ "lines": [
+  "Five Google search tricks to find anything faster. Let's go!",
+  "One. Put words in quotes, to match the exact phrase.",
+  "Two. Type site colon, then a website, to search only that site.",
+  "Three. Add a minus before a word, to exclude it.",
+  "Four. File type colon P D F finds documents.",
+  "Five. Before colon, then a year, finds older results.",
+  "Which one was new to you? Comment below, and subscribe to Nexora Tech X!"
+ ],
+ "vo_dir": "/tmp/claude-0/s/138717735210/batch/google-search-tricks/vo",
+ "work_dir": "/tmp/claude-0/s/138717735210/batch/google-search-tricks",
+ "out": "/tmp/claude-0/s/138717735210/batch/google-search-tricks/google-search-tricks.mp4",
+ "thumb": {
+  "line1": "5 GOOGLE",
+  "line2": "SEARCH TRICKS",
+  "badge": "FIND ANYTHING",
+  "v_keys": [
+   "site:",
+   "filetype:"
+  ]
+ },
+ "thumb_v_out": "/tmp/claude-0/s/138717735210/batch/google-search-tricks/google-search-tricks_thumbnail.jpg"
+}

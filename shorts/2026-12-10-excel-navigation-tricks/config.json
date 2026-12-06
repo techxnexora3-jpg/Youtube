@@ -1,0 +1,70 @@
+{
+ "accent": [
+  33,
+  214,
+  120
+ ],
+ "accent2": [
+  255,
+  196,
+  0
+ ],
+ "intro": [
+  "5 EXCEL",
+  "SPEED MOVES",
+  "navigate like a pro"
+ ],
+ "outro": [
+  "Which one",
+  "was new to you?"
+ ],
+ "tips": [
+  [
+   "Ctrl + →",
+   "Jump to Data Edge",
+   "Skip to the end of a row"
+  ],
+  [
+   "Ctrl + Shift + ↓",
+   "Select to the End",
+   "Select a whole column of data"
+  ],
+  [
+   "Ctrl + Home",
+   "Back to A1",
+   "Return to the top instantly"
+  ],
+  [
+   "Ctrl + PgDn",
+   "Next Sheet",
+   "Switch sheets without the mouse"
+  ],
+  [
+   "Shift + Space",
+   "Select Row",
+   "Highlight the entire row"
+  ]
+ ],
+ "lines": [
+  "Five Excel navigation tricks to move fast. Let's go!",
+  "One. Control, right arrow jumps to the edge of your data.",
+  "Two. Control, Shift, down arrow selects all the way to the end.",
+  "Three. Control, Home takes you back to cell A1.",
+  "Four. Control, Page Down switches to the next sheet.",
+  "Five. Shift, Space selects the entire row.",
+  "Which one was new to you? Comment below, and subscribe to Nexora Tech X!"
+ ],
+ "vo_dir": "/tmp/claude-0/s/138717735210/batch/excel-navigation-tricks/vo",
+ "work_dir": "/tmp/claude-0/s/138717735210/batch/excel-navigation-tricks",
+ "out": "/tmp/claude-0/s/138717735210/batch/excel-navigation-tricks/excel-navigation-tricks.mp4",
+ "thumb": {
+  "line1": "5 EXCEL",
+  "line2": "SPEED MOVES",
+  "badge": "NAVIGATE LIKE A PRO",
+  "v_keys": [
+   "Ctrl + →",
+   "Ctrl + PgDn"
+  ]
+ },
+ "thumb_v_out": "/tmp/claude-0/s/138717735210/batch/excel-navigation-tricks/excel-navigation-tricks_thumbnail.jpg"
+}

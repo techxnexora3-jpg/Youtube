@@ -1,0 +1,70 @@
+{
+ "accent": [
+  60,
+  140,
+  255
+ ],
+ "accent2": [
+  255,
+  120,
+  60
+ ],
+ "intro": [
+  "5 POWERPOINT",
+  "SHORTCUTS",
+  "present like a pro"
+ ],
+ "outro": [
+  "Which one",
+  "was new to you?"
+ ],
+ "tips": [
+  [
+   "F5",
+   "Start Slideshow",
+   "Present from the first slide"
+  ],
+  [
+   "Shift + F5",
+   "Start From Here",
+   "Present from the current slide"
+  ],
+  [
+   "Ctrl + M",
+   "New Slide",
+   "Add a slide instantly"
+  ],
+  [
+   "Ctrl + D",
+   "Duplicate",
+   "Copy a slide or object in place"
+  ],
+  [
+   "B",
+   "Black Screen",
+   "Pause your show to talk"
+  ]
+ ],
+ "lines": [
+  "Five PowerPoint shortcuts to present like a pro. Let's go!",
+  "One. F5 starts the slideshow from the beginning.",
+  "Two. Shift, F5 starts from the current slide.",
+  "Three. Control M adds a new slide.",
+  "Four. Control D duplicates a slide or object.",
+  "Five. During a show, press B for a black screen, to keep attention on you.",
+  "Which one was new to you? Comment below, and subscribe to Nexora Tech X!"
+ ],
+ "vo_dir": "/tmp/claude-0/s/138717735210/batch/powerpoint-shortcuts/vo",
+ "work_dir": "/tmp/claude-0/s/138717735210/batch/powerpoint-shortcuts",
+ "out": "/tmp/claude-0/s/138717735210/batch/powerpoint-shortcuts/powerpoint-shortcuts.mp4",
+ "thumb": {
+  "line1": "5 POWERPOINT",
+  "line2": "SHORTCUTS",
+  "badge": "PRESENT LIKE A PRO",
+  "v_keys": [
+   "Shift + F5",
+   "Ctrl + M"
+  ]
+ },
+ "thumb_v_out": "/tmp/claude-0/s/138717735210/batch/powerpoint-shortcuts/powerpoint-shortcuts_thumbnail.jpg"
+}

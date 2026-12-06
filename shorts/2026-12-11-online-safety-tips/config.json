@@ -1,0 +1,70 @@
+{
+ "accent": [
+  66,
+  160,
+  255
+ ],
+ "accent2": [
+  251,
+  188,
+  5
+ ],
+ "intro": [
+  "5 ONLINE",
+  "SAFETY TIPS",
+  "everyone needs"
+ ],
+ "outro": [
+  "Which tip",
+  "do you use?"
+ ],
+ "tips": [
+  [
+   "2FA",
+   "Turn On 2FA",
+   "A second lock on every account"
+  ],
+  [
+   "Password Manager",
+   "Unique Passwords",
+   "One strong password per site"
+  ],
+  [
+   "Check URL",
+   "Check the Link",
+   "Spot fake sites before you log in"
+  ],
+  [
+   "Phishing",
+   "Don't Click Strange Links",
+   "Urgent messages are a red flag"
+  ],
+  [
+   "Update",
+   "Update Everything",
+   "Patches close security holes"
+  ]
+ ],
+ "lines": [
+  "Five online safety tips everyone needs. Let's go!",
+  "One. Turn on two factor authentication, everywhere.",
+  "Two. Use a password manager, with a unique password for every site.",
+  "Three. Check the web address before you log in.",
+  "Four. Don't click links in urgent, unexpected messages.",
+  "Five. Keep your phone and computer updated.",
+  "Which tip do you already use? Comment below, and subscribe to Nexora Tech X!"
+ ],
+ "vo_dir": "/tmp/claude-0/s/138717735210/batch/online-safety-tips/vo",
+ "work_dir": "/tmp/claude-0/s/138717735210/batch/online-safety-tips",
+ "out": "/tmp/claude-0/s/138717735210/batch/online-safety-tips/online-safety-tips.mp4",
+ "thumb": {
+  "line1": "5 ONLINE",
+  "line2": "SAFETY TIPS",
+  "badge": "PROTECT YOURSELF",
+  "v_keys": [
+   "2FA",
+   "Check URL"
+  ]
+ },
+ "thumb_v_out": "/tmp/claude-0/s/138717735210/batch/online-safety-tips/online-safety-tips_thumbnail.jpg"
+}

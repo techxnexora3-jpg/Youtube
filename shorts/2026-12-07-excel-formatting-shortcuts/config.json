@@ -1,0 +1,70 @@
+{
+ "accent": [
+  33,
+  214,
+  120
+ ],
+ "accent2": [
+  255,
+  196,
+  0
+ ],
+ "intro": [
+  "5 EXCEL",
+  "FORMAT HACKS",
+  "pros use every day"
+ ],
+ "outro": [
+  "Which one",
+  "was new to you?"
+ ],
+ "tips": [
+  [
+   "Ctrl + 1",
+   "Format Cells",
+   "Open every formatting option"
+  ],
+  [
+   "Ctrl + Shift + $",
+   "Currency Format",
+   "Turn numbers into money"
+  ],
+  [
+   "Ctrl + Shift + %",
+   "Percent Format",
+   "Show values as percentages"
+  ],
+  [
+   "Alt + Enter",
+   "New Line in Cell",
+   "Write multiple lines in one cell"
+  ],
+  [
+   "Ctrl + Shift + L",
+   "Filters On/Off",
+   "Add filters to your headers"
+  ]
+ ],
+ "lines": [
+  "Five Excel formatting shortcuts that pros use every day. Let's go!",
+  "One. Control 1 opens Format Cells, with every option.",
+  "Two. Control, Shift, dollar sign applies currency format.",
+  "Three. Control, Shift, percent shows values as percentages.",
+  "Four. Alt, Enter adds a new line inside a cell.",
+  "Five. Control, Shift, L turns filters on or off.",
+  "Which one was new to you? Comment below, and subscribe to Nexora Tech X!"
+ ],
+ "vo_dir": "/tmp/claude-0/s/138717735210/batch/excel-formatting-shortcuts/vo",
+ "work_dir": "/tmp/claude-0/s/138717735210/batch/excel-formatting-shortcuts",
+ "out": "/tmp/claude-0/s/138717735210/batch/excel-formatting-shortcuts/excel-formatting-shortcuts.mp4",
+ "thumb": {
+  "line1": "5 EXCEL",
+  "line2": "FORMAT HACKS",
+  "badge": "PROS USE DAILY",
+  "v_keys": [
+   "Ctrl + 1",
+   "Ctrl + Shift + $"
+  ]
+ },
+ "thumb_v_out": "/tmp/claude-0/s/138717735210/batch/excel-formatting-shortcuts/excel-formatting-shortcuts_thumbnail.jpg"
+}

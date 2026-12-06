@@ -1,0 +1,70 @@
+{
+ "accent": [
+  0,
+  170,
+  255
+ ],
+ "accent2": [
+  255,
+  210,
+  0
+ ],
+ "intro": [
+  "5 WINDOWS",
+  "MULTITASKING",
+  "shortcuts you need"
+ ],
+ "outro": [
+  "Which one",
+  "was new to you?"
+ ],
+ "tips": [
+  [
+   "Win + ←",
+   "Snap Left",
+   "Half-screen in one tap"
+  ],
+  [
+   "Win + Z",
+   "Snap Layouts",
+   "Pick a layout (Windows 11)"
+  ],
+  [
+   "Win + D",
+   "Show Desktop",
+   "Hide everything instantly"
+  ],
+  [
+   "Win + Tab",
+   "Task View",
+   "See all open windows"
+  ],
+  [
+   "Win + Ctrl + D",
+   "New Desktop",
+   "Create a virtual desktop"
+  ]
+ ],
+ "lines": [
+  "Five Windows multitasking shortcuts you need. Let's go!",
+  "One. Windows, left arrow snaps a window to half the screen.",
+  "Two. Windows Z opens snap layouts in Windows 11.",
+  "Three. Windows D shows your desktop instantly.",
+  "Four. Windows, Tab opens task view, with all your windows.",
+  "Five. Windows, Control, D creates a new virtual desktop.",
+  "Which one was new to you? Comment below, and subscribe to Nexora Tech X!"
+ ],
+ "vo_dir": "/tmp/claude-0/s/138717735210/batch/windows-multitasking-shortcuts/vo",
+ "work_dir": "/tmp/claude-0/s/138717735210/batch/windows-multitasking-shortcuts",
+ "out": "/tmp/claude-0/s/138717735210/batch/windows-multitasking-shortcuts/windows-multitasking-shortcuts.mp4",
+ "thumb": {
+  "line1": "5 WINDOWS",
+  "line2": "MULTITASKING",
+  "badge": "SHORTCUTS YOU NEED",
+  "v_keys": [
+   "Win + ←",
+   "Win + Z"
+  ]
+ },
+ "thumb_v_out": "/tmp/claude-0/s/138717735210/batch/windows-multitasking-shortcuts/windows-multitasking-shortcuts_thumbnail.jpg"
+}

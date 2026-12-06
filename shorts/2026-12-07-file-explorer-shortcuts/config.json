@@ -1,0 +1,70 @@
+{
+ "accent": [
+  0,
+  229,
+  255
+ ],
+ "accent2": [
+  255,
+  46,
+  160
+ ],
+ "intro": [
+  "5 EXPLORER",
+  "SHORTCUTS",
+  "for faster file work"
+ ],
+ "outro": [
+  "Which one",
+  "was new to you?"
+ ],
+ "tips": [
+  [
+   "Ctrl + Shift + N",
+   "New Folder",
+   "Create a folder instantly"
+  ],
+  [
+   "F2",
+   "Rename",
+   "Rename any selected file"
+  ],
+  [
+   "Alt + Enter",
+   "Properties",
+   "See size, date & details"
+  ],
+  [
+   "Alt + P",
+   "Preview Pane",
+   "Peek inside files without opening"
+  ],
+  [
+   "Alt + ↑",
+   "Go Up a Folder",
+   "Jump to the parent folder"
+  ]
+ ],
+ "lines": [
+  "Five File Explorer shortcuts you'll use every day. Let's go!",
+  "One. Control, Shift, N creates a new folder instantly.",
+  "Two. Press F2 to rename any selected file.",
+  "Three. Alt, Enter opens properties, so you see size and details.",
+  "Four. Alt, P turns on the preview pane, to peek inside files.",
+  "Five. Alt, up arrow jumps to the parent folder.",
+  "Which one was new to you? Comment below, and subscribe to Nexora Tech X!"
+ ],
+ "vo_dir": "/tmp/claude-0/s/138717735210/batch/file-explorer-shortcuts/vo",
+ "work_dir": "/tmp/claude-0/s/138717735210/batch/file-explorer-shortcuts",
+ "out": "/tmp/claude-0/s/138717735210/batch/file-explorer-shortcuts/file-explorer-shortcuts.mp4",
+ "thumb": {
+  "line1": "5 EXPLORER",
+  "line2": "SHORTCUTS",
+  "badge": "USE THEM DAILY",
+  "v_keys": [
+   "Ctrl + Shift + N",
+   "Alt + Enter"
+  ]
+ },
+ "thumb_v_out": "/tmp/claude-0/s/138717735210/batch/file-explorer-shortcuts/file-explorer-shortcuts_thumbnail.jpg"
+}

@@ -1,0 +1,70 @@
+{
+ "accent": [
+  0,
+  229,
+  255
+ ],
+ "accent2": [
+  255,
+  46,
+  160
+ ],
+ "intro": [
+  "5 TYPING",
+  "SHORTCUTS",
+  "that work everywhere"
+ ],
+ "outro": [
+  "Which one",
+  "was new to you?"
+ ],
+ "tips": [
+  [
+   "Ctrl + Backspace",
+   "Delete Whole Word",
+   "Erases the word before the cursor"
+  ],
+  [
+   "Ctrl + Delete",
+   "Delete Next Word",
+   "Erases the word after the cursor"
+  ],
+  [
+   "Ctrl + Shift + →",
+   "Select Word by Word",
+   "Fast, precise text selection"
+  ],
+  [
+   "Ctrl + Home",
+   "Jump to Top",
+   "Go to the start of a document"
+  ],
+  [
+   "Ctrl + Y",
+   "Redo",
+   "Bring back what you undid"
+  ]
+ ],
+ "lines": [
+  "Five typing shortcuts that work almost everywhere. Let's go!",
+  "One. Control, Backspace deletes the whole word before your cursor.",
+  "Two. Control, Delete removes the next word.",
+  "Three. Control, Shift, right arrow selects text word by word.",
+  "Four. Control, Home jumps to the top of the document.",
+  "Five. Control, Y redoes what you just undid.",
+  "Which one was new to you? Comment below, and subscribe to Nexora Tech X!"
+ ],
+ "vo_dir": "/tmp/claude-0/s/138717735210/batch/text-editing-shortcuts/vo",
+ "work_dir": "/tmp/claude-0/s/138717735210/batch/text-editing-shortcuts",
+ "out": "/tmp/claude-0/s/138717735210/batch/text-editing-shortcuts/text-editing-shortcuts.mp4",
+ "thumb": {
+  "line1": "5 TYPING",
+  "line2": "SHORTCUTS",
+  "badge": "WORK EVERYWHERE",
+  "v_keys": [
+   "Ctrl + Backspace",
+   "Ctrl + Y"
+  ]
+ },
+ "thumb_v_out": "/tmp/claude-0/s/138717735210/batch/text-editing-shortcuts/text-editing-shortcuts_thumbnail.jpg"
+}
