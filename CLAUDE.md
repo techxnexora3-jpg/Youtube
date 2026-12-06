@@ -17,6 +17,7 @@ Rules the channel owner has set. Follow them for every video.
 10. **Thumbnails:** channel is verified (2026-12-06). Shorts thumbnails must be **vertical 1080×1920** (`tools/make_thumb_v.py`); 16:9 thumbnails get cropped in Shorts. After uploading, set the thumbnail with Zapier YouTube "Update Video Thumbnail" (raw.githubusercontent.com link). Keep it as a separate step, not in the upload call.
 11. **Playlists:** every new video is added to its matching playlist(s) below right after upload.
 12. **One thread per task:** each new task (a new video, playlist work, etc.) gets its own new Claude session/thread. Make a new session using this repo.
+13. **Work automatically — do not ask for confirmation.** Pick the topic details, script, design, title and playlist yourself and publish Public, following these rules. Only stop if something is truly blocked.
 
 ## Playlists (all Public)
 | Playlist | ID |
