@@ -16,12 +16,29 @@ Rules the channel owner has set. Follow them for every video.
 9. **Hosting route:** commit the files to `shorts/<date>-<topic>/` in this repo (public), then give Zapier YouTube "Upload Video" the raw.githubusercontent.com link.
 10. **Custom thumbnails are blocked** until the channel is verified at youtube.com/verify. Until then, upload without one (a thumbnail in the call makes the upload stop partway, and the tags are lost).
 
+11. **Playlists:** every new video is added to its matching playlist(s) below right after upload.
+12. **One thread per task:** each new task (a new video, playlist work, etc.) gets its own new Claude session/thread. Make a new session using this repo.
+
+## Playlists (all Public)
+| Playlist | ID |
+|---|---|
+| 💻 Computer Tips & Tricks \| Shortcuts, Hacks & Hidden Features | PLAeqGajIjBrA |
+| 📊 Microsoft Excel Tutorials \| Formulas, Shortcuts & Tricks | PLeoZ6PU0o1iE |
+| 📝 Microsoft Word & PowerPoint \| Tips, Tricks & Tutorials | PLFb9ZULlSg2g |
+| 🤖 AI Tools & ChatGPT Tutorials \| Prompts, Tips & Productivity | PLVYURdYL4Ndw |
+| ⚙️ Software Tips & Installation Guides \| Step-by-Step | PLFjdUhar0ZWk |
+| 🖥️ Windows Tips & Tricks \| Windows 10 & 11 Shortcuts | PLRvjyjR2nRFo |
+| 🎨 Graphic Design & Canva Tutorials \| Easy Designs for Beginners | PLdIP06OrmqXI |
+| 🌐 Internet Tips & Digital Skills \| Browser, Google & Online Tricks | PLDD9JdHkwvtw |
+
+Add a video: YouTube API `POST playlistItems?part=snippet` with `{"snippet":{"playlistId":ID,"resourceId":{"kind":"youtube#video","videoId":VID}}}` (Zapier YouTube API request).
+
 ## Published so far
-| Date | Title | Link |
-|---|---|---|
-| 2026-12-06 | 5 Windows Shortcuts You're NOT Using 🔥 #shorts | https://youtube.com/shorts/litElF68U0M |
-| 2026-12-06 | 5 Excel Tricks That Save You HOURS ⚡ #shorts | https://youtube.com/shorts/zZCZxyzewxQ |
-| 2026-12-06 | 5 Chrome Shortcuts You NEED to Know 🚀 #shorts | https://youtube.com/shorts/qJjDWTJVSCY |
+| Date | Title | Link | Playlists |
+|---|---|---|---|
+| 2026-12-06 | 5 Windows Shortcuts You're NOT Using 🔥 #shorts | https://youtube.com/shorts/litElF68U0M | Windows, Computer |
+| 2026-12-06 | 5 Excel Tricks That Save You HOURS ⚡ #shorts | https://youtube.com/shorts/zZCZxyzewxQ | Excel |
+| 2026-12-06 | 5 Chrome Shortcuts You NEED to Know 🚀 #shorts | https://youtube.com/shorts/qJjDWTJVSCY | Internet, Computer |
 
 ## Thumbnails waiting to be set (after channel verification)
 - Windows: `shorts/2026-12-06-windows-shortcuts/nexoratechx_thumbnail.jpg` → video `litElF68U0M`
