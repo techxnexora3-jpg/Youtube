@@ -1,0 +1,96 @@
+{
+ "accent": [
+  33,
+  214,
+  120
+ ],
+ "accent2": [
+  255,
+  196,
+  0
+ ],
+ "intro": [
+  "5 EXCEL",
+  "TRICKS",
+  "that save you hours"
+ ],
+ "outro": [
+  "Which trick",
+  "will you use first?"
+ ],
+ "tips": [
+  [
+   "Ctrl + E",
+   "Flash Fill",
+   "Type one example, Excel fills the rest"
+  ],
+  [
+   "Alt + =",
+   "Instant AutoSum",
+   "Totals any row or column in a tap"
+  ],
+  [
+   "Ctrl + T",
+   "Smart Table",
+   "Filters, styling & auto-expanding range"
+  ],
+  [
+   "Ctrl + ;",
+   "Today's Date",
+   "Stamps the current date in a cell"
+  ],
+  [
+   "F4",
+   "Lock Cell Reference",
+   "Turns A1 into $A$1 in a formula"
+  ]
+ ],
+ "lines": [
+  "Five Excel tricks that will save you hours. Let's go!",
+  "Number one. Control E, Flash Fill. Type one example, and Excel fills the rest of the column.",
+  "Two. Alt, equals. Instant AutoSum for any row or column.",
+  "Three. Control T turns your data into a smart table, with filters and styling.",
+  "Four. Control, semicolon. Insert today's date in a cell.",
+  "Five. Press F4 in a formula to lock the cell reference with dollar signs.",
+  "Which trick will you use first? Comment below, and subscribe to Nexora Tech X!"
+ ],
+ "vo_dir": "/tmp/claude-0/s/138717735210/excel/vo",
+ "work_dir": "/tmp/claude-0/s/138717735210/excel",
+ "out": "/home/user/nexoratechx_excel_short.mp4",
+ "thumb": {
+  "line1": "5 EXCEL",
+  "line2": "TRICKS",
+  "badge": "THAT SAVE HOURS",
+  "keys": [
+   [
+    800,
+    120,
+    230,
+    "Ctrl",
+    80
+   ],
+   [
+    1050,
+    150,
+    0,
+    "+",
+    0
+   ],
+   [
+    1110,
+    120,
+    140,
+    "E",
+    80
+   ],
+   [
+    860,
+    360,
+    380,
+    "Alt + =",
+    72
+   ]
+  ]
+ },
+ "thumb_out": "/home/user/nexoratechx_excel_thumbnail.jpg"
+}
