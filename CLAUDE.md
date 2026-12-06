@@ -51,6 +51,16 @@ Add a video: YouTube API `POST playlistItems?part=snippet` with `{"snippet":{"pl
 | 2026-12-06 | 5 Windows Shortcuts You're NOT Using 🔥 #shorts | https://youtube.com/shorts/litElF68U0M | Windows, Computer | ✅ |
 | 2026-12-06 | 5 Excel Tricks That Save You HOURS ⚡ #shorts | https://youtube.com/shorts/zZCZxyzewxQ | Excel | ✅ |
 | 2026-12-06 | 5 Chrome Shortcuts You NEED to Know 🚀 #shorts | https://youtube.com/shorts/qJjDWTJVSCY | Internet, Computer | ✅ |
+| 2026-12-07 16:00 | 5 File Explorer Shortcuts You'll Use Daily 📁 #shorts | ⏳ pending upload (scheduled slot) | Computer | 🗓️ scheduled in Buffer |
+| 2026-12-07 20:00 | 5 Excel Formatting Shortcuts Pros Use 📊 #shorts | ⏳ pending upload (scheduled slot) | Excel | 🗓️ scheduled in Buffer |
+| 2026-12-08 16:00 | 5 Microsoft Word Shortcuts You Need 📝 #shorts | ⏳ pending upload (scheduled slot) | Word & PowerPoint | 🗓️ scheduled in Buffer |
+| 2026-12-08 20:00 | 5 Windows Multitasking Shortcuts 🪟 #shorts | ⏳ pending upload (scheduled slot) | Windows | 🗓️ scheduled in Buffer |
+| 2026-12-09 16:00 | 5 Google Search Tricks You Should Know 🔍 #shorts | ⏳ pending upload (scheduled slot) | Internet | 🗓️ scheduled in Buffer |
+| 2026-12-09 20:00 | 5 Typing Shortcuts That Work Almost Everywhere ✍️ #shorts | ⏳ pending upload (scheduled slot) | Computer | 🗓️ scheduled in Buffer |
+| 2026-12-10 16:00 | 5 Excel Navigation Tricks to Move FAST 🚀 #shorts | ⏳ pending upload (scheduled slot) | Excel | 🗓️ scheduled in Buffer |
+| 2026-12-10 20:00 | 5 PowerPoint Shortcuts to Present Like a Pro 🎤 #shorts | ⏳ pending upload (scheduled slot) | Word & PowerPoint | 🗓️ scheduled in Buffer |
+| 2026-12-11 16:00 | 5 Hidden Windows Features You Missed 🤫 #shorts | ⏳ pending upload (scheduled slot) | Windows | 🗓️ scheduled in Buffer |
+| 2026-12-11 20:00 | 5 Online Safety Tips Everyone Needs 🔐 #shorts | ⏳ pending upload (scheduled slot) | Internet | 🗓️ scheduled in Buffer |
 
 ## Tools
 See `tools/README.md` — config-driven voice, video and thumbnail generators.
