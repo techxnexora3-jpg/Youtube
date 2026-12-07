@@ -1,0 +1,70 @@
+{
+ "accent": [
+  170,
+  90,
+  255
+ ],
+ "accent2": [
+  0,
+  229,
+  255
+ ],
+ "intro": [
+  "5 CHATGPT",
+  "PROMPT TRICKS",
+  "for way better answers"
+ ],
+ "outro": [
+  "Which one",
+  "will you try?"
+ ],
+ "tips": [
+  [
+   "Act as",
+   "Give It a Role",
+   "Teacher, coach, editor & more"
+  ],
+  [
+   "Step by step",
+   "Ask for Steps",
+   "Clearer, more accurate answers"
+  ],
+  [
+   "Table",
+   "Pick the Format",
+   "Table, list, email or summary"
+  ],
+  [
+   "Example",
+   "Show an Example",
+   "Paste the style you want"
+  ],
+  [
+   "Ask me first",
+   "Let It Ask You",
+   "It gets the details right"
+  ]
+ ],
+ "lines": [
+  "Five ChatGPT prompt tricks for way better answers. Let's go!",
+  "One. Start with act as, and give it a role, like teacher or editor.",
+  "Two. Add step by step, for clearer answers.",
+  "Three. Ask for a format, like a table or a list.",
+  "Four. Paste an example of the style you want.",
+  "Five. Say, ask me questions first, so it gets the details right.",
+  "Which one will you try? Comment below, and subscribe to Nexora Tech X!"
+ ],
+ "thumb": {
+  "line1": "5 CHATGPT",
+  "line2": "PROMPT TRICKS",
+  "badge": "BETTER ANSWERS",
+  "v_keys": [
+   "Act as",
+   "Step by step"
+  ]
+ },
+ "vo_dir": "/tmp/claude-0/s/138717735210/batch/chatgpt-prompt-tricks/vo",
+ "work_dir": "/tmp/claude-0/s/138717735210/batch/chatgpt-prompt-tricks",
+ "out": "/tmp/claude-0/s/138717735210/batch/chatgpt-prompt-tricks/chatgpt-prompt-tricks.mp4",
+ "thumb_v_out": "/tmp/claude-0/s/138717735210/batch/chatgpt-prompt-tricks/chatgpt-prompt-tricks_thumbnail.jpg"
+}

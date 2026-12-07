@@ -1,0 +1,70 @@
+{
+ "accent": [
+  0,
+  196,
+  204
+ ],
+ "accent2": [
+  140,
+  60,
+  240
+ ],
+ "intro": [
+  "5 CANVA",
+  "SHORTCUTS",
+  "design faster"
+ ],
+ "outro": [
+  "Which one",
+  "was new to you?"
+ ],
+ "tips": [
+  [
+   "T",
+   "Add Text",
+   "Drop a text box instantly"
+  ],
+  [
+   "R",
+   "Rectangle",
+   "Draw a shape in one key"
+  ],
+  [
+   "Ctrl + D",
+   "Duplicate",
+   "Copy anything in place"
+  ],
+  [
+   "Ctrl + G",
+   "Group",
+   "Move elements together"
+  ],
+  [
+   "Ctrl + Alt + ]",
+   "Bring to Front",
+   "Put it on top of everything"
+  ]
+ ],
+ "lines": [
+  "Five Canva shortcuts to design faster. Let's go!",
+  "One. Press T to add a text box.",
+  "Two. Press R to draw a rectangle.",
+  "Three. Control D duplicates anything.",
+  "Four. Control G groups selected elements.",
+  "Five. Control, Alt, right bracket brings it to the front.",
+  "Which one was new to you? Comment below, and subscribe to Nexora Tech X!"
+ ],
+ "thumb": {
+  "line1": "5 CANVA",
+  "line2": "SHORTCUTS",
+  "badge": "DESIGN FASTER",
+  "v_keys": [
+   "Ctrl + D",
+   "Ctrl + G"
+  ]
+ },
+ "vo_dir": "/tmp/claude-0/s/138717735210/batch/canva-shortcuts/vo",
+ "work_dir": "/tmp/claude-0/s/138717735210/batch/canva-shortcuts",
+ "out": "/tmp/claude-0/s/138717735210/batch/canva-shortcuts/canva-shortcuts.mp4",
+ "thumb_v_out": "/tmp/claude-0/s/138717735210/batch/canva-shortcuts/canva-shortcuts_thumbnail.jpg"
+}
