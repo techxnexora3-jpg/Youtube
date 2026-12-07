@@ -18,7 +18,7 @@ Rules the channel owner has set. Follow them for every video.
 4. **Niche:** tech tips & tricks (Windows, Excel, apps, AI, phones). Every shortcut or tip must be accurate.
 5. **Branding:** "NEXORATECHX" logo in the top-left corner; the intro gives the hook; the outro asks "Which one…?" plus SUBSCRIBE.
 
-19. **Always create a thumbnail for every video and save it** (owner, 2026-12-07): every Short gets its own vertical 1080×1920 thumbnail from `tools/make_thumb_v.py`, saved as `shorts/<date>-<topic>/<topic>_thumbnail.jpg` in this repo (committed and pushed), and set on YouTube right after upload. No video goes out without it; if setting it fails (429), retry later.
+19. **Always create a thumbnail for every video and save it** (owner, 2026-12-07): every Short gets its own vertical 1080×1920 thumbnail from `tools/make_thumb_v.py`, saved as `shorts/<date>-<topic>/<topic>_thumbnail.jpg` in this repo (committed and pushed), and set on YouTube right after upload. No video goes out without it; if setting it fails (429), retry later. **Verify:** a thumbnail set while the video is still processing may not stick as vertical. After upload, check `videos?part=snippet` — `snippet.thumbnails.shortsAspectRatio` must exist; if it doesn't, set the thumbnail again.
 
 ## Upload rules
 6. **Claude uploads to YouTube itself**; the owner doesn't upload by hand.
@@ -62,7 +62,7 @@ Add a video: YouTube API `POST playlistItems?part=snippet` with `{"snippet":{"pl
 | 2026-12-07 16:00 | 5 Excel Formatting Shortcuts Pros Use 📊 #shorts | ✅ https://youtube.com/shorts/gZuAeZG_ulI (Public) | Excel | — (TikTok removed) |
 | 2026-12-08 10:00 | 5 Microsoft Word Shortcuts You Need 📝 #shorts | ✅ https://youtube.com/shorts/6AuzJWaX8Go (Public) | Word & PowerPoint | — (TikTok removed) |
 | 2026-12-08 16:00 | 5 Windows Multitasking Shortcuts 🪟 #shorts | ✅ https://youtube.com/shorts/mzy1GWEfG5w (Public) | Windows | — (TikTok removed) |
-| 2026-12-09 10:00 | 5 Google Search Tricks You Should Know 🔍 #shorts | ✅ https://youtube.com/shorts/OQlXb36OYxE (Public; thumbnail pending) | Internet | — (TikTok removed) |
+| 2026-12-09 10:00 | 5 Google Search Tricks You Should Know 🔍 #shorts | ✅ https://youtube.com/shorts/OQlXb36OYxE (Public) | Internet | — (TikTok removed) |
 | 2026-12-09 16:00 | 5 Typing Shortcuts That Work Almost Everywhere ✍️ #shorts | ⏳ pending upload (Zapier limit) | Computer | — (TikTok removed) |
 | 2026-12-10 10:00 | 5 Excel Navigation Tricks to Move FAST 🚀 #shorts | ⏳ pending upload (Zapier limit) | Excel | — (TikTok removed) |
 | 2026-12-10 16:00 | 5 PowerPoint Shortcuts to Present Like a Pro 🎤 #shorts | ⏳ pending upload (Zapier limit) | Word & PowerPoint | — (TikTok removed) |
