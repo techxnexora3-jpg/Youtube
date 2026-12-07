@@ -18,6 +18,8 @@ Rules the channel owner has set. Follow them for every video.
 4. **Niche:** tech tips & tricks (Windows, Excel, apps, AI, phones). Every shortcut or tip must be accurate.
 5. **Branding:** "NEXORATECHX" logo in the top-left corner; the intro gives the hook; the outro asks "Which one…?" plus SUBSCRIBE.
 
+19. **Always create a thumbnail for every video and save it** (owner, 2026-12-07): every Short gets its own vertical 1080×1920 thumbnail from `tools/make_thumb_v.py`, saved as `shorts/<date>-<topic>/<topic>_thumbnail.jpg` in this repo (committed and pushed), and set on YouTube right after upload. No video goes out without it; if setting it fails (429), retry later.
+
 ## Upload rules
 6. **Claude uploads to YouTube itself**; the owner doesn't upload by hand.
 7. **Visibility: Public**, notify subscribers, not made for kids, category Science & Technology (28), language English.
