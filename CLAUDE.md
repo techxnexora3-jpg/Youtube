@@ -30,11 +30,12 @@ Rules the channel owner has set. Follow them for every video.
 14. **Platforms: YouTube only, via Zapier.** TikTok was removed by the owner on 2026-12-07 — do not post to TikTok or use Buffer.
 15. **Posting times ("viral time"):** schedule, don't dump. **2 videos per day** on YouTube, at **10:00 AM and 4:00 PM Asia/Riyadh** (07:00 and 13:00 UTC) — owner's instruction 2026-12-06 ("from 10 am to 4 pm"). YouTube: upload private with `publish_at` set to the slot; if the slot has already passed, upload Public right away. Re-check YouTube Analytics once the channel has data and suggest changes to the owner.
 16. **Batch size:** when asked for a batch, make 2 videos per playlist.
+17. **Zapier upload limit:** Zapier's YouTube "Upload Video" stops ("throttled without retry") after about 5 uploads; it worked again ~20 h later. Upload at most 5 per run, oldest slot first, and retry the rest later.
 
 ## TikTok
 Removed by the owner on 2026-12-07. The 9 TikTok posts still scheduled in Buffer were deleted. Videos already posted (Windows, Excel, Chrome, File Explorer on @nexoratechx0) stay on TikTok unless the owner deletes them in the TikTok app.
 
-## Playlists (all Public) — owner has 5
+## Playlists (all Public) — owner has 8
 | Playlist | ID |
 |---|---|
 | 💻 Computer Tips & Tricks \| Shortcuts, Hacks & Hidden Features | PLAeqGajIjBrA |
@@ -42,6 +43,9 @@ Removed by the owner on 2026-12-07. The 9 TikTok posts still scheduled in Buffer
 | 📝 Microsoft Word & PowerPoint \| Tips, Tricks & Tutorials | PLFb9ZULlSg2g |
 | 🖥️ Windows Tips & Tricks \| Windows 10 & 11 Shortcuts | PLRvjyjR2nRFo |
 | 🌐 Internet Tips & Digital Skills \| Browser, Google & Online Tricks | PLDD9JdHkwvtw |
+| 🤖 AI Tools & ChatGPT Tutorials \| Prompts, Tips & AI Hacks | PLYYb7paPDo7Y |
+| ⚙️ Software Tips & Installation Guides \| Setup, Fixes & Free Apps | PLH1vs6aliHIQ |
+| 🎨 Graphic Design & Canva Tutorials \| Design Tips, Tricks & Hacks | PLV2Ae3zsyxfw |
 
 Add a video: YouTube API `POST playlistItems?part=snippet` with `{"snippet":{"playlistId":ID,"resourceId":{"kind":"youtube#video","videoId":VID}}}` (Zapier YouTube API request).
 
@@ -51,16 +55,16 @@ Add a video: YouTube API `POST playlistItems?part=snippet` with `{"snippet":{"pl
 | 2026-12-06 | 5 Windows Shortcuts You're NOT Using 🔥 #shorts | https://youtube.com/shorts/litElF68U0M | Windows, Computer | ✅ |
 | 2026-12-06 | 5 Excel Tricks That Save You HOURS ⚡ #shorts | https://youtube.com/shorts/zZCZxyzewxQ | Excel | ✅ |
 | 2026-12-06 | 5 Chrome Shortcuts You NEED to Know 🚀 #shorts | https://youtube.com/shorts/qJjDWTJVSCY | Internet, Computer | ✅ |
-| 2026-12-07 10:00 | 5 File Explorer Shortcuts You'll Use Daily 📁 #shorts | ⏳ pending upload (Zapier throttled) | Computer | ✅ https://tiktok.com/@nexoratechx0/video/7716453610279701781 |
-| 2026-12-07 16:00 | 5 Excel Formatting Shortcuts Pros Use 📊 #shorts | ⏳ pending upload (scheduled slot) | Excel | — (TikTok removed) |
-| 2026-12-08 10:00 | 5 Microsoft Word Shortcuts You Need 📝 #shorts | ⏳ pending upload (scheduled slot) | Word & PowerPoint | — (TikTok removed) |
-| 2026-12-08 16:00 | 5 Windows Multitasking Shortcuts 🪟 #shorts | ⏳ pending upload (scheduled slot) | Windows | — (TikTok removed) |
-| 2026-12-09 10:00 | 5 Google Search Tricks You Should Know 🔍 #shorts | ⏳ pending upload (scheduled slot) | Internet | — (TikTok removed) |
-| 2026-12-09 16:00 | 5 Typing Shortcuts That Work Almost Everywhere ✍️ #shorts | ⏳ pending upload (scheduled slot) | Computer | — (TikTok removed) |
-| 2026-12-10 10:00 | 5 Excel Navigation Tricks to Move FAST 🚀 #shorts | ⏳ pending upload (scheduled slot) | Excel | — (TikTok removed) |
-| 2026-12-10 16:00 | 5 PowerPoint Shortcuts to Present Like a Pro 🎤 #shorts | ⏳ pending upload (scheduled slot) | Word & PowerPoint | — (TikTok removed) |
-| 2026-12-11 10:00 | 5 Hidden Windows Features You Missed 🤫 #shorts | ⏳ pending upload (scheduled slot) | Windows | — (TikTok removed) |
-| 2026-12-11 16:00 | 5 Online Safety Tips Everyone Needs 🔐 #shorts | ⏳ pending upload (scheduled slot) | Internet | — (TikTok removed) |
+| 2026-12-07 10:00 | 5 File Explorer Shortcuts You'll Use Daily 📁 #shorts | ✅ https://youtube.com/shorts/UCl_y9vjLMQ (Public) | Computer | ✅ https://tiktok.com/@nexoratechx0/video/7716453610279701781 |
+| 2026-12-07 16:00 | 5 Excel Formatting Shortcuts Pros Use 📊 #shorts | 🗓️ https://youtube.com/shorts/gZuAeZG_ulI (goes public at slot) | Excel | — (TikTok removed) |
+| 2026-12-08 10:00 | 5 Microsoft Word Shortcuts You Need 📝 #shorts | 🗓️ https://youtube.com/shorts/6AuzJWaX8Go (goes public at slot) | Word & PowerPoint | — (TikTok removed) |
+| 2026-12-08 16:00 | 5 Windows Multitasking Shortcuts 🪟 #shorts | 🗓️ https://youtube.com/shorts/mzy1GWEfG5w (goes public at slot) | Windows | — (TikTok removed) |
+| 2026-12-09 10:00 | 5 Google Search Tricks You Should Know 🔍 #shorts | 🗓️ https://youtube.com/shorts/OQlXb36OYxE (goes public at slot; thumbnail pending) | Internet | — (TikTok removed) |
+| 2026-12-09 16:00 | 5 Typing Shortcuts That Work Almost Everywhere ✍️ #shorts | ⏳ pending upload (Zapier limit) | Computer | — (TikTok removed) |
+| 2026-12-10 10:00 | 5 Excel Navigation Tricks to Move FAST 🚀 #shorts | ⏳ pending upload (Zapier limit) | Excel | — (TikTok removed) |
+| 2026-12-10 16:00 | 5 PowerPoint Shortcuts to Present Like a Pro 🎤 #shorts | ⏳ pending upload (Zapier limit) | Word & PowerPoint | — (TikTok removed) |
+| 2026-12-11 10:00 | 5 Hidden Windows Features You Missed 🤫 #shorts | ⏳ pending upload (Zapier limit) | Windows | — (TikTok removed) |
+| 2026-12-11 16:00 | 5 Online Safety Tips Everyone Needs 🔐 #shorts | ⏳ pending upload (Zapier limit) | Internet | — (TikTok removed) |
 
 ## Tools
 See `tools/README.md` — config-driven voice, video and thumbnail generators.
