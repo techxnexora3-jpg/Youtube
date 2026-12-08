@@ -1,0 +1,70 @@
+{
+ "accent": [
+  0,
+  196,
+  204
+ ],
+ "accent2": [
+  140,
+  60,
+  240
+ ],
+ "intro": [
+  "5 CANVA",
+  "DESIGN TIPS",
+  "for pro results"
+ ],
+ "tips": [
+  [
+   "2 Fonts",
+   "Limit Your Fonts",
+   "One for titles, one for text"
+  ],
+  [
+   "Contrast",
+   "High Contrast",
+   "Light text on dark, or reverse"
+  ],
+  [
+   "Align",
+   "Use the Guides",
+   "Line everything up"
+  ],
+  [
+   "Space",
+   "Leave White Space",
+   "Let your design breathe"
+  ],
+  [
+   "Colors",
+   "Same Colors",
+   "Reuse 2 or 3 colors"
+  ]
+ ],
+ "lines": [
+  "Five Canva design tips for pro results. Let's go!",
+  "One. Use only two fonts, one for titles, one for text.",
+  "Two. Use high contrast, so text is easy to read.",
+  "Three. Use the guides to line everything up.",
+  "Four. Leave white space, so your design can breathe.",
+  "Five. Reuse the same two or three colors.",
+  "Which one will you try? Comment below, and subscribe to Nexora Tech X!"
+ ],
+ "thumb": {
+  "line1": "5 CANVA",
+  "line2": "DESIGN TIPS",
+  "badge": "PRO RESULTS",
+  "v_keys": [
+   "2 Fonts",
+   "Contrast"
+  ]
+ },
+ "outro": [
+  "Which one",
+  "will you try?"
+ ],
+ "vo_dir": "/tmp/claude-0/s/138717735210/batch2/canva-design-tips/vo",
+ "work_dir": "/tmp/claude-0/s/138717735210/batch2/canva-design-tips",
+ "out": "/tmp/claude-0/s/138717735210/batch2/canva-design-tips/canva-design-tips.mp4",
+ "thumb_v_out": "/tmp/claude-0/s/138717735210/batch2/canva-design-tips/canva-design-tips_thumbnail.jpg"
+}

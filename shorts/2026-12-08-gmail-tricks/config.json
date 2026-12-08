@@ -1,0 +1,70 @@
+{
+ "accent": [
+  255,
+  80,
+  80
+ ],
+ "accent2": [
+  255,
+  200,
+  0
+ ],
+ "intro": [
+  "5 GMAIL",
+  "TRICKS",
+  "you should be using"
+ ],
+ "tips": [
+  [
+   "Undo Send",
+   "Undo Send",
+   "Up to 30 seconds, in Settings"
+  ],
+  [
+   "Schedule",
+   "Schedule Send",
+   "Send at the perfect time"
+  ],
+  [
+   "Snooze",
+   "Snooze Emails",
+   "Come back later"
+  ],
+  [
+   "has:attachment",
+   "Find Attachments",
+   "Search only emails with files"
+  ],
+  [
+   "larger:10M",
+   "Find Big Emails",
+   "Free up storage fast"
+  ]
+ ],
+ "lines": [
+  "Five Gmail tricks you should be using. Let's go!",
+  "One. Undo send. Set it up to thirty seconds in settings.",
+  "Two. Schedule send, to send at the perfect time.",
+  "Three. Snooze an email, and it comes back later.",
+  "Four. Search has attachment, to find emails with files.",
+  "Five. Search larger ten M, to find big emails.",
+  "Which one was new to you? Comment below, and subscribe to Nexora Tech X!"
+ ],
+ "thumb": {
+  "line1": "5 GMAIL",
+  "line2": "TRICKS",
+  "badge": "USE THEM NOW",
+  "v_keys": [
+   "Undo Send",
+   "larger:10M"
+  ]
+ },
+ "outro": [
+  "Which one",
+  "was new to you?"
+ ],
+ "vo_dir": "/tmp/claude-0/s/138717735210/batch2/gmail-tricks/vo",
+ "work_dir": "/tmp/claude-0/s/138717735210/batch2/gmail-tricks",
+ "out": "/tmp/claude-0/s/138717735210/batch2/gmail-tricks/gmail-tricks.mp4",
+ "thumb_v_out": "/tmp/claude-0/s/138717735210/batch2/gmail-tricks/gmail-tricks_thumbnail.jpg"
+}

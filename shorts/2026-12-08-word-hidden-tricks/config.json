@@ -1,0 +1,70 @@
+{
+ "accent": [
+  60,
+  140,
+  255
+ ],
+ "accent2": [
+  255,
+  120,
+  60
+ ],
+ "intro": [
+  "5 HIDDEN",
+  "WORD TRICKS",
+  "most people miss"
+ ],
+ "tips": [
+  [
+   "=rand()",
+   "Sample Text",
+   "Type it and press Enter"
+  ],
+  [
+   "Ctrl + Shift + C",
+   "Copy Formatting",
+   "Then paste it with Ctrl + Shift + V"
+  ],
+  [
+   "Ctrl + Space",
+   "Clear Formatting",
+   "Reset selected text style"
+  ],
+  [
+   "Alt + Shift + ↑",
+   "Move Paragraph",
+   "Shift it up or down"
+  ],
+  [
+   "F4",
+   "Repeat Last Action",
+   "Do it again in one tap"
+  ]
+ ],
+ "lines": [
+  "Five hidden Microsoft Word tricks. Let's go!",
+  "One. Type equals rand, brackets, and press Enter for sample text.",
+  "Two. Control Shift C copies formatting.",
+  "Three. Control Space clears text formatting.",
+  "Four. Alt Shift and arrow moves a paragraph.",
+  "Five. F4 repeats your last action.",
+  "Which one was new to you? Comment below, and subscribe to Nexora Tech X!"
+ ],
+ "thumb": {
+  "line1": "5 HIDDEN",
+  "line2": "WORD TRICKS",
+  "badge": "MOST PEOPLE MISS",
+  "v_keys": [
+   "=rand()",
+   "Ctrl + Space"
+  ]
+ },
+ "outro": [
+  "Which one",
+  "was new to you?"
+ ],
+ "vo_dir": "/tmp/claude-0/s/138717735210/batch2/word-hidden-tricks/vo",
+ "work_dir": "/tmp/claude-0/s/138717735210/batch2/word-hidden-tricks",
+ "out": "/tmp/claude-0/s/138717735210/batch2/word-hidden-tricks/word-hidden-tricks.mp4",
+ "thumb_v_out": "/tmp/claude-0/s/138717735210/batch2/word-hidden-tricks/word-hidden-tricks_thumbnail.jpg"
+}

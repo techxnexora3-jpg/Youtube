@@ -70,6 +70,14 @@ Add a video: YouTube API `POST playlistItems?part=snippet` with `{"snippet":{"pl
 | 2026-12-11 16:00 | 5 Online Safety Tips Everyone Needs 🔐 #shorts | ⏳ pending upload (Zapier limit) | Internet | — (TikTok removed) |
 | 2026-12-12 | 5 ChatGPT Prompt Tricks for Better Answers 🤖 #shorts | ⏳ pending upload (Zapier limit) | AI Tools | — |
 | 2026-12-12 | 5 Canva Shortcuts to Design Faster 🎨 #shorts | ⏳ pending upload (Zapier limit) | Canva | — |
+| 2026-12-08 | 5 Mouse Tricks You Didn't Know 🖱️ #shorts | ⏳ pending upload (Zapier limit) | Computer | — |
+| 2026-12-08 | 5 Excel Formulas Everyone Should Know 📊 #shorts | ⏳ pending upload (Zapier limit) | Excel | — |
+| 2026-12-08 | 5 Hidden Microsoft Word Tricks 📝 #shorts | ⏳ pending upload (Zapier limit) | Word & PowerPoint | — |
+| 2026-12-08 | 5 ChatGPT Features You're Not Using 🤖 #shorts | ⏳ pending upload (Zapier limit) | AI Tools | — |
+| 2026-12-08 | 5 Free Apps Every Windows PC Needs ⚙️ #shorts | ⏳ pending upload (Zapier limit) | Software | — |
+| 2026-12-08 | 5 Windows Shortcuts That Save Time ⏱️ #shorts | ⏳ pending upload (Zapier limit) | Windows | — |
+| 2026-12-08 | 5 Canva Design Tips for Pro Results 🎨 #shorts | ⏳ pending upload (Zapier limit) | Canva | — |
+| 2026-12-08 | 5 Gmail Tricks You Should Be Using 📧 #shorts | ⏳ pending upload (Zapier limit) | Internet | — |
 
 ## Tools
 See `tools/README.md` — config-driven voice, video and thumbnail generators.

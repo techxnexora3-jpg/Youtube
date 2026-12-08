@@ -1,0 +1,70 @@
+{
+ "accent": [
+  0,
+  229,
+  255
+ ],
+ "accent2": [
+  255,
+  46,
+  160
+ ],
+ "intro": [
+  "5 MOUSE",
+  "TRICKS",
+  "you didn't know"
+ ],
+ "tips": [
+  [
+   "Ctrl + Scroll",
+   "Zoom In & Out",
+   "Works in browsers, Word & more"
+  ],
+  [
+   "Shift + Scroll",
+   "Scroll Sideways",
+   "Move left and right fast"
+  ],
+  [
+   "Middle Click",
+   "Open in New Tab",
+   "Click any link with the wheel"
+  ],
+  [
+   "Double Click",
+   "Select a Word",
+   "Grab one word instantly"
+  ],
+  [
+   "Triple Click",
+   "Select Paragraph",
+   "Grab a whole paragraph"
+  ]
+ ],
+ "lines": [
+  "Five mouse tricks you probably didn't know. Let's go!",
+  "One. Hold Control and scroll to zoom in and out.",
+  "Two. Hold Shift and scroll to move sideways.",
+  "Three. Middle click a link to open it in a new tab.",
+  "Four. Double click to select a single word.",
+  "Five. Triple click to select a whole paragraph.",
+  "Which one was new to you? Comment below, and subscribe to Nexora Tech X!"
+ ],
+ "thumb": {
+  "line1": "5 MOUSE",
+  "line2": "TRICKS",
+  "badge": "YOU DIDN'T KNOW",
+  "v_keys": [
+   "Ctrl + Scroll",
+   "Middle Click"
+  ]
+ },
+ "outro": [
+  "Which one",
+  "was new to you?"
+ ],
+ "vo_dir": "/tmp/claude-0/s/138717735210/batch2/mouse-tricks/vo",
+ "work_dir": "/tmp/claude-0/s/138717735210/batch2/mouse-tricks",
+ "out": "/tmp/claude-0/s/138717735210/batch2/mouse-tricks/mouse-tricks.mp4",
+ "thumb_v_out": "/tmp/claude-0/s/138717735210/batch2/mouse-tricks/mouse-tricks_thumbnail.jpg"
+}

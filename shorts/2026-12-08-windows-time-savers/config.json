@@ -1,0 +1,70 @@
+{
+ "accent": [
+  0,
+  200,
+  255
+ ],
+ "accent2": [
+  255,
+  80,
+  80
+ ],
+ "intro": [
+  "5 WINDOWS",
+  "SHORTCUTS",
+  "that save time"
+ ],
+ "tips": [
+  [
+   "Win + E",
+   "File Explorer",
+   "Open your files instantly"
+  ],
+  [
+   "Win + I",
+   "Settings",
+   "Jump straight to Settings"
+  ],
+  [
+   "Ctrl + Shift + Esc",
+   "Task Manager",
+   "Fix frozen apps fast"
+  ],
+  [
+   "Win + PrtSc",
+   "Save Screenshot",
+   "Saved to Pictures > Screenshots"
+  ],
+  [
+   "Win + 1",
+   "Taskbar Apps",
+   "Open your first pinned app"
+  ]
+ ],
+ "lines": [
+  "Five Windows shortcuts that save time. Let's go!",
+  "One. Windows E opens File Explorer.",
+  "Two. Windows I opens Settings.",
+  "Three. Control Shift Escape opens Task Manager.",
+  "Four. Windows Print Screen saves a screenshot.",
+  "Five. Windows and a number opens that taskbar app.",
+  "Which one was new to you? Comment below, and subscribe to Nexora Tech X!"
+ ],
+ "thumb": {
+  "line1": "5 WINDOWS",
+  "line2": "SHORTCUTS",
+  "badge": "SAVE TIME",
+  "v_keys": [
+   "Win + E",
+   "Ctrl + Shift + Esc"
+  ]
+ },
+ "outro": [
+  "Which one",
+  "was new to you?"
+ ],
+ "vo_dir": "/tmp/claude-0/s/138717735210/batch2/windows-time-savers/vo",
+ "work_dir": "/tmp/claude-0/s/138717735210/batch2/windows-time-savers",
+ "out": "/tmp/claude-0/s/138717735210/batch2/windows-time-savers/windows-time-savers.mp4",
+ "thumb_v_out": "/tmp/claude-0/s/138717735210/batch2/windows-time-savers/windows-time-savers_thumbnail.jpg"
+}

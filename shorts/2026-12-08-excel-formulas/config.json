@@ -1,0 +1,70 @@
+{
+ "accent": [
+  33,
+  214,
+  120
+ ],
+ "accent2": [
+  255,
+  200,
+  0
+ ],
+ "intro": [
+  "5 EXCEL",
+  "FORMULAS",
+  "everyone should know"
+ ],
+ "tips": [
+  [
+   "=SUM",
+   "Add Numbers",
+   "Total any range of cells"
+  ],
+  [
+   "=AVERAGE",
+   "Find the Average",
+   "The mean in one step"
+  ],
+  [
+   "=IF",
+   "Make Decisions",
+   "Pass or fail, yes or no"
+  ],
+  [
+   "=COUNTIF",
+   "Count Matches",
+   "Count cells that meet a rule"
+  ],
+  [
+   "=XLOOKUP",
+   "Find Anything",
+   "Look up values (Excel 365)"
+  ]
+ ],
+ "lines": [
+  "Five Excel formulas everyone should know. Let's go!",
+  "One. SUM adds up any range of cells.",
+  "Two. AVERAGE finds the average in one step.",
+  "Three. IF makes decisions, like pass or fail.",
+  "Four. COUNTIF counts cells that match a rule.",
+  "Five. XLOOKUP finds any value in a table.",
+  "Which one do you use most? Comment below, and subscribe to Nexora Tech X!"
+ ],
+ "thumb": {
+  "line1": "5 EXCEL",
+  "line2": "FORMULAS",
+  "badge": "EVERYONE NEEDS",
+  "v_keys": [
+   "=XLOOKUP",
+   "=COUNTIF"
+  ]
+ },
+ "outro": [
+  "Which one",
+  "was new to you?"
+ ],
+ "vo_dir": "/tmp/claude-0/s/138717735210/batch2/excel-formulas/vo",
+ "work_dir": "/tmp/claude-0/s/138717735210/batch2/excel-formulas",
+ "out": "/tmp/claude-0/s/138717735210/batch2/excel-formulas/excel-formulas.mp4",
+ "thumb_v_out": "/tmp/claude-0/s/138717735210/batch2/excel-formulas/excel-formulas_thumbnail.jpg"
+}

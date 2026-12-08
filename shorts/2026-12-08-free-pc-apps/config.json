@@ -1,0 +1,70 @@
+{
+ "accent": [
+  255,
+  160,
+  0
+ ],
+ "accent2": [
+  0,
+  229,
+  255
+ ],
+ "intro": [
+  "5 FREE APPS",
+  "EVERY PC",
+  "needs"
+ ],
+ "tips": [
+  [
+   "7-Zip",
+   "Open Any Archive",
+   "ZIP, RAR, 7z and more"
+  ],
+  [
+   "VLC",
+   "Play Any Video",
+   "Almost every format works"
+  ],
+  [
+   "PowerToys",
+   "Power Tools",
+   "Free extras from Microsoft"
+  ],
+  [
+   "Everything",
+   "Instant File Search",
+   "Find files in a second"
+  ],
+  [
+   "ShareX",
+   "Pro Screenshots",
+   "Capture, record & edit"
+  ]
+ ],
+ "lines": [
+  "Five free apps every Windows PC needs. Let's go!",
+  "One. 7-Zip opens zip, rar and other archives.",
+  "Two. VLC plays almost any video format.",
+  "Three. PowerToys adds free power tools from Microsoft.",
+  "Four. Everything finds any file in a second.",
+  "Five. ShareX takes and edits pro screenshots.",
+  "Which one do you use? Comment below, and subscribe to Nexora Tech X!"
+ ],
+ "thumb": {
+  "line1": "5 FREE APPS",
+  "line2": "EVERY PC NEEDS",
+  "badge": "100% FREE",
+  "v_keys": [
+   "7-Zip",
+   "PowerToys"
+  ]
+ },
+ "outro": [
+  "Which one",
+  "do you use?"
+ ],
+ "vo_dir": "/tmp/claude-0/s/138717735210/batch2/free-pc-apps/vo",
+ "work_dir": "/tmp/claude-0/s/138717735210/batch2/free-pc-apps",
+ "out": "/tmp/claude-0/s/138717735210/batch2/free-pc-apps/free-pc-apps.mp4",
+ "thumb_v_out": "/tmp/claude-0/s/138717735210/batch2/free-pc-apps/free-pc-apps_thumbnail.jpg"
+}

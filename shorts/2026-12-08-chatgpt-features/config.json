@@ -1,0 +1,70 @@
+{
+ "accent": [
+  170,
+  90,
+  255
+ ],
+ "accent2": [
+  0,
+  229,
+  255
+ ],
+ "intro": [
+  "5 CHATGPT",
+  "FEATURES",
+  "you're not using"
+ ],
+ "tips": [
+  [
+   "Voice",
+   "Talk to It",
+   "Have a real conversation"
+  ],
+  [
+   "Image",
+   "Upload a Photo",
+   "Explain errors & screenshots"
+  ],
+  [
+   "Files",
+   "Analyze Files",
+   "PDFs, sheets & documents"
+  ],
+  [
+   "Instructions",
+   "Custom Instructions",
+   "Set your style once"
+  ],
+  [
+   "Temporary",
+   "Temporary Chat",
+   "Chats not saved to history"
+  ]
+ ],
+ "lines": [
+  "Five ChatGPT features you're not using. Let's go!",
+  "One. Voice mode lets you talk to it out loud.",
+  "Two. Upload a photo or screenshot, and ask about it.",
+  "Three. Upload files, like PDFs or sheets, to analyze them.",
+  "Four. Custom instructions set your style once.",
+  "Five. Temporary chat isn't saved to your history.",
+  "Which one will you try? Comment below, and subscribe to Nexora Tech X!"
+ ],
+ "thumb": {
+  "line1": "5 CHATGPT",
+  "line2": "FEATURES",
+  "badge": "YOU'RE NOT USING",
+  "v_keys": [
+   "Voice",
+   "Temporary"
+  ]
+ },
+ "outro": [
+  "Which one",
+  "will you try?"
+ ],
+ "vo_dir": "/tmp/claude-0/s/138717735210/batch2/chatgpt-features/vo",
+ "work_dir": "/tmp/claude-0/s/138717735210/batch2/chatgpt-features",
+ "out": "/tmp/claude-0/s/138717735210/batch2/chatgpt-features/chatgpt-features.mp4",
+ "thumb_v_out": "/tmp/claude-0/s/138717735210/batch2/chatgpt-features/chatgpt-features_thumbnail.jpg"
+}
