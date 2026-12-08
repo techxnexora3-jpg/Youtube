@@ -63,11 +63,11 @@ Add a video: YouTube API `POST playlistItems?part=snippet` with `{"snippet":{"pl
 | 2026-12-08 10:00 | 5 Microsoft Word Shortcuts You Need 📝 #shorts | ✅ https://youtube.com/shorts/6AuzJWaX8Go (Public) | Word & PowerPoint | — (TikTok removed) |
 | 2026-12-08 16:00 | 5 Windows Multitasking Shortcuts 🪟 #shorts | ✅ https://youtube.com/shorts/mzy1GWEfG5w (Public) | Windows | — (TikTok removed) |
 | 2026-12-09 10:00 | 5 Google Search Tricks You Should Know 🔍 #shorts | ✅ https://youtube.com/shorts/OQlXb36OYxE (Public) | Internet | — (TikTok removed) |
-| 2026-12-09 16:00 | 5 Typing Shortcuts That Work Almost Everywhere ✍️ #shorts | ⏳ pending upload (Zapier limit) | Computer | — (TikTok removed) |
-| 2026-12-10 10:00 | 5 Excel Navigation Tricks to Move FAST 🚀 #shorts | ⏳ pending upload (Zapier limit) | Excel | — (TikTok removed) |
-| 2026-12-10 16:00 | 5 PowerPoint Shortcuts to Present Like a Pro 🎤 #shorts | ⏳ pending upload (Zapier limit) | Word & PowerPoint | — (TikTok removed) |
-| 2026-12-11 10:00 | 5 Hidden Windows Features You Missed 🤫 #shorts | ⏳ pending upload (Zapier limit) | Windows | — (TikTok removed) |
-| 2026-12-11 16:00 | 5 Online Safety Tips Everyone Needs 🔐 #shorts | ⏳ pending upload (Zapier limit) | Internet | — (TikTok removed) |
+| 2026-12-09 16:00 | 5 Typing Shortcuts That Work Almost Everywhere ✍️ #shorts | ✅ Public 2026-12-08 — https://youtube.com/shorts/EdSGe6yZQzY (vertical thumbnail verified, in playlist) | Computer | — (TikTok removed) |
+| 2026-12-10 10:00 | 5 Excel Navigation Tricks to Move FAST 🚀 #shorts | ✅ Public 2026-12-08 — https://youtube.com/shorts/0nxIUPkMAtY (vertical thumbnail verified, in playlist) | Excel | — (TikTok removed) |
+| 2026-12-10 16:00 | 5 PowerPoint Shortcuts to Present Like a Pro 🎤 #shorts | ✅ Public 2026-12-08 — https://youtube.com/shorts/uM0Z5syGQoU (vertical thumbnail verified, in playlist) | Word & PowerPoint | — (TikTok removed) |
+| 2026-12-11 10:00 | 5 Hidden Windows Features You Missed 🤫 #shorts | ✅ Public 2026-12-08 — https://youtube.com/shorts/fxLSy-XVg9g (vertical thumbnail verified, in playlist) | Windows | — (TikTok removed) |
+| 2026-12-11 16:00 | 5 Online Safety Tips Everyone Needs 🔐 #shorts | ✅ Public 2026-12-08 — https://youtube.com/shorts/HhMlteTHY9E (vertical thumbnail verified, in playlist) | Internet | — (TikTok removed) |
 | 2026-12-12 | 5 ChatGPT Prompt Tricks for Better Answers 🤖 #shorts | ⏳ pending upload (Zapier limit) | AI Tools | — |
 | 2026-12-12 | 5 Canva Shortcuts to Design Faster 🎨 #shorts | ⏳ pending upload (Zapier limit) | Canva | — |
 | 2026-12-08 | 5 Mouse Tricks You Didn't Know 🖱️ #shorts | ⏳ pending upload (Zapier limit) | Computer | — |
