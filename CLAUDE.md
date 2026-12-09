@@ -19,6 +19,7 @@ Rules the channel owner has set. Follow them for every video.
 5. **Branding:** "NEXORATECHX" logo in the top-left corner; the intro gives the hook; the outro asks "Which one…?" plus SUBSCRIBE.
 
 19. **Always create a thumbnail for every video and save it** (owner, 2026-12-07): every Short gets its own vertical 1080×1920 thumbnail from `tools/make_thumb_v.py`, saved as `shorts/<date>-<topic>/<topic>_thumbnail.jpg` in this repo (committed and pushed), and set on YouTube right after upload. No video goes out without it; if setting it fails (429), retry later. **Verify:** a thumbnail set while the video is still processing may not stick as vertical. After upload, check `videos?part=snippet` — `snippet.thumbnails.shortsAspectRatio` must exist; if it doesn't, set the thumbnail again.
+20. **Owner's instruction 2026-12-09:** use the owner's 8 playlists for ALL videos — every video goes into its matching playlist (Computer, Excel, Word & PowerPoint, Windows, Internet, AI Tools, Software, Canva; IDs in the Playlists table). Target: **8 videos published on YouTube every day** (1 per playlist). Zapier allows ~5 uploads/day, so publish as many as it allows (oldest first) and tell the owner which are left for manual upload (`PUBLISH_NOW.md`).
 
 ## Upload rules
 6. **Claude uploads to YouTube itself**; the owner doesn't upload by hand.
