@@ -1,0 +1,70 @@
+{
+ "accent": [
+  0,
+  200,
+  255
+ ],
+ "accent2": [
+  170,
+  90,
+  255
+ ],
+ "intro": [
+  "5 WINDOWS",
+  "SHORTCUTS",
+  "power users love"
+ ],
+ "tips": [
+  [
+   "Win + R",
+   "Run Box",
+   "Open anything fast"
+  ],
+  [
+   "Win + M",
+   "Minimize All",
+   "Clear your screen"
+  ],
+  [
+   "Win + Ctrl + →",
+   "Switch Desktops",
+   "Move between virtual desktops"
+  ],
+  [
+   "Win + Shift + →",
+   "Move to Monitor",
+   "Send a window to your other screen"
+  ],
+  [
+   "Win + P",
+   "Display Mode",
+   "Duplicate or extend screens"
+  ]
+ ],
+ "lines": [
+  "Five Windows shortcuts power users love. Let's go!",
+  "One. Windows R opens the Run box.",
+  "Two. Windows M minimizes all windows.",
+  "Three. Windows Control and arrow switches desktops.",
+  "Four. Windows Shift and arrow moves a window to another monitor.",
+  "Five. Windows P changes your display mode.",
+  "Which one was new to you? Comment below, and subscribe to Nexora Tech X!"
+ ],
+ "thumb": {
+  "line1": "5 WINDOWS",
+  "line2": "SHORTCUTS",
+  "badge": "POWER USERS",
+  "v_keys": [
+   "Win + R",
+   "Win + P"
+  ]
+ },
+ "outro": [
+  "Which one",
+  "was new to you?"
+ ],
+ "vo_dir": ".",
+ "work_dir": ".",
+ "out": "windows-power-shortcuts.mp4",
+ "thumb_v_out": "windows-power-shortcuts_thumbnail.jpg"
+}

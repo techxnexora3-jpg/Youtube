@@ -1,0 +1,70 @@
+{
+ "accent": [
+  33,
+  214,
+  120
+ ],
+ "accent2": [
+  0,
+  200,
+  255
+ ],
+ "intro": [
+  "5 EXCEL",
+  "DATE FORMULAS",
+  "you need"
+ ],
+ "tips": [
+  [
+   "=TODAY()",
+   "Today's Date",
+   "Updates every day"
+  ],
+  [
+   "=NOW()",
+   "Date & Time",
+   "A live timestamp"
+  ],
+  [
+   "=NETWORKDAYS",
+   "Count Workdays",
+   "Skips the weekends"
+  ],
+  [
+   "=EOMONTH",
+   "End of Month",
+   "Last day of any month"
+  ],
+  [
+   "=WEEKDAY",
+   "Day of the Week",
+   "1 is Sunday by default"
+  ]
+ ],
+ "lines": [
+  "Five Excel date formulas you need. Let's go!",
+  "One. TODAY shows today's date, and updates daily.",
+  "Two. NOW shows the date and time.",
+  "Three. NETWORKDAYS counts workdays between two dates.",
+  "Four. EOMONTH gives the last day of a month.",
+  "Five. WEEKDAY tells you the day of the week.",
+  "Which one was new to you? Comment below, and subscribe to Nexora Tech X!"
+ ],
+ "thumb": {
+  "line1": "5 EXCEL",
+  "line2": "DATE FORMULAS",
+  "badge": "YOU NEED THESE",
+  "v_keys": [
+   "=TODAY()",
+   "=NETWORKDAYS"
+  ]
+ },
+ "outro": [
+  "Which one",
+  "was new to you?"
+ ],
+ "vo_dir": ".",
+ "work_dir": ".",
+ "out": "excel-date-formulas.mp4",
+ "thumb_v_out": "excel-date-formulas_thumbnail.jpg"
+}

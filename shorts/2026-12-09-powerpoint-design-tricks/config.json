@@ -1,0 +1,70 @@
+{
+ "accent": [
+  255,
+  120,
+  60
+ ],
+ "accent2": [
+  60,
+  140,
+  255
+ ],
+ "intro": [
+  "5 POWERPOINT",
+  "DESIGN TRICKS",
+  "pros use"
+ ],
+ "tips": [
+  [
+   "Designer",
+   "Design Ideas",
+   "Instant slide layouts"
+  ],
+  [
+   "Morph",
+   "Smooth Animation",
+   "Transitions > Morph"
+  ],
+  [
+   "Shift + Drag",
+   "Perfect Shapes",
+   "Perfect circles and squares"
+  ],
+  [
+   "Ctrl + Drag",
+   "Quick Copy",
+   "Drag out a copy of any object"
+  ],
+  [
+   "Format Painter",
+   "Paint Many Times",
+   "Double-click to keep it on"
+  ]
+ ],
+ "lines": [
+  "Five PowerPoint design tricks pros use. Let's go!",
+  "One. Designer gives you instant slide layouts.",
+  "Two. The Morph transition makes smooth animations.",
+  "Three. Hold Shift while drawing for perfect shapes.",
+  "Four. Hold Control and drag to copy an object.",
+  "Five. Double click Format Painter to use it many times.",
+  "Which one was new to you? Comment below, and subscribe to Nexora Tech X!"
+ ],
+ "thumb": {
+  "line1": "5 POWERPOINT",
+  "line2": "DESIGN TRICKS",
+  "badge": "PROS USE THESE",
+  "v_keys": [
+   "Morph",
+   "Designer"
+  ]
+ },
+ "outro": [
+  "Which one",
+  "was new to you?"
+ ],
+ "vo_dir": ".",
+ "work_dir": ".",
+ "out": "powerpoint-design-tricks.mp4",
+ "thumb_v_out": "powerpoint-design-tricks_thumbnail.jpg"
+}

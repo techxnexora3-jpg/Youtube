@@ -1,0 +1,70 @@
+{
+ "accent": [
+  0,
+  229,
+  255
+ ],
+ "accent2": [
+  255,
+  160,
+  0
+ ],
+ "intro": [
+  "5 WAYS TO",
+  "SPEED UP",
+  "a slow PC"
+ ],
+ "tips": [
+  [
+   "Startup Apps",
+   "Turn Off Startup Apps",
+   "Task Manager > Startup apps"
+  ],
+  [
+   "Restart",
+   "Restart Regularly",
+   "Clears memory and fixes glitches"
+  ],
+  [
+   "Storage Sense",
+   "Free Up Space",
+   "Settings > System > Storage"
+  ],
+  [
+   "Uninstall",
+   "Remove Unused Apps",
+   "Settings > Apps"
+  ],
+  [
+   "Update",
+   "Install Updates",
+   "Windows Update and drivers"
+  ]
+ ],
+ "lines": [
+  "Five ways to speed up a slow PC. Let's go!",
+  "One. Turn off startup apps in Task Manager.",
+  "Two. Restart your PC regularly to clear memory.",
+  "Three. Use Storage Sense to free up disk space.",
+  "Four. Uninstall apps you never use.",
+  "Five. Install Windows and driver updates.",
+  "Which one will you try? Comment below, and subscribe to Nexora Tech X!"
+ ],
+ "thumb": {
+  "line1": "SPEED UP",
+  "line2": "YOUR PC",
+  "badge": "5 EASY FIXES",
+  "v_keys": [
+   "Startup Apps",
+   "Storage Sense"
+  ]
+ },
+ "outro": [
+  "Which one",
+  "will you try?"
+ ],
+ "vo_dir": ".",
+ "work_dir": ".",
+ "out": "speed-up-slow-pc.mp4",
+ "thumb_v_out": "speed-up-slow-pc_thumbnail.jpg"
+}

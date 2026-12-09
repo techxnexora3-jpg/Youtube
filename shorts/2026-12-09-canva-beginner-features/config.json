@@ -1,0 +1,70 @@
+{
+ "accent": [
+  0,
+  196,
+  204
+ ],
+ "accent2": [
+  255,
+  46,
+  160
+ ],
+ "intro": [
+  "5 CANVA",
+  "FEATURES",
+  "beginners miss"
+ ],
+ "tips": [
+  [
+   "Styles",
+   "One-Click Styles",
+   "Fonts and colors in one click"
+  ],
+  [
+   "Frames",
+   "Photo Frames",
+   "Drop photos into shapes"
+  ],
+  [
+   "Grids",
+   "Clean Grids",
+   "Neat photo layouts"
+  ],
+  [
+   "Animate",
+   "Add Animation",
+   "Make text and photos move"
+  ],
+  [
+   "Charts",
+   "Add Charts",
+   "Elements > Charts"
+  ]
+ ],
+ "lines": [
+  "Five Canva features beginners miss. Let's go!",
+  "One. Styles change your fonts and colors in one click.",
+  "Two. Frames let you drop photos into shapes.",
+  "Three. Grids make clean photo layouts.",
+  "Four. Animate makes text and photos move.",
+  "Five. Add charts from the Elements tab.",
+  "Which one will you try? Comment below, and subscribe to Nexora Tech X!"
+ ],
+ "thumb": {
+  "line1": "5 CANVA",
+  "line2": "FEATURES",
+  "badge": "BEGINNERS MISS",
+  "v_keys": [
+   "Frames",
+   "Animate"
+  ]
+ },
+ "outro": [
+  "Which one",
+  "will you try?"
+ ],
+ "vo_dir": ".",
+ "work_dir": ".",
+ "out": "canva-beginner-features.mp4",
+ "thumb_v_out": "canva-beginner-features_thumbnail.jpg"
+}

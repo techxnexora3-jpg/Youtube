@@ -1,0 +1,70 @@
+{
+ "accent": [
+  255,
+  140,
+  0
+ ],
+ "accent2": [
+  0,
+  229,
+  255
+ ],
+ "intro": [
+  "5 HIDDEN",
+  "VLC TRICKS",
+  "you'll love"
+ ],
+ "tips": [
+  [
+   "[ and ]",
+   "Change Speed",
+   "Slower or faster playback"
+  ],
+  [
+   "Shift + S",
+   "Take a Snapshot",
+   "Saved to your Pictures folder"
+  ],
+  [
+   "Convert",
+   "Convert Videos",
+   "Media > Convert / Save"
+  ],
+  [
+   "Capture",
+   "Record Your Screen",
+   "Open Capture Device > Desktop"
+  ],
+  [
+   "E",
+   "Frame by Frame",
+   "Step one frame forward"
+  ]
+ ],
+ "lines": [
+  "Five hidden VLC tricks you'll love. Let's go!",
+  "One. Press the bracket keys to change playback speed.",
+  "Two. Shift S takes a snapshot of the video.",
+  "Three. Convert videos with Media, Convert and Save.",
+  "Four. Record your screen with Capture Device, Desktop.",
+  "Five. Press E to move frame by frame.",
+  "Which one was new to you? Comment below, and subscribe to Nexora Tech X!"
+ ],
+ "thumb": {
+  "line1": "5 HIDDEN",
+  "line2": "VLC TRICKS",
+  "badge": "FREE & POWERFUL",
+  "v_keys": [
+   "Shift + S",
+   "[ and ]"
+  ]
+ },
+ "outro": [
+  "Which one",
+  "was new to you?"
+ ],
+ "vo_dir": ".",
+ "work_dir": ".",
+ "out": "vlc-hidden-tricks.mp4",
+ "thumb_v_out": "vlc-hidden-tricks_thumbnail.jpg"
+}

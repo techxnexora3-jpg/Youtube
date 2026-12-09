@@ -1,0 +1,70 @@
+{
+ "accent": [
+  255,
+  60,
+  60
+ ],
+ "accent2": [
+  255,
+  200,
+  0
+ ],
+ "intro": [
+  "5 YOUTUBE",
+  "SHORTCUTS",
+  "you should know"
+ ],
+ "tips": [
+  [
+   "K",
+   "Play / Pause",
+   "Works on any video page"
+  ],
+  [
+   "J / L",
+   "Skip 10 Seconds",
+   "Back or forward"
+  ],
+  [
+   "M",
+   "Mute",
+   "Sound on or off"
+  ],
+  [
+   "Shift + >",
+   "Speed Up",
+   "Shift + < slows down"
+  ],
+  [
+   "C",
+   "Captions",
+   "Turn subtitles on or off"
+  ]
+ ],
+ "lines": [
+  "Five YouTube shortcuts you should know. Let's go!",
+  "One. Press K to play or pause.",
+  "Two. J and L skip back or forward ten seconds.",
+  "Three. Press M to mute.",
+  "Four. Shift and the greater than key speeds up the video.",
+  "Five. Press C to turn captions on or off.",
+  "Which one was new to you? Comment below, and subscribe to Nexora Tech X!"
+ ],
+ "thumb": {
+  "line1": "5 YOUTUBE",
+  "line2": "SHORTCUTS",
+  "badge": "ON YOUR KEYBOARD",
+  "v_keys": [
+   "K",
+   "J / L"
+  ]
+ },
+ "outro": [
+  "Which one",
+  "was new to you?"
+ ],
+ "vo_dir": ".",
+ "work_dir": ".",
+ "out": "youtube-shortcuts.mp4",
+ "thumb_v_out": "youtube-shortcuts_thumbnail.jpg"
+}

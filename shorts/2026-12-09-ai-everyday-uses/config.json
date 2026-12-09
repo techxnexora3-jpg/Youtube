@@ -1,0 +1,70 @@
+{
+ "accent": [
+  170,
+  90,
+  255
+ ],
+ "accent2": [
+  33,
+  214,
+  120
+ ],
+ "intro": [
+  "5 WAYS",
+  "TO USE AI",
+  "every day"
+ ],
+ "tips": [
+  [
+   "Summarize",
+   "Summarize Long Text",
+   "Articles, reports and emails"
+  ],
+  [
+   "Emails",
+   "Draft Emails",
+   "Polite replies in seconds"
+  ],
+  [
+   "Plan",
+   "Plan Your Week",
+   "To-do lists and schedules"
+  ],
+  [
+   "Learn",
+   "Explain Anything",
+   "Ask it to explain simply"
+  ],
+  [
+   "Translate",
+   "Translate Text",
+   "Between many languages"
+  ]
+ ],
+ "lines": [
+  "Five ways to use AI every day. Let's go!",
+  "One. Paste long text, and ask for a short summary.",
+  "Two. Ask it to draft a polite email reply.",
+  "Three. Ask it to plan your week, or make a to-do list.",
+  "Four. Ask it to explain any topic simply.",
+  "Five. Use it to translate text.",
+  "Which one will you try? Comment below, and subscribe to Nexora Tech X!"
+ ],
+ "thumb": {
+  "line1": "5 WAYS",
+  "line2": "TO USE AI",
+  "badge": "EVERY DAY",
+  "v_keys": [
+   "Summarize",
+   "Translate"
+  ]
+ },
+ "outro": [
+  "Which one",
+  "will you try?"
+ ],
+ "vo_dir": ".",
+ "work_dir": ".",
+ "out": "ai-everyday-uses.mp4",
+ "thumb_v_out": "ai-everyday-uses_thumbnail.jpg"
+}
