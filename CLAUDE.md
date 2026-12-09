@@ -69,13 +69,13 @@ Add a video: YouTube API `POST playlistItems?part=snippet` with `{"snippet":{"pl
 | 2026-12-10 16:00 | 5 PowerPoint Shortcuts to Present Like a Pro 🎤 #shorts | ✅ Public 2026-12-08 — https://youtube.com/shorts/uM0Z5syGQoU (vertical thumbnail verified, in playlist) | Word & PowerPoint | — (TikTok removed) |
 | 2026-12-11 10:00 | 5 Hidden Windows Features You Missed 🤫 #shorts | ✅ Public 2026-12-08 — https://youtube.com/shorts/fxLSy-XVg9g (vertical thumbnail verified, in playlist) | Windows | — (TikTok removed) |
 | 2026-12-11 16:00 | 5 Online Safety Tips Everyone Needs 🔐 #shorts | ✅ Public 2026-12-08 — https://youtube.com/shorts/HhMlteTHY9E (vertical thumbnail verified, in playlist) | Internet | — (TikTok removed) |
-| 2026-12-12 | 5 ChatGPT Prompt Tricks for Better Answers 🤖 #shorts | ⏳ pending upload (Zapier limit) | AI Tools | — |
-| 2026-12-12 | 5 Canva Shortcuts to Design Faster 🎨 #shorts | ⏳ pending upload (Zapier limit) | Canva | — |
+| 2026-12-12 | 5 ChatGPT Prompt Tricks for Better Answers 🤖 #shorts | ✅ Public 2026-12-09 — https://youtube.com/shorts/_Oq3wowYxKI (vertical thumbnail verified, in playlist) | AI Tools | — |
+| 2026-12-12 | 5 Canva Shortcuts to Design Faster 🎨 #shorts | ✅ Public 2026-12-09 — https://youtube.com/shorts/f2MIh8GlkYc (vertical thumbnail verified, in playlist) | Canva | — |
 | 2026-12-08 | 5 Mouse Tricks You Didn't Know 🖱️ #shorts | ⏳ pending upload (Zapier limit) | Computer | — |
-| 2026-12-08 | 5 Excel Formulas Everyone Should Know 📊 #shorts | ⏳ pending upload (Zapier limit) | Excel | — |
-| 2026-12-08 | 5 Hidden Microsoft Word Tricks 📝 #shorts | ⏳ pending upload (Zapier limit) | Word & PowerPoint | — |
+| 2026-12-08 | 5 Excel Formulas Everyone Should Know 📊 #shorts | ✅ Public 2026-12-09 — https://youtube.com/shorts/8mufopgOAG4 (vertical thumbnail verified, in playlist) | Excel | — |
+| 2026-12-08 | 5 Hidden Microsoft Word Tricks 📝 #shorts | ✅ Public 2026-12-09 — https://youtube.com/shorts/ZcU8gZ6MGes (vertical thumbnail verified, in playlist) | Word & PowerPoint | — |
 | 2026-12-08 | 5 ChatGPT Features You're Not Using 🤖 #shorts | ⏳ pending upload (Zapier limit) | AI Tools | — |
-| 2026-12-08 | 5 Free Apps Every Windows PC Needs ⚙️ #shorts | ⏳ pending upload (Zapier limit) | Software | — |
+| 2026-12-08 | 5 Free Apps Every Windows PC Needs ⚙️ #shorts | ✅ Public 2026-12-09 — https://youtube.com/shorts/j-oCZQ1RYE4 (vertical thumbnail verified, in playlist) | Software | — |
 | 2026-12-08 | 5 Windows Shortcuts That Save Time ⏱️ #shorts | ⏳ pending upload (Zapier limit) | Windows | — |
 | 2026-12-08 | 5 Canva Design Tips for Pro Results 🎨 #shorts | ⏳ pending upload (Zapier limit) | Canva | — |
 | 2026-12-08 | 5 Gmail Tricks You Should Be Using 📧 #shorts | ⏳ pending upload (Zapier limit) | Internet | — |
