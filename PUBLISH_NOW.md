@@ -1,6 +1,6 @@
 # Publish now — manual upload sheet
 
-13 videos waiting because Zapier's YouTube upload only allows about 5 a day. For each one in YouTube Studio: Create → Upload → video link below (download first) → paste title, description, tags → Category: Science & Technology → Not made for kids → set thumbnail → add to playlist → Public.
+21 videos waiting because Zapier's YouTube upload only allows about 5 a day. For each one in YouTube Studio: Create → Upload → video link below (download first) → paste title, description, tags → Category: Science & Technology → Not made for kids → set thumbnail → add to playlist → Public.
 
 Tell Claude which ones you uploaded so it doesn't upload them twice.
 
@@ -314,4 +314,196 @@ Get more out of Canva! 🎨 5 features beginners often miss:
 🔔 Subscribe to NEXORATECHX for daily tech tips, tricks & hacks.
 
 #shorts #canva #canvatips #graphicdesign #canvatutorial #designtips #techtips #nexoratechx
+```
+
+## 14. 5 Laptop Battery Tips That Really Work 🔋 #shorts
+
+- **Video:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-10-laptop-battery-tips/laptop-battery-tips.mp4
+- **Thumbnail:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-10-laptop-battery-tips/laptop-battery-tips_thumbnail.jpg
+- **Playlist:** 💻 Computer Tips & Tricks
+- **Tags:** laptop battery tips, battery life, laptop tips, save battery, energy saver, computer tips, tech tips, shorts, nexoratechx
+
+**Description:**
+
+```
+Make your laptop battery last longer! 🔋 5 tips that really work:
+
+1️⃣ Brightness — Lower Brightness (The screen uses the most power)
+2️⃣ Energy Saver — Turn On Energy Saver (Settings > System > Power & battery)
+3️⃣ Close Apps — Close Background Apps (Check Task Manager)
+4️⃣ Bluetooth — Turn Off Bluetooth (When you're not using it)
+5️⃣ Heat — Keep It Cool (Heat wears out the battery)
+
+💬 Which one will you try? Tell me in the comments!
+🔔 Subscribe to NEXORATECHX for daily tech tips, tricks & hacks.
+
+#shorts #laptop #batterylife #laptoptips #computertips #pctips #techtips #nexoratechx
+```
+
+## 15. 5 Excel Text Formulas That Clean Data 🧹 #shorts
+
+- **Video:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-10-excel-text-formulas/excel-text-formulas.mp4
+- **Thumbnail:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-10-excel-text-formulas/excel-text-formulas_thumbnail.jpg
+- **Playlist:** 📊 Microsoft Excel Tutorials
+- **Tags:** excel text formulas, excel trim, textjoin, excel proper, data cleaning, microsoft excel, tech tips, shorts, nexoratechx
+
+**Description:**
+
+```
+Clean messy data in seconds! 🧹 5 Excel text formulas you should know:
+
+1️⃣ =TRIM — Remove Extra Spaces (Cleans messy text)
+2️⃣ =PROPER — Fix Name Case (john smith → John Smith)
+3️⃣ =UPPER — ALL CAPS (Turn text into capitals)
+4️⃣ =LEFT — First Characters (Take letters from the left)
+5️⃣ =TEXTJOIN — Join Text (Combine cells with a separator)
+
+💬 Which one was new to you? Tell me in the comments!
+🔔 Subscribe to NEXORATECHX for daily tech tips, tricks & hacks.
+
+#shorts #excel #excelformulas #exceltips #datacleaning #microsoftexcel #techtips #nexoratechx
+```
+
+## 16. 5 Word Formatting Shortcuts to Save Time 📝 #shorts
+
+- **Video:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-10-word-formatting-shortcuts/word-formatting-shortcuts.mp4
+- **Thumbnail:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-10-word-formatting-shortcuts/word-formatting-shortcuts_thumbnail.jpg
+- **Playlist:** 📝 Microsoft Word & PowerPoint
+- **Tags:** word formatting, word shortcuts, microsoft word, keyboard shortcuts, office tips, ms word, tech tips, shorts, nexoratechx
+
+**Description:**
+
+```
+Format documents faster! 📝 5 Microsoft Word formatting shortcuts:
+
+1️⃣ Ctrl + 2 — Double Spacing (Ctrl + 1 for single)
+2️⃣ Ctrl + J — Justify Text (Clean, even edges)
+3️⃣ Ctrl + Shift + L — Bullet List (Start a list instantly)
+4️⃣ Ctrl + Shift + A — All Caps (Switch text to capitals)
+5️⃣ Ctrl + Shift + D — Double Underline (Make it stand out)
+
+💬 Which one was new to you? Tell me in the comments!
+🔔 Subscribe to NEXORATECHX for daily tech tips, tricks & hacks.
+
+#shorts #microsoftword #wordtips #keyboardshortcuts #officetips #productivity #techtips #nexoratechx
+```
+
+## 17. 5 Windows Settings You Should Turn On ⚙️ #shorts
+
+- **Video:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-10-windows-settings-to-turn-on/windows-settings-to-turn-on.mp4
+- **Thumbnail:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-10-windows-settings-to-turn-on/windows-settings-to-turn-on_thumbnail.jpg
+- **Playlist:** 🖥️ Windows Tips & Tricks
+- **Tags:** windows settings, windows 11 tips, file extensions, night light, clipboard history, pc tips, tech tips, shorts, nexoratechx
+
+**Description:**
+
+```
+Change these today! ⚙️ 5 Windows 11 settings you should turn on:
+
+1️⃣ Extensions — File Extensions (Explorer > View > Show)
+2️⃣ Hidden Items — Show Hidden Files (Explorer > View > Show)
+3️⃣ Clipboard — Clipboard History (Settings > System > Clipboard)
+4️⃣ Night Light — Night Light (Settings > System > Display)
+5️⃣ Do Not Disturb — Do Not Disturb (Settings > System > Notifications)
+
+💬 Which one will you try? Tell me in the comments!
+🔔 Subscribe to NEXORATECHX for daily tech tips, tricks & hacks.
+
+#shorts #windows11 #windowstips #windowssettings #pctips #productivity #techtips #nexoratechx
+```
+
+## 18. 5 Hidden Chrome Features You Should Use 🌐 #shorts
+
+- **Video:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-10-chrome-hidden-features/chrome-hidden-features.mp4
+- **Thumbnail:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-10-chrome-hidden-features/chrome-hidden-features_thumbnail.jpg
+- **Playlist:** 🌐 Internet Tips & Digital Skills
+- **Tags:** chrome features, google chrome tips, chrome tricks, tab groups, browser tips, internet tips, tech tips, shorts, nexoratechx
+
+**Description:**
+
+```
+Your browser can do more! 🌐 5 hidden Google Chrome features:
+
+1️⃣ Tab Groups — Group Your Tabs (Right-click a tab > Add to group)
+2️⃣ Pin Tab — Pin Tabs (Keep favorite sites open)
+3️⃣ Ctrl + Shift + A — Search Tabs (Find any open tab)
+4️⃣ Translate — Translate Pages (Right-click > Translate)
+5️⃣ Reading Mode — Reading Mode (Clean text in the side panel)
+
+💬 Which one was new to you? Tell me in the comments!
+🔔 Subscribe to NEXORATECHX for daily tech tips, tricks & hacks.
+
+#shorts #chrome #googlechrome #browsertips #internettips #digitalskills #techtips #nexoratechx
+```
+
+## 19. 5 AI Mistakes Everyone Makes 🤖 #shorts
+
+- **Video:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-10-ai-mistakes-to-avoid/ai-mistakes-to-avoid.mp4
+- **Thumbnail:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-10-ai-mistakes-to-avoid/ai-mistakes-to-avoid_thumbnail.jpg
+- **Playlist:** 🤖 AI Tools & ChatGPT Tutorials
+- **Tags:** ai mistakes, chatgpt tips, ai tools, how to use ai, ai safety, artificial intelligence, tech tips, shorts, nexoratechx
+
+**Description:**
+
+```
+Using AI tools like ChatGPT? 🤖 Avoid these 5 common mistakes:
+
+1️⃣ Facts — Trusting Every Fact (Check important answers)
+2️⃣ Privacy — Sharing Private Data (No passwords or personal info)
+3️⃣ Vague — Vague Prompts (Be clear and specific)
+4️⃣ Context — No Context (Say who it's for and why)
+5️⃣ Editing — Skipping Edits (Always review the result)
+
+💬 Which one have you made? Tell me in the comments!
+🔔 Subscribe to NEXORATECHX for daily tech tips, tricks & hacks.
+
+#shorts #ai #chatgpt #aitools #aitips #artificialintelligence #techtips #nexoratechx
+```
+
+## 20. 5 Tips to Install Software Safely 🛡️ #shorts
+
+- **Video:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-10-install-software-safely/install-software-safely.mp4
+- **Thumbnail:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-10-install-software-safely/install-software-safely_thumbnail.jpg
+- **Playlist:** ⚙️ Software Tips & Installation Guides
+- **Tags:** install software safely, safe downloads, winget, microsoft store, pc security, software tips, tech tips, shorts, nexoratechx
+
+**Description:**
+
+```
+Stay safe when installing apps! 🛡️ 5 tips for safe software downloads:
+
+1️⃣ Official Site — Use the Official Site (Download from the real maker)
+2️⃣ Fake Buttons — Avoid Fake Buttons (Ads that say Download)
+3️⃣ Uncheck — Uncheck Extra Offers (Skip bundled toolbars)
+4️⃣ Store / winget — Use Microsoft Store (Or winget install)
+5️⃣ Scan — Scan the File (Windows Security)
+
+💬 Which one do you use? Tell me in the comments!
+🔔 Subscribe to NEXORATECHX for daily tech tips, tricks & hacks.
+
+#shorts #software #pcsecurity #windows11 #installation #pctips #techtips #nexoratechx
+```
+
+## 21. 5 Canva Text Tricks for Eye-Catching Designs ✍️ #shorts
+
+- **Video:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-10-canva-text-tricks/canva-text-tricks.mp4
+- **Thumbnail:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-10-canva-text-tricks/canva-text-tricks_thumbnail.jpg
+- **Playlist:** 🎨 Graphic Design & Canva Tutorials
+- **Tags:** canva text, canva tips, canva tutorial, curved text canva, text effects, graphic design, tech tips, shorts, nexoratechx
+
+**Description:**
+
+```
+Make your text pop in Canva! ✍️ 5 easy text tricks:
+
+1️⃣ Effects — Text Effects (Shadow, outline, neon & more)
+2️⃣ Curve — Curve Text (Effects > Curve)
+3️⃣ Combos — Font Combinations (Ready-made pairs in the Text tab)
+4️⃣ Spacing — Letter Spacing (Use the Spacing button)
+5️⃣ Ctrl + Shift + K — Uppercase (Switch text to capitals)
+
+💬 Which one will you try? Tell me in the comments!
+🔔 Subscribe to NEXORATECHX for daily tech tips, tricks & hacks.
+
+#shorts #canva #canvatips #graphicdesign #canvatutorial #typography #techtips #nexoratechx
 ```

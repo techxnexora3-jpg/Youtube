@@ -1,0 +1,70 @@
+{
+ "accent": [
+  66,
+  133,
+  244
+ ],
+ "accent2": [
+  52,
+  168,
+  83
+ ],
+ "intro": [
+  "5 HIDDEN",
+  "CHROME",
+  "features"
+ ],
+ "tips": [
+  [
+   "Tab Groups",
+   "Group Your Tabs",
+   "Right-click a tab > Add to group"
+  ],
+  [
+   "Pin Tab",
+   "Pin Tabs",
+   "Keep favorite sites open"
+  ],
+  [
+   "Ctrl + Shift + A",
+   "Search Tabs",
+   "Find any open tab"
+  ],
+  [
+   "Translate",
+   "Translate Pages",
+   "Right-click > Translate"
+  ],
+  [
+   "Reading Mode",
+   "Reading Mode",
+   "Clean text in the side panel"
+  ]
+ ],
+ "lines": [
+  "Five hidden Chrome features you should use. Let's go!",
+  "One. Group your tabs. Right click a tab and add it to a group.",
+  "Two. Pin tabs you always use.",
+  "Three. Control Shift A searches your open tabs.",
+  "Four. Right click to translate any page.",
+  "Five. Reading mode shows clean text in the side panel.",
+  "Which one was new to you? Comment below, and subscribe to Nexora Tech X!"
+ ],
+ "thumb": {
+  "line1": "5 HIDDEN",
+  "line2": "CHROME FEATURES",
+  "badge": "USE THEM NOW",
+  "v_keys": [
+   "Tab Groups",
+   "Ctrl + Shift + A"
+  ]
+ },
+ "outro": [
+  "Which one",
+  "was new to you?"
+ ],
+ "vo_dir": ".",
+ "work_dir": ".",
+ "out": "chrome-hidden-features.mp4",
+ "thumb_v_out": "chrome-hidden-features_thumbnail.jpg"
+}

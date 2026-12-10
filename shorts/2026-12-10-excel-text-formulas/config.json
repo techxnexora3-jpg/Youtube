@@ -1,0 +1,70 @@
+{
+ "accent": [
+  33,
+  214,
+  120
+ ],
+ "accent2": [
+  255,
+  120,
+  60
+ ],
+ "intro": [
+  "5 EXCEL",
+  "TEXT FORMULAS",
+  "that clean data"
+ ],
+ "tips": [
+  [
+   "=TRIM",
+   "Remove Extra Spaces",
+   "Cleans messy text"
+  ],
+  [
+   "=PROPER",
+   "Fix Name Case",
+   "john smith → John Smith"
+  ],
+  [
+   "=UPPER",
+   "ALL CAPS",
+   "Turn text into capitals"
+  ],
+  [
+   "=LEFT",
+   "First Characters",
+   "Take letters from the left"
+  ],
+  [
+   "=TEXTJOIN",
+   "Join Text",
+   "Combine cells with a separator"
+  ]
+ ],
+ "lines": [
+  "Five Excel text formulas that clean your data. Let's go!",
+  "One. TRIM removes extra spaces.",
+  "Two. PROPER fixes names into proper case.",
+  "Three. UPPER turns text into capital letters.",
+  "Four. LEFT takes characters from the left.",
+  "Five. TEXTJOIN combines cells with a separator.",
+  "Which one was new to you? Comment below, and subscribe to Nexora Tech X!"
+ ],
+ "thumb": {
+  "line1": "5 EXCEL",
+  "line2": "TEXT FORMULAS",
+  "badge": "CLEAN YOUR DATA",
+  "v_keys": [
+   "=TRIM",
+   "=TEXTJOIN"
+  ]
+ },
+ "outro": [
+  "Which one",
+  "was new to you?"
+ ],
+ "vo_dir": ".",
+ "work_dir": ".",
+ "out": "excel-text-formulas.mp4",
+ "thumb_v_out": "excel-text-formulas_thumbnail.jpg"
+}

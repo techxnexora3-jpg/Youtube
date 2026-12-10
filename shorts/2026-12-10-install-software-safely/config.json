@@ -1,0 +1,70 @@
+{
+ "accent": [
+  255,
+  160,
+  0
+ ],
+ "accent2": [
+  33,
+  214,
+  120
+ ],
+ "intro": [
+  "5 TIPS TO",
+  "INSTALL SOFTWARE",
+  "safely"
+ ],
+ "tips": [
+  [
+   "Official Site",
+   "Use the Official Site",
+   "Download from the real maker"
+  ],
+  [
+   "Fake Buttons",
+   "Avoid Fake Buttons",
+   "Ads that say Download"
+  ],
+  [
+   "Uncheck",
+   "Uncheck Extra Offers",
+   "Skip bundled toolbars"
+  ],
+  [
+   "Store / winget",
+   "Use Microsoft Store",
+   "Or winget install"
+  ],
+  [
+   "Scan",
+   "Scan the File",
+   "Windows Security"
+  ]
+ ],
+ "lines": [
+  "Five tips to install software safely. Let's go!",
+  "One. Download only from the official website.",
+  "Two. Avoid fake download buttons in ads.",
+  "Three. Uncheck extra offers in the installer.",
+  "Four. Use the Microsoft Store, or winget.",
+  "Five. Scan files with Windows Security.",
+  "Which one do you use? Comment below, and subscribe to Nexora Tech X!"
+ ],
+ "thumb": {
+  "line1": "INSTALL",
+  "line2": "SAFELY",
+  "badge": "5 TIPS",
+  "v_keys": [
+   "Official Site",
+   "Scan"
+  ]
+ },
+ "outro": [
+  "Which one",
+  "do you use?"
+ ],
+ "vo_dir": ".",
+ "work_dir": ".",
+ "out": "install-software-safely.mp4",
+ "thumb_v_out": "install-software-safely_thumbnail.jpg"
+}

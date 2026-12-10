@@ -1,0 +1,70 @@
+{
+ "accent": [
+  0,
+  196,
+  204
+ ],
+ "accent2": [
+  255,
+  200,
+  0
+ ],
+ "intro": [
+  "5 CANVA",
+  "TEXT TRICKS",
+  "that pop"
+ ],
+ "tips": [
+  [
+   "Effects",
+   "Text Effects",
+   "Shadow, outline, neon & more"
+  ],
+  [
+   "Curve",
+   "Curve Text",
+   "Effects > Curve"
+  ],
+  [
+   "Combos",
+   "Font Combinations",
+   "Ready-made pairs in the Text tab"
+  ],
+  [
+   "Spacing",
+   "Letter Spacing",
+   "Use the Spacing button"
+  ],
+  [
+   "Ctrl + Shift + K",
+   "Uppercase",
+   "Switch text to capitals"
+  ]
+ ],
+ "lines": [
+  "Five Canva text tricks for eye catching designs. Let's go!",
+  "One. Add text effects, like shadow or neon.",
+  "Two. Curve your text with the Curve effect.",
+  "Three. Use ready made font combinations.",
+  "Four. Change letter spacing with the Spacing button.",
+  "Five. Control Shift K makes text uppercase.",
+  "Which one will you try? Comment below, and subscribe to Nexora Tech X!"
+ ],
+ "thumb": {
+  "line1": "5 CANVA",
+  "line2": "TEXT TRICKS",
+  "badge": "MAKE IT POP",
+  "v_keys": [
+   "Curve",
+   "Effects"
+  ]
+ },
+ "outro": [
+  "Which one",
+  "will you try?"
+ ],
+ "vo_dir": ".",
+ "work_dir": ".",
+ "out": "canva-text-tricks.mp4",
+ "thumb_v_out": "canva-text-tricks_thumbnail.jpg"
+}

@@ -1,0 +1,70 @@
+{
+ "accent": [
+  0,
+  200,
+  255
+ ],
+ "accent2": [
+  255,
+  120,
+  60
+ ],
+ "intro": [
+  "5 WINDOWS",
+  "SETTINGS",
+  "you should turn on"
+ ],
+ "tips": [
+  [
+   "Extensions",
+   "File Extensions",
+   "Explorer > View > Show"
+  ],
+  [
+   "Hidden Items",
+   "Show Hidden Files",
+   "Explorer > View > Show"
+  ],
+  [
+   "Clipboard",
+   "Clipboard History",
+   "Settings > System > Clipboard"
+  ],
+  [
+   "Night Light",
+   "Night Light",
+   "Settings > System > Display"
+  ],
+  [
+   "Do Not Disturb",
+   "Do Not Disturb",
+   "Settings > System > Notifications"
+  ]
+ ],
+ "lines": [
+  "Five Windows settings you should turn on. Let's go!",
+  "One. Show file name extensions in File Explorer.",
+  "Two. Show hidden items in File Explorer.",
+  "Three. Turn on clipboard history in Settings.",
+  "Four. Turn on Night light to protect your eyes.",
+  "Five. Use Do not disturb to focus.",
+  "Which one will you try? Comment below, and subscribe to Nexora Tech X!"
+ ],
+ "thumb": {
+  "line1": "5 WINDOWS",
+  "line2": "SETTINGS",
+  "badge": "TURN THESE ON",
+  "v_keys": [
+   "Night Light",
+   "Clipboard"
+  ]
+ },
+ "outro": [
+  "Which one",
+  "will you try?"
+ ],
+ "vo_dir": ".",
+ "work_dir": ".",
+ "out": "windows-settings-to-turn-on.mp4",
+ "thumb_v_out": "windows-settings-to-turn-on_thumbnail.jpg"
+}

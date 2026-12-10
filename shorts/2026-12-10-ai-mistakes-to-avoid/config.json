@@ -1,0 +1,70 @@
+{
+ "accent": [
+  170,
+  90,
+  255
+ ],
+ "accent2": [
+  255,
+  80,
+  80
+ ],
+ "intro": [
+  "5 AI",
+  "MISTAKES",
+  "everyone makes"
+ ],
+ "tips": [
+  [
+   "Facts",
+   "Trusting Every Fact",
+   "Check important answers"
+  ],
+  [
+   "Privacy",
+   "Sharing Private Data",
+   "No passwords or personal info"
+  ],
+  [
+   "Vague",
+   "Vague Prompts",
+   "Be clear and specific"
+  ],
+  [
+   "Context",
+   "No Context",
+   "Say who it's for and why"
+  ],
+  [
+   "Editing",
+   "Skipping Edits",
+   "Always review the result"
+  ]
+ ],
+ "lines": [
+  "Five AI mistakes everyone makes. Let's go!",
+  "One. Trusting every fact. Check important answers.",
+  "Two. Sharing private data, like passwords.",
+  "Three. Writing vague prompts. Be specific.",
+  "Four. Giving no context. Say who it's for.",
+  "Five. Skipping edits. Always review the result.",
+  "Which one have you made? Comment below, and subscribe to Nexora Tech X!"
+ ],
+ "thumb": {
+  "line1": "5 AI",
+  "line2": "MISTAKES",
+  "badge": "AVOID THESE",
+  "v_keys": [
+   "Privacy",
+   "Facts"
+  ]
+ },
+ "outro": [
+  "Which one",
+  "have you made?"
+ ],
+ "vo_dir": ".",
+ "work_dir": ".",
+ "out": "ai-mistakes-to-avoid.mp4",
+ "thumb_v_out": "ai-mistakes-to-avoid_thumbnail.jpg"
+}

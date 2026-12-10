@@ -1,0 +1,70 @@
+{
+ "accent": [
+  60,
+  140,
+  255
+ ],
+ "accent2": [
+  255,
+  200,
+  0
+ ],
+ "intro": [
+  "5 WORD",
+  "FORMATTING",
+  "shortcuts"
+ ],
+ "tips": [
+  [
+   "Ctrl + 2",
+   "Double Spacing",
+   "Ctrl + 1 for single"
+  ],
+  [
+   "Ctrl + J",
+   "Justify Text",
+   "Clean, even edges"
+  ],
+  [
+   "Ctrl + Shift + L",
+   "Bullet List",
+   "Start a list instantly"
+  ],
+  [
+   "Ctrl + Shift + A",
+   "All Caps",
+   "Switch text to capitals"
+  ],
+  [
+   "Ctrl + Shift + D",
+   "Double Underline",
+   "Make it stand out"
+  ]
+ ],
+ "lines": [
+  "Five Word formatting shortcuts to save time. Let's go!",
+  "One. Control 2 sets double line spacing.",
+  "Two. Control J justifies your text.",
+  "Three. Control Shift L starts a bullet list.",
+  "Four. Control Shift A makes text all caps.",
+  "Five. Control Shift D adds a double underline.",
+  "Which one was new to you? Comment below, and subscribe to Nexora Tech X!"
+ ],
+ "thumb": {
+  "line1": "5 WORD",
+  "line2": "FORMATTING",
+  "badge": "SHORTCUTS",
+  "v_keys": [
+   "Ctrl + J",
+   "Ctrl + 2"
+  ]
+ },
+ "outro": [
+  "Which one",
+  "was new to you?"
+ ],
+ "vo_dir": ".",
+ "work_dir": ".",
+ "out": "word-formatting-shortcuts.mp4",
+ "thumb_v_out": "word-formatting-shortcuts_thumbnail.jpg"
+}

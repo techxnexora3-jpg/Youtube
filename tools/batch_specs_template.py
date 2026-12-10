@@ -1,82 +1,17 @@
 import json, os
-B="/tmp/claude-0/s/138717735210/batch2"
+B="/tmp/claude-0/s/138717735210/batch4"
 CTA="💬 Which one was new to you? Tell me in the comments!\n🔔 Subscribe to NEXORATECHX for daily tech tips, tricks & hacks."
-V=[
-dict(slug="mouse-tricks",playlist="PLAeqGajIjBrA",title="5 Mouse Tricks You Didn't Know 🖱️ #shorts",accent=[0,229,255],accent2=[255,46,160],
- intro=["5 MOUSE","TRICKS","you didn't know"],
- tips=[["Ctrl + Scroll","Zoom In & Out","Works in browsers, Word & more"],["Shift + Scroll","Scroll Sideways","Move left and right fast"],["Middle Click","Open in New Tab","Click any link with the wheel"],["Double Click","Select a Word","Grab one word instantly"],["Triple Click","Select Paragraph","Grab a whole paragraph"]],
- lines=["Five mouse tricks you probably didn't know. Let's go!","One. Hold Control and scroll to zoom in and out.","Two. Hold Shift and scroll to move sideways.","Three. Middle click a link to open it in a new tab.","Four. Double click to select a single word.","Five. Triple click to select a whole paragraph.","Which one was new to you? Comment below, and subscribe to Nexora Tech X!"],
- thumb=dict(line1="5 MOUSE",line2="TRICKS",badge="YOU DIDN'T KNOW",v_keys=["Ctrl + Scroll","Middle Click"]),
- hashtags="#shorts #mousetricks #pctips #computertips #productivity #techhacks #techtips #nexoratechx",
- tags=["mouse tricks","mouse tips","computer tips","pc tips","productivity","tech hacks","tech tips","shorts","nexoratechx"],
- hook="Your mouse can do way more than click! 🖱️ 5 hidden mouse tricks:"),
-dict(slug="excel-formulas",playlist="PLeoZ6PU0o1iE",title="5 Excel Formulas Everyone Should Know 📊 #shorts",accent=[33,214,120],accent2=[255,200,0],
- intro=["5 EXCEL","FORMULAS","everyone should know"],
- tips=[["=SUM","Add Numbers","Total any range of cells"],["=AVERAGE","Find the Average","The mean in one step"],["=IF","Make Decisions","Pass or fail, yes or no"],["=COUNTIF","Count Matches","Count cells that meet a rule"],["=XLOOKUP","Find Anything","Look up values (Excel 365)"]],
- lines=["Five Excel formulas everyone should know. Let's go!","One. SUM adds up any range of cells.","Two. AVERAGE finds the average in one step.","Three. IF makes decisions, like pass or fail.","Four. COUNTIF counts cells that match a rule.","Five. XLOOKUP finds any value in a table.","Which one do you use most? Comment below, and subscribe to Nexora Tech X!"],
- thumb=dict(line1="5 EXCEL",line2="FORMULAS",badge="EVERYONE NEEDS",v_keys=["=XLOOKUP","=COUNTIF"]),
- hashtags="#shorts #excel #excelformulas #exceltips #microsoftexcel #spreadsheets #techtips #nexoratechx",
- tags=["excel formulas","excel functions","excel tips","xlookup","countif","microsoft excel","tech tips","shorts","nexoratechx"],
- hook="Master the Excel basics! 📊 5 formulas everyone should know:"),
-dict(slug="word-hidden-tricks",playlist="PLFb9ZULlSg2g",title="5 Hidden Microsoft Word Tricks 📝 #shorts",accent=[60,140,255],accent2=[255,120,60],
- intro=["5 HIDDEN","WORD TRICKS","most people miss"],
- tips=[["=rand()","Sample Text","Type it and press Enter"],["Ctrl + Shift + C","Copy Formatting","Then paste it with Ctrl + Shift + V"],["Ctrl + Space","Clear Formatting","Reset selected text style"],["Alt + Shift + ↑","Move Paragraph","Shift it up or down"],["F4","Repeat Last Action","Do it again in one tap"]],
- lines=["Five hidden Microsoft Word tricks. Let's go!","One. Type equals rand, brackets, and press Enter for sample text.","Two. Control Shift C copies formatting.","Three. Control Space clears text formatting.","Four. Alt Shift and arrow moves a paragraph.","Five. F4 repeats your last action.","Which one was new to you? Comment below, and subscribe to Nexora Tech X!"],
- thumb=dict(line1="5 HIDDEN",line2="WORD TRICKS",badge="MOST PEOPLE MISS",v_keys=["=rand()","Ctrl + Space"]),
- hashtags="#shorts #microsoftword #wordtips #wordtricks #officetips #productivity #techtips #nexoratechx",
- tags=["microsoft word","word tricks","word tips","hidden features","office tips","ms word","tech tips","shorts","nexoratechx"],
- hook="Word has secret tricks! 📝 5 hidden Microsoft Word features most people miss:"),
-dict(slug="chatgpt-features",playlist="PLYYb7paPDo7Y",title="5 ChatGPT Features You're Not Using 🤖 #shorts",accent=[170,90,255],accent2=[0,229,255],
- intro=["5 CHATGPT","FEATURES","you're not using"],
- tips=[["Voice","Talk to It","Have a real conversation"],["Image","Upload a Photo","Explain errors & screenshots"],["Files","Analyze Files","PDFs, sheets & documents"],["Instructions","Custom Instructions","Set your style once"],["Temporary","Temporary Chat","Chats not saved to history"]],
- lines=["Five ChatGPT features you're not using. Let's go!","One. Voice mode lets you talk to it out loud.","Two. Upload a photo or screenshot, and ask about it.","Three. Upload files, like PDFs or sheets, to analyze them.","Four. Custom instructions set your style once.","Five. Temporary chat isn't saved to your history.","Which one will you try? Comment below, and subscribe to Nexora Tech X!"],
- outro=["Which one","will you try?"],
- thumb=dict(line1="5 CHATGPT",line2="FEATURES",badge="YOU'RE NOT USING",v_keys=["Voice","Temporary"]),
- hashtags="#shorts #chatgpt #ai #aitools #chatgpttips #artificialintelligence #techtips #nexoratechx",
- tags=["chatgpt","chatgpt features","chatgpt tips","ai tools","voice mode","artificial intelligence","tech tips","shorts","nexoratechx"],
- hook="Get more out of ChatGPT! 🤖 5 features most people never use:"),
-dict(slug="free-pc-apps",playlist="PLH1vs6aliHIQ",title="5 Free Apps Every Windows PC Needs ⚙️ #shorts",accent=[255,160,0],accent2=[0,229,255],
- intro=["5 FREE APPS","EVERY PC","needs"],
- tips=[["7-Zip","Open Any Archive","ZIP, RAR, 7z and more"],["VLC","Play Any Video","Almost every format works"],["PowerToys","Power Tools","Free extras from Microsoft"],["Everything","Instant File Search","Find files in a second"],["ShareX","Pro Screenshots","Capture, record & edit"]],
- lines=["Five free apps every Windows PC needs. Let's go!","One. 7-Zip opens zip, rar and other archives.","Two. VLC plays almost any video format.","Three. PowerToys adds free power tools from Microsoft.","Four. Everything finds any file in a second.","Five. ShareX takes and edits pro screenshots.","Which one do you use? Comment below, and subscribe to Nexora Tech X!"],
- outro=["Which one","do you use?"],
- thumb=dict(line1="5 FREE APPS",line2="EVERY PC NEEDS",badge="100% FREE",v_keys=["7-Zip","PowerToys"]),
- hashtags="#shorts #freesoftware #windowsapps #pctips #freeapps #software #techtips #nexoratechx",
- tags=["free apps","free software","windows apps","best pc apps","7-zip","vlc","powertoys","shorts","nexoratechx"],
- hook="Install these first! ⚙️ 5 free apps every Windows PC needs:"),
-dict(slug="windows-time-savers",playlist="PLRvjyjR2nRFo",title="5 Windows Shortcuts That Save Time ⏱️ #shorts",accent=[0,200,255],accent2=[255,80,80],
- intro=["5 WINDOWS","SHORTCUTS","that save time"],
- tips=[["Win + E","File Explorer","Open your files instantly"],["Win + I","Settings","Jump straight to Settings"],["Ctrl + Shift + Esc","Task Manager","Fix frozen apps fast"],["Win + PrtSc","Save Screenshot","Saved to Pictures > Screenshots"],["Win + 1","Taskbar Apps","Open your first pinned app"]],
- lines=["Five Windows shortcuts that save time. Let's go!","One. Windows E opens File Explorer.","Two. Windows I opens Settings.","Three. Control Shift Escape opens Task Manager.","Four. Windows Print Screen saves a screenshot.","Five. Windows and a number opens that taskbar app.","Which one was new to you? Comment below, and subscribe to Nexora Tech X!"],
- thumb=dict(line1="5 WINDOWS",line2="SHORTCUTS",badge="SAVE TIME",v_keys=["Win + E","Ctrl + Shift + Esc"]),
- hashtags="#shorts #windows11 #windowstips #keyboardshortcuts #pctips #productivity #techtips #nexoratechx",
- tags=["windows shortcuts","windows 11 tips","keyboard shortcuts","task manager","pc tips","productivity","tech tips","shorts","nexoratechx"],
- hook="Stop clicking around! ⏱️ 5 Windows shortcuts that save time every day:"),
-dict(slug="canva-design-tips",playlist="PLV2Ae3zsyxfw",title="5 Canva Design Tips for Pro Results 🎨 #shorts",accent=[0,196,204],accent2=[140,60,240],
- intro=["5 CANVA","DESIGN TIPS","for pro results"],
- tips=[["2 Fonts","Limit Your Fonts","One for titles, one for text"],["Contrast","High Contrast","Light text on dark, or reverse"],["Align","Use the Guides","Line everything up"],["Space","Leave White Space","Let your design breathe"],["Colors","Same Colors","Reuse 2 or 3 colors"]],
- lines=["Five Canva design tips for pro results. Let's go!","One. Use only two fonts, one for titles, one for text.","Two. Use high contrast, so text is easy to read.","Three. Use the guides to line everything up.","Four. Leave white space, so your design can breathe.","Five. Reuse the same two or three colors.","Which one will you try? Comment below, and subscribe to Nexora Tech X!"],
- outro=["Which one","will you try?"],
- thumb=dict(line1="5 CANVA",line2="DESIGN TIPS",badge="PRO RESULTS",v_keys=["2 Fonts","Contrast"]),
- hashtags="#shorts #canva #canvatips #graphicdesign #designtips #canvatutorial #techtips #nexoratechx",
- tags=["canva","canva tips","design tips","graphic design","canva tutorial","beginner design","tech tips","shorts","nexoratechx"],
- hook="Make your Canva designs look pro! 🎨 5 simple design tips:"),
-dict(slug="gmail-tricks",playlist="PLDD9JdHkwvtw",title="5 Gmail Tricks You Should Be Using 📧 #shorts",accent=[255,80,80],accent2=[255,200,0],
- intro=["5 GMAIL","TRICKS","you should be using"],
- tips=[["Undo Send","Undo Send","Up to 30 seconds, in Settings"],["Schedule","Schedule Send","Send at the perfect time"],["Snooze","Snooze Emails","Come back later"],["has:attachment","Find Attachments","Search only emails with files"],["larger:10M","Find Big Emails","Free up storage fast"]],
- lines=["Five Gmail tricks you should be using. Let's go!","One. Undo send. Set it up to thirty seconds in settings.","Two. Schedule send, to send at the perfect time.","Three. Snooze an email, and it comes back later.","Four. Search has attachment, to find emails with files.","Five. Search larger ten M, to find big emails.","Which one was new to you? Comment below, and subscribe to Nexora Tech X!"],
- thumb=dict(line1="5 GMAIL",line2="TRICKS",badge="USE THEM NOW",v_keys=["Undo Send","larger:10M"]),
- hashtags="#shorts #gmail #gmailtips #emailtips #internettips #digitalskills #techtips #nexoratechx",
- tags=["gmail tricks","gmail tips","email tips","undo send","schedule send","internet tips","tech tips","shorts","nexoratechx"],
- hook="Become a Gmail pro! 📧 5 tricks you should be using:"),
-]
+def lc(s): return s[0].lower()+s[1:] if len(s)>1 and s[1].islower() else s
+V=[]
+exec(open('/tmp/claude-0/s/138717735210/batch4/videos.py').read())
 for v in V:
     d=f"{B}/{v['slug']}"; os.makedirs(d+"/vo",exist_ok=True)
     c={k:v[k] for k in ["accent","accent2","intro","tips","lines","thumb"]}
     c["outro"]=v.get("outro",["Which one","was new to you?"])
     c.update(vo_dir=d+"/vo",work_dir=d,out=f"{d}/{v['slug']}.mp4",thumb_v_out=f"{d}/{v['slug']}_thumbnail.jpg")
     json.dump(c,open(d+"/config.json","w"),indent=1,ensure_ascii=False)
-    steps="\n".join(f"{n}️⃣ {t[0]} — {t[1]} ({t[2][0].lower()+t[2][1:]})" for n,t in zip(range(1,6),v["tips"]))
-    v["description"]=f"{v['hook']}\n\n{steps}\n\n{CTA}\n\n{v['hashtags']}"
+    steps="\n".join(f"{n}️⃣ {t[0]} — {t[1]} ({t[2]})" for n,t in zip(range(1,6),v["tips"]))
+    v["description"]=f"{v['hook']}\n\n{steps}\n\n{CTA.replace('was new to you?',v.get('outro',['','was new to you?'])[1])}\n\n{v['hashtags']}"
 json.dump([{k:v[k] for k in ["slug","title","playlist","description","tags"]} for v in V],open(f"{B}/meta.json","w"),ensure_ascii=False,indent=1)
-print(V[0]["description"])
+open(f"{B}/slugs.txt","w").write("\n".join(v["slug"] for v in V)+"\n")
+print(V[4]["description"])

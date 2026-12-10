@@ -1,0 +1,70 @@
+{
+ "accent": [
+  33,
+  214,
+  120
+ ],
+ "accent2": [
+  255,
+  200,
+  0
+ ],
+ "intro": [
+  "5 LAPTOP",
+  "BATTERY TIPS",
+  "that really work"
+ ],
+ "tips": [
+  [
+   "Brightness",
+   "Lower Brightness",
+   "The screen uses the most power"
+  ],
+  [
+   "Energy Saver",
+   "Turn On Energy Saver",
+   "Settings > System > Power & battery"
+  ],
+  [
+   "Close Apps",
+   "Close Background Apps",
+   "Check Task Manager"
+  ],
+  [
+   "Bluetooth",
+   "Turn Off Bluetooth",
+   "When you're not using it"
+  ],
+  [
+   "Heat",
+   "Keep It Cool",
+   "Heat wears out the battery"
+  ]
+ ],
+ "lines": [
+  "Five laptop battery tips that really work. Let's go!",
+  "One. Lower your screen brightness.",
+  "Two. Turn on Energy Saver in Power and battery settings.",
+  "Three. Close apps running in the background.",
+  "Four. Turn off Bluetooth when you're not using it.",
+  "Five. Keep your laptop cool. Heat wears out the battery.",
+  "Which one will you try? Comment below, and subscribe to Nexora Tech X!"
+ ],
+ "thumb": {
+  "line1": "LAPTOP",
+  "line2": "BATTERY TIPS",
+  "badge": "LAST LONGER",
+  "v_keys": [
+   "Energy Saver",
+   "Brightness"
+  ]
+ },
+ "outro": [
+  "Which one",
+  "will you try?"
+ ],
+ "vo_dir": ".",
+ "work_dir": ".",
+ "out": "laptop-battery-tips.mp4",
+ "thumb_v_out": "laptop-battery-tips_thumbnail.jpg"
+}
