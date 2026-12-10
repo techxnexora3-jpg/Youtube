@@ -6,7 +6,7 @@ Get more out of ChatGPT! 🤖 5 features most people never use:
 
 1️⃣ Voice — Talk to It (have a real conversation)
 2️⃣ Image — Upload a Photo (explain errors & screenshots)
-3️⃣ Files — Analyze Files (pDFs, sheets & documents)
+3️⃣ Files — Analyze Files (PDFs, sheets & documents)
 4️⃣ Instructions — Custom Instructions (set your style once)
 5️⃣ Temporary — Temporary Chat (chats not saved to history)
 

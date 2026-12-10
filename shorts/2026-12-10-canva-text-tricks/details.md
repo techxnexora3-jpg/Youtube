@@ -5,7 +5,7 @@ Playlist: PLV2Ae3zsyxfw
 Make your text pop in Canva! ✍️ 5 easy text tricks:
 
 1️⃣ Effects — Text Effects (Shadow, outline, neon & more)
-2️⃣ Curve — Curve Text (Effects > Curve)
+2️⃣ Curve — Curve Text (Effects → Curve)
 3️⃣ Combos — Font Combinations (Ready-made pairs in the Text tab)
 4️⃣ Spacing — Letter Spacing (Use the Spacing button)
 5️⃣ Ctrl + Shift + K — Uppercase (Switch text to capitals)

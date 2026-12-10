@@ -8,7 +8,7 @@ Get more out of Canva! 🎨 5 features beginners often miss:
 2️⃣ Frames — Photo Frames (Drop photos into shapes)
 3️⃣ Grids — Clean Grids (Neat photo layouts)
 4️⃣ Animate — Add Animation (Make text and photos move)
-5️⃣ Charts — Add Charts (Elements > Charts)
+5️⃣ Charts — Add Charts (Elements → Charts)
 
 💬 Which one will you try? Tell me in the comments!
 🔔 Subscribe to NEXORATECHX for daily tech tips, tricks & hacks.

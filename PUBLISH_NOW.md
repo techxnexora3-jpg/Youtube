@@ -42,7 +42,7 @@ Get more out of ChatGPT! 🤖 5 features most people never use:
 
 1️⃣ Voice — Talk to It (have a real conversation)
 2️⃣ Image — Upload a Photo (explain errors & screenshots)
-3️⃣ Files — Analyze Files (pDFs, sheets & documents)
+3️⃣ Files — Analyze Files (PDFs, sheets & documents)
 4️⃣ Instructions — Custom Instructions (set your style once)
 5️⃣ Temporary — Temporary Chat (chats not saved to history)
 
@@ -67,7 +67,7 @@ Stop clicking around! ⏱️ 5 Windows shortcuts that save time every day:
 1️⃣ Win + E — File Explorer (open your files instantly)
 2️⃣ Win + I — Settings (jump straight to Settings)
 3️⃣ Ctrl + Shift + Esc — Task Manager (fix frozen apps fast)
-4️⃣ Win + PrtSc — Save Screenshot (saved to Pictures > Screenshots)
+4️⃣ Win + PrtSc — Save Screenshot (saved to Pictures → Screenshots)
 5️⃣ Win + 1 — Taskbar Apps (open your first pinned app)
 
 💬 Which one was new to you? Tell me in the comments!
@@ -136,10 +136,10 @@ Become a Gmail pro! 📧 5 tricks you should be using:
 ```
 Is your computer slow? 🚀 5 easy ways to speed up your PC:
 
-1️⃣ Startup Apps — Turn Off Startup Apps (Task Manager > Startup apps)
+1️⃣ Startup Apps — Turn Off Startup Apps (Task Manager → Startup apps)
 2️⃣ Restart — Restart Regularly (Clears memory and fixes glitches)
-3️⃣ Storage Sense — Free Up Space (Settings > System > Storage)
-4️⃣ Uninstall — Remove Unused Apps (Settings > Apps)
+3️⃣ Storage Sense — Free Up Space (Settings → System → Storage)
+4️⃣ Uninstall — Remove Unused Apps (Settings → Apps)
 5️⃣ Update — Install Updates (Windows Update and drivers)
 
 💬 Which one will you try? Tell me in the comments!
@@ -185,7 +185,7 @@ Work with dates like a pro! 📅 5 Excel date formulas you need:
 Make slides that look pro! ✨ 5 PowerPoint design tricks:
 
 1️⃣ Designer — Design Ideas (Instant slide layouts)
-2️⃣ Morph — Smooth Animation (Transitions > Morph)
+2️⃣ Morph — Smooth Animation (Transitions → Morph)
 3️⃣ Shift + Drag — Perfect Shapes (Perfect circles and squares)
 4️⃣ Ctrl + Drag — Quick Copy (Drag out a copy of any object)
 5️⃣ Format Painter — Paint Many Times (Double-click to keep it on)
@@ -235,7 +235,7 @@ Control YouTube like a pro! ▶️ 5 keyboard shortcuts on your computer:
 1️⃣ K — Play / Pause (Works on any video page)
 2️⃣ J / L — Skip 10 Seconds (Back or forward)
 3️⃣ M — Mute (Sound on or off)
-4️⃣ Shift + > — Speed Up (Shift + < slows down)
+4️⃣ Shift + . — Speed Up (Shift + , slows down)
 5️⃣ C — Captions (Turn subtitles on or off)
 
 💬 Which one was new to you? Tell me in the comments!
@@ -282,8 +282,8 @@ VLC can do way more than play videos! 🎬 5 hidden VLC tricks (Windows):
 
 1️⃣ [ and ] — Change Speed (Slower or faster playback)
 2️⃣ Shift + S — Take a Snapshot (Saved to your Pictures folder)
-3️⃣ Convert — Convert Videos (Media > Convert / Save)
-4️⃣ Capture — Record Your Screen (Open Capture Device > Desktop)
+3️⃣ Convert — Convert Videos (Media → Convert / Save)
+4️⃣ Capture — Record Your Screen (Open Capture Device → Desktop)
 5️⃣ E — Frame by Frame (Step one frame forward)
 
 💬 Which one was new to you? Tell me in the comments!
@@ -308,7 +308,7 @@ Get more out of Canva! 🎨 5 features beginners often miss:
 2️⃣ Frames — Photo Frames (Drop photos into shapes)
 3️⃣ Grids — Clean Grids (Neat photo layouts)
 4️⃣ Animate — Add Animation (Make text and photos move)
-5️⃣ Charts — Add Charts (Elements > Charts)
+5️⃣ Charts — Add Charts (Elements → Charts)
 
 💬 Which one will you try? Tell me in the comments!
 🔔 Subscribe to NEXORATECHX for daily tech tips, tricks & hacks.
@@ -329,7 +329,7 @@ Get more out of Canva! 🎨 5 features beginners often miss:
 Make your laptop battery last longer! 🔋 5 tips that really work:
 
 1️⃣ Brightness — Lower Brightness (The screen uses the most power)
-2️⃣ Energy Saver — Turn On Energy Saver (Settings > System > Power & battery)
+2️⃣ Energy Saver — Turn On Energy Saver (Settings → System → Power & battery)
 3️⃣ Close Apps — Close Background Apps (Check Task Manager)
 4️⃣ Bluetooth — Turn Off Bluetooth (When you're not using it)
 5️⃣ Heat — Keep It Cool (Heat wears out the battery)
@@ -400,11 +400,11 @@ Format documents faster! 📝 5 Microsoft Word formatting shortcuts:
 ```
 Change these today! ⚙️ 5 Windows 11 settings you should turn on:
 
-1️⃣ Extensions — File Extensions (Explorer > View > Show)
-2️⃣ Hidden Items — Show Hidden Files (Explorer > View > Show)
-3️⃣ Clipboard — Clipboard History (Settings > System > Clipboard)
-4️⃣ Night Light — Night Light (Settings > System > Display)
-5️⃣ Do Not Disturb — Do Not Disturb (Settings > System > Notifications)
+1️⃣ Extensions — File Extensions (Explorer → View → Show)
+2️⃣ Hidden Items — Show Hidden Files (Explorer → View → Show)
+3️⃣ Clipboard — Clipboard History (Settings → System → Clipboard)
+4️⃣ Night Light — Night Light (Settings → System → Display)
+5️⃣ Do Not Disturb — Do Not Disturb (Settings → System → Notifications)
 
 💬 Which one will you try? Tell me in the comments!
 🔔 Subscribe to NEXORATECHX for daily tech tips, tricks & hacks.
@@ -424,10 +424,10 @@ Change these today! ⚙️ 5 Windows 11 settings you should turn on:
 ```
 Your browser can do more! 🌐 5 hidden Google Chrome features:
 
-1️⃣ Tab Groups — Group Your Tabs (Right-click a tab > Add to group)
+1️⃣ Tab Groups — Group Your Tabs (Right-click a tab → Add to group)
 2️⃣ Pin Tab — Pin Tabs (Keep favorite sites open)
 3️⃣ Ctrl + Shift + A — Search Tabs (Find any open tab)
-4️⃣ Translate — Translate Pages (Right-click > Translate)
+4️⃣ Translate — Translate Pages (Right-click → Translate)
 5️⃣ Reading Mode — Reading Mode (Clean text in the side panel)
 
 💬 Which one was new to you? Tell me in the comments!
@@ -497,7 +497,7 @@ Stay safe when installing apps! 🛡️ 5 tips for safe software downloads:
 Make your text pop in Canva! ✍️ 5 easy text tricks:
 
 1️⃣ Effects — Text Effects (Shadow, outline, neon & more)
-2️⃣ Curve — Curve Text (Effects > Curve)
+2️⃣ Curve — Curve Text (Effects → Curve)
 3️⃣ Combos — Font Combinations (Ready-made pairs in the Text tab)
 4️⃣ Spacing — Letter Spacing (Use the Spacing button)
 5️⃣ Ctrl + Shift + K — Uppercase (Switch text to capitals)

@@ -5,7 +5,7 @@ Playlist: PLAeqGajIjBrA
 Make your laptop battery last longer! 🔋 5 tips that really work:
 
 1️⃣ Brightness — Lower Brightness (The screen uses the most power)
-2️⃣ Energy Saver — Turn On Energy Saver (Settings > System > Power & battery)
+2️⃣ Energy Saver — Turn On Energy Saver (Settings → System → Power & battery)
 3️⃣ Close Apps — Close Background Apps (Check Task Manager)
 4️⃣ Bluetooth — Turn Off Bluetooth (When you're not using it)
 5️⃣ Heat — Keep It Cool (Heat wears out the battery)

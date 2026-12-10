@@ -11,13 +11,19 @@ PL = {"PLAeqGajIjBrA": ("Computer", "💻 Computer Tips & Tricks"), "PLeoZ6PU0o1
 plan = json.load(open(f"{R}/tools/upload_plan_2026-12.json"))
 log = open(f"{R}/CLAUDE.md").read()
 rows = []
+def yt_safe(t):  # YouTube rejects < and > in descriptions
+    t = t.replace("Shift + > — Speed Up (Shift + < slows down)", "Shift + . — Speed Up (Shift + , slows down)")
+    return t.replace(" > ", " → ").replace("<", "‹").replace(">", "›")
 for m in json.load(open(f"{B}/meta.json")):
+    m["description"] = yt_safe(m["description"])
     s = m["slug"]; rd = f"shorts/{D}-{s}"; d = f"{R}/{rd}"; os.makedirs(d, exist_ok=True)
     for f in [f"{s}.mp4", f"{s}_thumbnail.jpg", "config.json"]: shutil.copy(f"{B}/{s}/{f}", d)
     c = json.load(open(f"{d}/config.json"))
     c.update(vo_dir=".", work_dir=".", out=f"{s}.mp4", thumb_v_out=f"{s}_thumbnail.jpg")
     json.dump(c, open(f"{d}/config.json", "w"), indent=1, ensure_ascii=False)
     open(f"{d}/details.md", "w").write(f"# {m['title']}\n\nPlaylist: {m['playlist']}\n\n{m['description']}\n\nTags: {', '.join(m['tags'])}\n")
+    for p in plan:
+        if p["slug"] == s: p["description"] = m["description"]
     if not any(p["slug"] == s for p in plan):
         plan.append(dict(m, repo_dir=rd, due_utc=f"{D}T13:00:00Z", due_riyadh=f"{D}T16:00:00+03:00"))
     if m["title"] not in log:
