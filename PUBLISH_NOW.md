@@ -1,6 +1,6 @@
 # Publish now — manual upload sheet
 
-17 videos waiting because Zapier's YouTube upload only allows about 5 a day. For each one in YouTube Studio: Create → Upload → video link below (download first) → paste title, description, tags → Category: Science & Technology → Not made for kids → set thumbnail → add to playlist → Public.
+25 videos waiting because Zapier's YouTube upload only allows about 5 a day. For each one in YouTube Studio: Create → Upload → video link below (download first) → paste title, description, tags → Category: Science & Technology → Not made for kids → set thumbnail → add to playlist → Public.
 
 Tell Claude which ones you uploaded so it doesn't upload them twice.
 
@@ -410,4 +410,196 @@ Make your text pop in Canva! ✍️ 5 easy text tricks:
 🔔 Subscribe to NEXORATECHX for daily tech tips, tricks & hacks.
 
 #shorts #canva #canvatips #graphicdesign #canvatutorial #typography #techtips #nexoratechx
+```
+
+## 18. 5 PC Shortcuts Every Beginner Needs 💻 #shorts
+
+- **Video:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-11-beginner-pc-shortcuts/beginner-pc-shortcuts.mp4
+- **Thumbnail:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-11-beginner-pc-shortcuts/beginner-pc-shortcuts_thumbnail.jpg
+- **Playlist:** 💻 Computer Tips & Tricks
+- **Tags:** pc shortcuts, keyboard shortcuts, computer basics, beginner computer tips, ctrl z, pc tips, tech tips, shorts, nexoratechx
+
+**Description:**
+
+```
+New to computers? 💻 5 keyboard shortcuts every beginner needs:
+
+1️⃣ Ctrl + Z — Undo (Fix a mistake instantly)
+2️⃣ Ctrl + A — Select All (Grab everything at once)
+3️⃣ Ctrl + F — Find (Search any page or document)
+4️⃣ Ctrl + P — Print (Open the print window)
+5️⃣ Alt + F4 — Close App (Close the current window)
+
+💬 Which one was new to you? Tell me in the comments!
+🔔 Subscribe to NEXORATECHX for daily tech tips, tricks & hacks.
+
+#shorts #keyboardshortcuts #pctips #computertips #beginners #productivity #techtips #nexoratechx
+```
+
+## 19. 5 Excel Chart Tricks in Seconds 📈 #shorts
+
+- **Video:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-11-excel-chart-tricks/excel-chart-tricks.mp4
+- **Thumbnail:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-11-excel-chart-tricks/excel-chart-tricks_thumbnail.jpg
+- **Playlist:** 📊 Microsoft Excel Tutorials
+- **Tags:** excel charts, excel chart tricks, sparklines, excel tips, microsoft excel, data visualization, tech tips, shorts, nexoratechx
+
+**Description:**
+
+```
+Make charts in seconds! 📈 5 Excel chart tricks you should know:
+
+1️⃣ Alt + F1 — Instant Chart (Chart from selected data)
+2️⃣ F11 — Chart Sheet (Chart on a new sheet)
+3️⃣ Recommended — Recommended Charts (Insert → Recommended Charts)
+4️⃣ Sparklines — Mini Charts (Tiny charts inside cells)
+5️⃣ Filter — Chart Filters (Show or hide data series)
+
+💬 Which one was new to you? Tell me in the comments!
+🔔 Subscribe to NEXORATECHX for daily tech tips, tricks & hacks.
+
+#shorts #excel #excelcharts #exceltips #dataviz #microsoftexcel #techtips #nexoratechx
+```
+
+## 20. 5 PowerPoint Presenting Tricks 🎯 #shorts
+
+- **Video:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-11-powerpoint-presenting-tricks/powerpoint-presenting-tricks.mp4
+- **Thumbnail:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-11-powerpoint-presenting-tricks/powerpoint-presenting-tricks_thumbnail.jpg
+- **Playlist:** 📝 Microsoft Word & PowerPoint
+- **Tags:** powerpoint presenting, presenter view, powerpoint tips, laser pointer, presentation tips, microsoft powerpoint, tech tips, shorts, nexoratechx
+
+**Description:**
+
+```
+Present like a pro! 🎯 5 PowerPoint tricks to use during your slideshow:
+
+1️⃣ Alt + F5 — Presenter View (See your notes while presenting)
+2️⃣ Ctrl + L — Laser Pointer (Point at anything)
+3️⃣ Ctrl + P — Pen Tool (Draw on your slides)
+4️⃣ W — White Screen (Pause with a white screen)
+5️⃣ 5 + Enter — Jump to Slide (Type a number, press Enter)
+
+💬 Which one was new to you? Tell me in the comments!
+🔔 Subscribe to NEXORATECHX for daily tech tips, tricks & hacks.
+
+#shorts #powerpoint #presentationtips #publicspeaking #officetips #productivity #techtips #nexoratechx
+```
+
+## 21. 5 Quick Fixes When Windows Acts Up 🛠️ #shorts
+
+- **Video:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-11-windows-quick-fixes/windows-quick-fixes.mp4
+- **Thumbnail:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-11-windows-quick-fixes/windows-quick-fixes_thumbnail.jpg
+- **Playlist:** 🖥️ Windows Tips & Tricks
+- **Tags:** windows fixes, windows troubleshooting, sfc scannow, system restore, safe mode, pc tips, tech tips, shorts, nexoratechx
+
+**Description:**
+
+```
+Windows acting up? 🛠️ Try these 5 quick fixes:
+
+1️⃣ Explorer — Restart Explorer (Right-click it in Task Manager)
+2️⃣ Troubleshoot — Run Troubleshooters (Settings → System → Troubleshoot)
+3️⃣ sfc /scannow — Repair System Files (Run in Terminal as admin)
+4️⃣ rstrui — System Restore (Go back to a working point)
+5️⃣ Shift + Restart — Advanced Startup (Safe Mode and recovery)
+
+💬 Which one will you try? Tell me in the comments!
+🔔 Subscribe to NEXORATECHX for daily tech tips, tricks & hacks.
+
+#shorts #windows11 #windowstips #pcfix #troubleshooting #pctips #techtips #nexoratechx
+```
+
+## 22. 5 Tips for Faster Wi-Fi at Home 📶 #shorts
+
+- **Video:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-11-wifi-speed-tips/wifi-speed-tips.mp4
+- **Thumbnail:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-11-wifi-speed-tips/wifi-speed-tips_thumbnail.jpg
+- **Playlist:** 🌐 Internet Tips & Digital Skills
+- **Tags:** faster wifi, wifi tips, slow internet fix, router tips, 5ghz, internet tips, tech tips, shorts, nexoratechx
+
+**Description:**
+
+```
+Slow internet? 📶 5 easy tips for faster Wi-Fi at home:
+
+1️⃣ Restart — Restart Your Router (Clears glitches fast)
+2️⃣ Placement — Move the Router (High and central, in the open)
+3️⃣ 5 GHz — Use 5 GHz (Faster at short range)
+4️⃣ Ethernet — Use a Cable (Most stable connection)
+5️⃣ Devices — Remove Old Devices (Free up your bandwidth)
+
+💬 Which one will you try? Tell me in the comments!
+🔔 Subscribe to NEXORATECHX for daily tech tips, tricks & hacks.
+
+#shorts #wifi #internettips #fasterinternet #router #digitalskills #techtips #nexoratechx
+```
+
+## 23. 5 Free AI Chatbots You Can Use Today 🤖 #shorts
+
+- **Video:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-11-free-ai-chatbots/free-ai-chatbots.mp4
+- **Thumbnail:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-11-free-ai-chatbots/free-ai-chatbots_thumbnail.jpg
+- **Playlist:** 🤖 AI Tools & ChatGPT Tutorials
+- **Tags:** free ai tools, ai chatbots, chatgpt, google gemini, microsoft copilot, perplexity, tech tips, shorts, nexoratechx
+
+**Description:**
+
+```
+Try AI for free! 🤖 5 AI chatbots with free versions you can use today:
+
+1️⃣ ChatGPT — ChatGPT (By OpenAI)
+2️⃣ Gemini — Google Gemini (Works with Google apps)
+3️⃣ Copilot — Microsoft Copilot (Built into Windows and Edge)
+4️⃣ Claude — Claude (By Anthropic)
+5️⃣ Perplexity — Perplexity (Answers with sources)
+
+💬 Which one do you use? Tell me in the comments!
+🔔 Subscribe to NEXORATECHX for daily tech tips, tricks & hacks.
+
+#shorts #ai #aitools #chatgpt #gemini #copilot #techtips #nexoratechx
+```
+
+## 24. 5 Free Alternatives to Paid Software 💸 #shorts
+
+- **Video:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-11-free-software-alternatives/free-software-alternatives.mp4
+- **Thumbnail:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-11-free-software-alternatives/free-software-alternatives_thumbnail.jpg
+- **Playlist:** ⚙️ Software Tips & Installation Guides
+- **Tags:** free software, free alternatives, libreoffice, gimp, obs studio, audacity, tech tips, shorts, nexoratechx
+
+**Description:**
+
+```
+Stop paying for software! 💸 5 free alternatives that really work:
+
+1️⃣ LibreOffice — Instead of MS Office (Documents, sheets and slides)
+2️⃣ GIMP — Instead of Photoshop (Free photo editing)
+3️⃣ DaVinci Resolve — Video Editing (Powerful free version)
+4️⃣ OBS Studio — Record & Stream (Screen recording, free)
+5️⃣ Audacity — Audio Editing (Record and edit sound)
+
+💬 Which one do you use? Tell me in the comments!
+🔔 Subscribe to NEXORATECHX for daily tech tips, tricks & hacks.
+
+#shorts #freesoftware #software #opensource #pctips #savemoney #techtips #nexoratechx
+```
+
+## 25. 5 Canva Photo Editing Tricks 📸 #shorts
+
+- **Video:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-11-canva-photo-editing/canva-photo-editing.mp4
+- **Thumbnail:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-11-canva-photo-editing/canva-photo-editing_thumbnail.jpg
+- **Playlist:** 🎨 Graphic Design & Canva Tutorials
+- **Tags:** canva photo editing, canva tips, canva tutorial, edit photos, graphic design, canva filters, tech tips, shorts, nexoratechx
+
+**Description:**
+
+```
+Edit photos fast in Canva! 📸 5 simple photo editing tricks:
+
+1️⃣ Crop — Crop Photos (Double-click the image)
+2️⃣ Filters — Add Filters (Edit → Filters)
+3️⃣ Adjust — Fix the Light (Brightness and contrast)
+4️⃣ Flip — Flip Images (Mirror in one click)
+5️⃣ Transparency — Make It Fade (The checkerboard button)
+
+💬 Which one will you try? Tell me in the comments!
+🔔 Subscribe to NEXORATECHX for daily tech tips, tricks & hacks.
+
+#shorts #canva #canvatips #photoediting #graphicdesign #canvatutorial #techtips #nexoratechx
 ```

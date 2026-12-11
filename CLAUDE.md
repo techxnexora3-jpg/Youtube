@@ -96,6 +96,14 @@ Add a video: YouTube API `POST playlistItems?part=snippet` with `{"snippet":{"pl
 | 2026-12-10 | 5 AI Mistakes Everyone Makes 🤖 #shorts | ⏳ pending upload (Zapier limit) | AI Tools | — |
 | 2026-12-10 | 5 Tips to Install Software Safely 🛡️ #shorts | ⏳ pending upload (Zapier limit) | Software | — |
 | 2026-12-10 | 5 Canva Text Tricks for Eye-Catching Designs ✍️ #shorts | ⏳ pending upload (Zapier limit) | Canva | — |
+| 2026-12-11 | 5 PC Shortcuts Every Beginner Needs 💻 #shorts | ⏳ pending upload (Zapier limit) | Computer | — |
+| 2026-12-11 | 5 Excel Chart Tricks in Seconds 📈 #shorts | ⏳ pending upload (Zapier limit) | Excel | — |
+| 2026-12-11 | 5 PowerPoint Presenting Tricks 🎯 #shorts | ⏳ pending upload (Zapier limit) | Word & PowerPoint | — |
+| 2026-12-11 | 5 Quick Fixes When Windows Acts Up 🛠️ #shorts | ⏳ pending upload (Zapier limit) | Windows | — |
+| 2026-12-11 | 5 Tips for Faster Wi-Fi at Home 📶 #shorts | ⏳ pending upload (Zapier limit) | Internet | — |
+| 2026-12-11 | 5 Free AI Chatbots You Can Use Today 🤖 #shorts | ⏳ pending upload (Zapier limit) | AI Tools | — |
+| 2026-12-11 | 5 Free Alternatives to Paid Software 💸 #shorts | ⏳ pending upload (Zapier limit) | Software | — |
+| 2026-12-11 | 5 Canva Photo Editing Tricks 📸 #shorts | ⏳ pending upload (Zapier limit) | Canva | — |
 
 ## Tools
 See `tools/README.md` — config-driven voice, video and thumbnail generators.

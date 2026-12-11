@@ -1,0 +1,70 @@
+{
+ "accent": [
+  66,
+  133,
+  244
+ ],
+ "accent2": [
+  33,
+  214,
+  120
+ ],
+ "intro": [
+  "5 TIPS FOR",
+  "FASTER WI-FI",
+  "at home"
+ ],
+ "tips": [
+  [
+   "Restart",
+   "Restart Your Router",
+   "Clears glitches fast"
+  ],
+  [
+   "Placement",
+   "Move the Router",
+   "High and central, in the open"
+  ],
+  [
+   "5 GHz",
+   "Use 5 GHz",
+   "Faster at short range"
+  ],
+  [
+   "Ethernet",
+   "Use a Cable",
+   "Most stable connection"
+  ],
+  [
+   "Devices",
+   "Remove Old Devices",
+   "Free up your bandwidth"
+  ]
+ ],
+ "lines": [
+  "Five tips for faster Wi-Fi at home. Let's go!",
+  "One. Restart your router to clear glitches.",
+  "Two. Put the router high, central and in the open.",
+  "Three. Use the five gigahertz band when you're close.",
+  "Four. Use an Ethernet cable for a stable connection.",
+  "Five. Remove devices you don't use.",
+  "Which one will you try? Comment below, and subscribe to Nexora Tech X!"
+ ],
+ "thumb": {
+  "line1": "FASTER",
+  "line2": "WI-FI",
+  "badge": "5 EASY TIPS",
+  "v_keys": [
+   "5 GHz",
+   "Ethernet"
+  ]
+ },
+ "outro": [
+  "Which one",
+  "will you try?"
+ ],
+ "vo_dir": ".",
+ "work_dir": ".",
+ "out": "wifi-speed-tips.mp4",
+ "thumb_v_out": "wifi-speed-tips_thumbnail.jpg"
+}

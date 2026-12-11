@@ -1,0 +1,70 @@
+{
+ "accent": [
+  255,
+  160,
+  0
+ ],
+ "accent2": [
+  170,
+  90,
+  255
+ ],
+ "intro": [
+  "5 FREE",
+  "ALTERNATIVES",
+  "to paid software"
+ ],
+ "tips": [
+  [
+   "LibreOffice",
+   "Instead of MS Office",
+   "Documents, sheets and slides"
+  ],
+  [
+   "GIMP",
+   "Instead of Photoshop",
+   "Free photo editing"
+  ],
+  [
+   "DaVinci Resolve",
+   "Video Editing",
+   "Powerful free version"
+  ],
+  [
+   "OBS Studio",
+   "Record & Stream",
+   "Screen recording, free"
+  ],
+  [
+   "Audacity",
+   "Audio Editing",
+   "Record and edit sound"
+  ]
+ ],
+ "lines": [
+  "Five free alternatives to paid software. Let's go!",
+  "One. LibreOffice, for documents, sheets and slides.",
+  "Two. GIMP, for photo editing.",
+  "Three. DaVinci Resolve, for video editing.",
+  "Four. OBS Studio, to record and stream your screen.",
+  "Five. Audacity, to record and edit audio.",
+  "Which one do you use? Comment below, and subscribe to Nexora Tech X!"
+ ],
+ "thumb": {
+  "line1": "5 FREE",
+  "line2": "ALTERNATIVES",
+  "badge": "SAVE MONEY",
+  "v_keys": [
+   "GIMP",
+   "OBS Studio"
+  ]
+ },
+ "outro": [
+  "Which one",
+  "do you use?"
+ ],
+ "vo_dir": ".",
+ "work_dir": ".",
+ "out": "free-software-alternatives.mp4",
+ "thumb_v_out": "free-software-alternatives_thumbnail.jpg"
+}

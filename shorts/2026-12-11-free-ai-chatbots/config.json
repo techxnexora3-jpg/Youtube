@@ -1,0 +1,70 @@
+{
+ "accent": [
+  170,
+  90,
+  255
+ ],
+ "accent2": [
+  0,
+  229,
+  255
+ ],
+ "intro": [
+  "5 FREE",
+  "AI CHATBOTS",
+  "to try today"
+ ],
+ "tips": [
+  [
+   "ChatGPT",
+   "ChatGPT",
+   "By OpenAI"
+  ],
+  [
+   "Gemini",
+   "Google Gemini",
+   "Works with Google apps"
+  ],
+  [
+   "Copilot",
+   "Microsoft Copilot",
+   "Built into Windows and Edge"
+  ],
+  [
+   "Claude",
+   "Claude",
+   "By Anthropic"
+  ],
+  [
+   "Perplexity",
+   "Perplexity",
+   "Answers with sources"
+  ]
+ ],
+ "lines": [
+  "Five free AI chatbots you can use today. Let's go!",
+  "One. ChatGPT, by Open A I.",
+  "Two. Google Gemini, which works with Google apps.",
+  "Three. Microsoft Copilot, built into Windows and Edge.",
+  "Four. Claude, by Anthropic.",
+  "Five. Perplexity, which gives answers with sources.",
+  "Which one do you use? Comment below, and subscribe to Nexora Tech X!"
+ ],
+ "thumb": {
+  "line1": "5 FREE",
+  "line2": "AI CHATBOTS",
+  "badge": "TRY TODAY",
+  "v_keys": [
+   "Gemini",
+   "Copilot"
+  ]
+ },
+ "outro": [
+  "Which one",
+  "do you use?"
+ ],
+ "vo_dir": ".",
+ "work_dir": ".",
+ "out": "free-ai-chatbots.mp4",
+ "thumb_v_out": "free-ai-chatbots_thumbnail.jpg"
+}

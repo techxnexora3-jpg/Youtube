@@ -1,0 +1,70 @@
+{
+ "accent": [
+  255,
+  120,
+  60
+ ],
+ "accent2": [
+  0,
+  229,
+  255
+ ],
+ "intro": [
+  "5 POWERPOINT",
+  "PRESENTING",
+  "tricks"
+ ],
+ "tips": [
+  [
+   "Alt + F5",
+   "Presenter View",
+   "See your notes while presenting"
+  ],
+  [
+   "Ctrl + L",
+   "Laser Pointer",
+   "Point at anything"
+  ],
+  [
+   "Ctrl + P",
+   "Pen Tool",
+   "Draw on your slides"
+  ],
+  [
+   "W",
+   "White Screen",
+   "Pause with a white screen"
+  ],
+  [
+   "5 + Enter",
+   "Jump to Slide",
+   "Type a number, press Enter"
+  ]
+ ],
+ "lines": [
+  "Five PowerPoint presenting tricks. Let's go!",
+  "One. Alt F5 starts Presenter View with your notes.",
+  "Two. During a show, Control L turns on the laser pointer.",
+  "Three. Control P lets you draw on slides.",
+  "Four. Press W for a white screen.",
+  "Five. Type a slide number and press Enter to jump there.",
+  "Which one was new to you? Comment below, and subscribe to Nexora Tech X!"
+ ],
+ "thumb": {
+  "line1": "5 POWERPOINT",
+  "line2": "PRESENTING",
+  "badge": "TRICKS",
+  "v_keys": [
+   "Ctrl + L",
+   "Alt + F5"
+  ]
+ },
+ "outro": [
+  "Which one",
+  "was new to you?"
+ ],
+ "vo_dir": ".",
+ "work_dir": ".",
+ "out": "powerpoint-presenting-tricks.mp4",
+ "thumb_v_out": "powerpoint-presenting-tricks_thumbnail.jpg"
+}

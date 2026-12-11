@@ -1,0 +1,70 @@
+{
+ "accent": [
+  0,
+  200,
+  255
+ ],
+ "accent2": [
+  255,
+  80,
+  80
+ ],
+ "intro": [
+  "5 QUICK FIXES",
+  "WHEN WINDOWS",
+  "acts up"
+ ],
+ "tips": [
+  [
+   "Explorer",
+   "Restart Explorer",
+   "Right-click it in Task Manager"
+  ],
+  [
+   "Troubleshoot",
+   "Run Troubleshooters",
+   "Settings → System → Troubleshoot"
+  ],
+  [
+   "sfc /scannow",
+   "Repair System Files",
+   "Run in Terminal as admin"
+  ],
+  [
+   "rstrui",
+   "System Restore",
+   "Go back to a working point"
+  ],
+  [
+   "Shift + Restart",
+   "Advanced Startup",
+   "Safe Mode and recovery"
+  ]
+ ],
+ "lines": [
+  "Five quick fixes when Windows acts up. Let's go!",
+  "One. Restart Windows Explorer in Task Manager.",
+  "Two. Run the built in troubleshooters in Settings.",
+  "Three. Run S F C scan now, to repair system files.",
+  "Four. Type R S T R U I in Run, for System Restore.",
+  "Five. Hold Shift and click Restart, for Safe Mode.",
+  "Which one will you try? Comment below, and subscribe to Nexora Tech X!"
+ ],
+ "thumb": {
+  "line1": "5 QUICK",
+  "line2": "WINDOWS FIXES",
+  "badge": "WHEN IT ACTS UP",
+  "v_keys": [
+   "sfc /scannow",
+   "Shift + Restart"
+  ]
+ },
+ "outro": [
+  "Which one",
+  "will you try?"
+ ],
+ "vo_dir": ".",
+ "work_dir": ".",
+ "out": "windows-quick-fixes.mp4",
+ "thumb_v_out": "windows-quick-fixes_thumbnail.jpg"
+}

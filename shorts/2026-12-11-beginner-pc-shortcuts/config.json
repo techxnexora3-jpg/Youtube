@@ -1,0 +1,70 @@
+{
+ "accent": [
+  0,
+  229,
+  255
+ ],
+ "accent2": [
+  255,
+  200,
+  0
+ ],
+ "intro": [
+  "5 PC",
+  "SHORTCUTS",
+  "every beginner needs"
+ ],
+ "tips": [
+  [
+   "Ctrl + Z",
+   "Undo",
+   "Fix a mistake instantly"
+  ],
+  [
+   "Ctrl + A",
+   "Select All",
+   "Grab everything at once"
+  ],
+  [
+   "Ctrl + F",
+   "Find",
+   "Search any page or document"
+  ],
+  [
+   "Ctrl + P",
+   "Print",
+   "Open the print window"
+  ],
+  [
+   "Alt + F4",
+   "Close App",
+   "Close the current window"
+  ]
+ ],
+ "lines": [
+  "Five PC shortcuts every beginner needs. Let's go!",
+  "One. Control Z undoes your last mistake.",
+  "Two. Control A selects everything.",
+  "Three. Control F finds words on any page.",
+  "Four. Control P opens the print window.",
+  "Five. Alt F4 closes the current app.",
+  "Which one was new to you? Comment below, and subscribe to Nexora Tech X!"
+ ],
+ "thumb": {
+  "line1": "5 PC",
+  "line2": "SHORTCUTS",
+  "badge": "BEGINNERS",
+  "v_keys": [
+   "Ctrl + Z",
+   "Alt + F4"
+  ]
+ },
+ "outro": [
+  "Which one",
+  "was new to you?"
+ ],
+ "vo_dir": ".",
+ "work_dir": ".",
+ "out": "beginner-pc-shortcuts.mp4",
+ "thumb_v_out": "beginner-pc-shortcuts_thumbnail.jpg"
+}

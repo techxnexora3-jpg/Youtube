@@ -1,0 +1,70 @@
+{
+ "accent": [
+  0,
+  196,
+  204
+ ],
+ "accent2": [
+  255,
+  120,
+  60
+ ],
+ "intro": [
+  "5 CANVA",
+  "PHOTO EDITING",
+  "tricks"
+ ],
+ "tips": [
+  [
+   "Crop",
+   "Crop Photos",
+   "Double-click the image"
+  ],
+  [
+   "Filters",
+   "Add Filters",
+   "Edit → Filters"
+  ],
+  [
+   "Adjust",
+   "Fix the Light",
+   "Brightness and contrast"
+  ],
+  [
+   "Flip",
+   "Flip Images",
+   "Mirror in one click"
+  ],
+  [
+   "Transparency",
+   "Make It Fade",
+   "The checkerboard button"
+  ]
+ ],
+ "lines": [
+  "Five Canva photo editing tricks. Let's go!",
+  "One. Double click a photo to crop it.",
+  "Two. Add filters from the Edit menu.",
+  "Three. Adjust brightness and contrast.",
+  "Four. Flip images in one click.",
+  "Five. Use transparency to make a photo fade.",
+  "Which one will you try? Comment below, and subscribe to Nexora Tech X!"
+ ],
+ "thumb": {
+  "line1": "5 CANVA",
+  "line2": "PHOTO TRICKS",
+  "badge": "EDIT LIKE A PRO",
+  "v_keys": [
+   "Filters",
+   "Crop"
+  ]
+ },
+ "outro": [
+  "Which one",
+  "will you try?"
+ ],
+ "vo_dir": ".",
+ "work_dir": ".",
+ "out": "canva-photo-editing.mp4",
+ "thumb_v_out": "canva-photo-editing_thumbnail.jpg"
+}
