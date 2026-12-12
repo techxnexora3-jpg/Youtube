@@ -1,0 +1,70 @@
+{
+ "accent": [
+  0,
+  196,
+  204
+ ],
+ "accent2": [
+  170,
+  90,
+  255
+ ],
+ "intro": [
+  "5 CANVA",
+  "VIDEO EDITING",
+  "tricks"
+ ],
+ "tips": [
+  [
+   "Trim",
+   "Trim Clips",
+   "Cut the start or end"
+  ],
+  [
+   "Split",
+   "Split Clips",
+   "Cut a clip into parts"
+  ],
+  [
+   "Audio",
+   "Add Music",
+   "Free tracks in Audio"
+  ],
+  [
+   "Transitions",
+   "Add Transitions",
+   "Between pages or clips"
+  ],
+  [
+   "MP4",
+   "Download MP4",
+   "Share anywhere"
+  ]
+ ],
+ "lines": [
+  "Five Canva video editing tricks. Let's go!",
+  "One. Trim a clip to cut the start or end.",
+  "Two. Split a clip into parts.",
+  "Three. Add music from the Audio section.",
+  "Four. Add transitions between clips.",
+  "Five. Download your video as an M P 4.",
+  "Which one will you try? Comment below, and subscribe to Nexora Tech X!"
+ ],
+ "thumb": {
+  "line1": "5 CANVA",
+  "line2": "VIDEO TRICKS",
+  "badge": "EDIT FAST",
+  "v_keys": [
+   "Trim",
+   "Transitions"
+  ]
+ },
+ "outro": [
+  "Which one",
+  "will you try?"
+ ],
+ "vo_dir": ".",
+ "work_dir": ".",
+ "out": "canva-video-tricks.mp4",
+ "thumb_v_out": "canva-video-tricks_thumbnail.jpg"
+}

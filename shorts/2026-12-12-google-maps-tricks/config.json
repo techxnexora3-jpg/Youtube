@@ -1,0 +1,70 @@
+{
+ "accent": [
+  52,
+  168,
+  83
+ ],
+ "accent2": [
+  66,
+  133,
+  244
+ ],
+ "intro": [
+  "5 GOOGLE MAPS",
+  "TRICKS",
+  "you should know"
+ ],
+ "tips": [
+  [
+   "Offline",
+   "Offline Maps",
+   "Download maps for no signal"
+  ],
+  [
+   "Live Location",
+   "Share Location",
+   "Let friends see where you are"
+  ],
+  [
+   "Measure",
+   "Measure Distance",
+   "Right-click → Measure distance"
+  ],
+  [
+   "Street View",
+   "Street View",
+   "See the place before you go"
+  ],
+  [
+   "Add Stop",
+   "Add Stops",
+   "Plan a trip with many stops"
+  ]
+ ],
+ "lines": [
+  "Five Google Maps tricks you should know. Let's go!",
+  "One. Download offline maps for places with no signal.",
+  "Two. Share your live location with friends.",
+  "Three. Right click to measure any distance.",
+  "Four. Use Street View to see a place before you go.",
+  "Five. Add stops to plan a trip.",
+  "Which one was new to you? Comment below, and subscribe to Nexora Tech X!"
+ ],
+ "thumb": {
+  "line1": "5 GOOGLE MAPS",
+  "line2": "TRICKS",
+  "badge": "TRAVEL SMARTER",
+  "v_keys": [
+   "Offline",
+   "Measure"
+  ]
+ },
+ "outro": [
+  "Which one",
+  "was new to you?"
+ ],
+ "vo_dir": ".",
+ "work_dir": ".",
+ "out": "google-maps-tricks.mp4",
+ "thumb_v_out": "google-maps-tricks_thumbnail.jpg"
+}

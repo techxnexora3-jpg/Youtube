@@ -104,6 +104,14 @@ Add a video: YouTube API `POST playlistItems?part=snippet` with `{"snippet":{"pl
 | 2026-12-11 | 5 Free AI Chatbots You Can Use Today 🤖 #shorts | ⏳ pending upload (Zapier limit) | AI Tools | — |
 | 2026-12-11 | 5 Free Alternatives to Paid Software 💸 #shorts | ⏳ pending upload (Zapier limit) | Software | — |
 | 2026-12-11 | 5 Canva Photo Editing Tricks 📸 #shorts | ⏳ pending upload (Zapier limit) | Canva | — |
+| 2026-12-12 | 5 Function Keys You Should Know ⌨️ #shorts | ⏳ pending upload (Zapier limit) | Computer | — |
+| 2026-12-12 | 5 Excel Data Tools Everyone Should Use 🧰 #shorts | ⏳ pending upload (Zapier limit) | Excel | — |
+| 2026-12-12 | 5 Microsoft Word Features You Didn't Know 📝 #shorts | ⏳ pending upload (Zapier limit) | Word & PowerPoint | — |
+| 2026-12-12 | 5 Windows Features You Should Try 🪄 #shorts | ⏳ pending upload (Zapier limit) | Windows | — |
+| 2026-12-12 | 5 Google Maps Tricks You Should Know 🗺️ #shorts | ⏳ pending upload (Zapier limit) | Internet | — |
+| 2026-12-12 | 5 ChatGPT Prompts for Students 🎓 #shorts | ⏳ pending upload (Zapier limit) | AI Tools | — |
+| 2026-12-12 | 5 Ways to Uninstall Apps on Windows 🗑️ #shorts | ⏳ pending upload (Zapier limit) | Software | — |
+| 2026-12-12 | 5 Canva Video Editing Tricks 🎬 #shorts | ⏳ pending upload (Zapier limit) | Canva | — |
 
 ## Tools
 See `tools/README.md` — config-driven voice, video and thumbnail generators.

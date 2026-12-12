@@ -1,0 +1,70 @@
+{
+ "accent": [
+  60,
+  140,
+  255
+ ],
+ "accent2": [
+  33,
+  214,
+  120
+ ],
+ "intro": [
+  "5 WORD",
+  "FEATURES",
+  "you didn't know"
+ ],
+ "tips": [
+  [
+   "Read Aloud",
+   "Read Aloud",
+   "Review → Read Aloud"
+  ],
+  [
+   "Dictate",
+   "Dictate",
+   "Type with your voice"
+  ],
+  [
+   "Translate",
+   "Translate",
+   "Review → Translate"
+  ],
+  [
+   "Ctrl + F",
+   "Navigation Pane",
+   "Find and jump to headings"
+  ],
+  [
+   "Ctrl + Shift + E",
+   "Track Changes",
+   "See every edit"
+  ]
+ ],
+ "lines": [
+  "Five Microsoft Word features you didn't know. Let's go!",
+  "One. Read Aloud reads your document to you.",
+  "Two. Dictate lets you type with your voice.",
+  "Three. Translate turns text into another language.",
+  "Four. Control F opens the navigation pane.",
+  "Five. Control Shift E turns on Track Changes.",
+  "Which one was new to you? Comment below, and subscribe to Nexora Tech X!"
+ ],
+ "thumb": {
+  "line1": "5 WORD",
+  "line2": "FEATURES",
+  "badge": "YOU DIDN'T KNOW",
+  "v_keys": [
+   "Read Aloud",
+   "Dictate"
+  ]
+ },
+ "outro": [
+  "Which one",
+  "was new to you?"
+ ],
+ "vo_dir": ".",
+ "work_dir": ".",
+ "out": "word-hidden-features.mp4",
+ "thumb_v_out": "word-hidden-features_thumbnail.jpg"
+}

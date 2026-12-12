@@ -1,0 +1,70 @@
+{
+ "accent": [
+  170,
+  90,
+  255
+ ],
+ "accent2": [
+  255,
+  200,
+  0
+ ],
+ "intro": [
+  "5 CHATGPT",
+  "PROMPTS",
+  "for students"
+ ],
+ "tips": [
+  [
+   "Explain",
+   "Explain Simply",
+   "\"Explain like I'm 12\""
+  ],
+  [
+   "Quiz Me",
+   "Quiz Yourself",
+   "\"Quiz me on this topic\""
+  ],
+  [
+   "Flashcards",
+   "Make Flashcards",
+   "Turn notes into flashcards"
+  ],
+  [
+   "Summary",
+   "Summarize",
+   "\"Summarize this chapter\""
+  ],
+  [
+   "Grammar",
+   "Check Grammar",
+   "\"Fix grammar, keep my words\""
+  ]
+ ],
+ "lines": [
+  "Five ChatGPT prompts for students. Let's go!",
+  "One. Explain this like I'm twelve.",
+  "Two. Quiz me on this topic.",
+  "Three. Turn my notes into flashcards.",
+  "Four. Summarize this chapter in five points.",
+  "Five. Fix the grammar, but keep my words.",
+  "Which one will you try? Comment below, and subscribe to Nexora Tech X!"
+ ],
+ "thumb": {
+  "line1": "CHATGPT",
+  "line2": "FOR STUDENTS",
+  "badge": "5 PROMPTS",
+  "v_keys": [
+   "Quiz Me",
+   "Flashcards"
+  ]
+ },
+ "outro": [
+  "Which one",
+  "will you try?"
+ ],
+ "vo_dir": ".",
+ "work_dir": ".",
+ "out": "chatgpt-for-students.mp4",
+ "thumb_v_out": "chatgpt-for-students_thumbnail.jpg"
+}

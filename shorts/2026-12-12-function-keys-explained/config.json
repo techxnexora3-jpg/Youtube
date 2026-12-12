@@ -1,0 +1,70 @@
+{
+ "accent": [
+  0,
+  229,
+  255
+ ],
+ "accent2": [
+  255,
+  120,
+  60
+ ],
+ "intro": [
+  "5 FUNCTION",
+  "KEYS",
+  "you should know"
+ ],
+ "tips": [
+  [
+   "F1",
+   "Help",
+   "Opens help in most apps"
+  ],
+  [
+   "F5",
+   "Refresh",
+   "Reload any web page"
+  ],
+  [
+   "F7",
+   "Spell Check",
+   "Check spelling in Word"
+  ],
+  [
+   "F11",
+   "Full Screen",
+   "Hide everything else"
+  ],
+  [
+   "F12",
+   "Save As",
+   "In Word, Excel & PowerPoint"
+  ]
+ ],
+ "lines": [
+  "Five function keys you should know. Let's go!",
+  "One. F1 opens help in most apps.",
+  "Two. F5 refreshes a web page.",
+  "Three. F7 checks spelling in Word.",
+  "Four. F11 makes your browser full screen.",
+  "Five. F12 opens Save As in Office apps.",
+  "Which one was new to you? Comment below, and subscribe to Nexora Tech X!"
+ ],
+ "thumb": {
+  "line1": "5 FUNCTION",
+  "line2": "KEYS",
+  "badge": "YOU SHOULD KNOW",
+  "v_keys": [
+   "F11",
+   "F12"
+  ]
+ },
+ "outro": [
+  "Which one",
+  "was new to you?"
+ ],
+ "vo_dir": ".",
+ "work_dir": ".",
+ "out": "function-keys-explained.mp4",
+ "thumb_v_out": "function-keys-explained_thumbnail.jpg"
+}

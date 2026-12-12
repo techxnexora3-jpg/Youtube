@@ -1,0 +1,70 @@
+{
+ "accent": [
+  0,
+  200,
+  255
+ ],
+ "accent2": [
+  255,
+  200,
+  0
+ ],
+ "intro": [
+  "5 WINDOWS",
+  "FEATURES",
+  "you should try"
+ ],
+ "tips": [
+  [
+   "Win + Plus",
+   "Magnifier",
+   "Zoom into your screen"
+  ],
+  [
+   "Win + Ctrl + L",
+   "Live Captions",
+   "Captions for any audio (Win 11)"
+  ],
+  [
+   "Win + Ctrl + O",
+   "On-Screen Keyboard",
+   "Type without a keyboard"
+  ],
+  [
+   "Focus",
+   "Focus Sessions",
+   "Timer in the Clock app"
+  ],
+  [
+   "Phone Link",
+   "Phone Link",
+   "Texts and calls on your PC"
+  ]
+ ],
+ "lines": [
+  "Five Windows features you should try. Let's go!",
+  "One. Windows and plus opens the Magnifier.",
+  "Two. Windows Control L turns on live captions.",
+  "Three. Windows Control O opens the on screen keyboard.",
+  "Four. Focus sessions in the Clock app help you focus.",
+  "Five. Phone Link shows your phone's texts on your PC.",
+  "Which one will you try? Comment below, and subscribe to Nexora Tech X!"
+ ],
+ "thumb": {
+  "line1": "5 WINDOWS",
+  "line2": "FEATURES",
+  "badge": "TRY THESE",
+  "v_keys": [
+   "Win + Plus",
+   "Phone Link"
+  ]
+ },
+ "outro": [
+  "Which one",
+  "will you try?"
+ ],
+ "vo_dir": ".",
+ "work_dir": ".",
+ "out": "windows-features-to-try.mp4",
+ "thumb_v_out": "windows-features-to-try_thumbnail.jpg"
+}

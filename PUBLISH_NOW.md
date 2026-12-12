@@ -1,6 +1,6 @@
 # Publish now — manual upload sheet
 
-25 videos waiting because Zapier's YouTube upload only allows about 5 a day. For each one in YouTube Studio: Create → Upload → video link below (download first) → paste title, description, tags → Category: Science & Technology → Not made for kids → set thumbnail → add to playlist → Public.
+33 videos waiting because Zapier's YouTube upload only allows about 5 a day. For each one in YouTube Studio: Create → Upload → video link below (download first) → paste title, description, tags → Category: Science & Technology → Not made for kids → set thumbnail → add to playlist → Public.
 
 Tell Claude which ones you uploaded so it doesn't upload them twice.
 
@@ -602,4 +602,196 @@ Edit photos fast in Canva! 📸 5 simple photo editing tricks:
 🔔 Subscribe to NEXORATECHX for daily tech tips, tricks & hacks.
 
 #shorts #canva #canvatips #photoediting #graphicdesign #canvatutorial #techtips #nexoratechx
+```
+
+## 26. 5 Function Keys You Should Know ⌨️ #shorts
+
+- **Video:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-12-function-keys-explained/function-keys-explained.mp4
+- **Thumbnail:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-12-function-keys-explained/function-keys-explained_thumbnail.jpg
+- **Playlist:** 💻 Computer Tips & Tricks
+- **Tags:** function keys, f keys, keyboard shortcuts, computer tips, pc tips, f12 save as, tech tips, shorts, nexoratechx
+
+**Description:**
+
+```
+What do the F keys do? ⌨️ 5 function keys you should know:
+
+1️⃣ F1 — Help (Opens help in most apps)
+2️⃣ F5 — Refresh (Reload any web page)
+3️⃣ F7 — Spell Check (Check spelling in Word)
+4️⃣ F11 — Full Screen (Hide everything else)
+5️⃣ F12 — Save As (In Word, Excel & PowerPoint)
+
+💬 Which one was new to you? Tell me in the comments!
+🔔 Subscribe to NEXORATECHX for daily tech tips, tricks & hacks.
+
+#shorts #keyboardshortcuts #functionkeys #pctips #computertips #productivity #techtips #nexoratechx
+```
+
+## 27. 5 Excel Data Tools Everyone Should Use 🧰 #shorts
+
+- **Video:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-12-excel-data-tools/excel-data-tools.mp4
+- **Thumbnail:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-12-excel-data-tools/excel-data-tools_thumbnail.jpg
+- **Playlist:** 📊 Microsoft Excel Tutorials
+- **Tags:** excel data tools, remove duplicates, data validation, text to columns, conditional formatting, microsoft excel, tech tips, shorts, nexoratechx
+
+**Description:**
+
+```
+Work with data like a pro! 🧰 5 Excel data tools everyone should use:
+
+1️⃣ Duplicates — Remove Duplicates (Data → Remove Duplicates)
+2️⃣ Text to Columns — Split Text (Split names into columns)
+3️⃣ Drop-down — Drop-down Lists (Data → Data Validation)
+4️⃣ Sort — Sort Data (A to Z in one click)
+5️⃣ Conditional — Highlight Cells (Home → Conditional Formatting)
+
+💬 Which one was new to you? Tell me in the comments!
+🔔 Subscribe to NEXORATECHX for daily tech tips, tricks & hacks.
+
+#shorts #excel #exceltips #datacleaning #microsoftexcel #spreadsheets #techtips #nexoratechx
+```
+
+## 28. 5 Microsoft Word Features You Didn't Know 📝 #shorts
+
+- **Video:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-12-word-hidden-features/word-hidden-features.mp4
+- **Thumbnail:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-12-word-hidden-features/word-hidden-features_thumbnail.jpg
+- **Playlist:** 📝 Microsoft Word & PowerPoint
+- **Tags:** microsoft word, word features, read aloud, dictate, track changes, office tips, tech tips, shorts, nexoratechx
+
+**Description:**
+
+```
+Word can do more than you think! 📝 5 Microsoft Word features you didn't know:
+
+1️⃣ Read Aloud — Read Aloud (Review → Read Aloud)
+2️⃣ Dictate — Dictate (Type with your voice)
+3️⃣ Translate — Translate (Review → Translate)
+4️⃣ Ctrl + F — Navigation Pane (Find and jump to headings)
+5️⃣ Ctrl + Shift + E — Track Changes (See every edit)
+
+💬 Which one was new to you? Tell me in the comments!
+🔔 Subscribe to NEXORATECHX for daily tech tips, tricks & hacks.
+
+#shorts #microsoftword #wordtips #officetips #productivity #msword #techtips #nexoratechx
+```
+
+## 29. 5 Windows Features You Should Try 🪄 #shorts
+
+- **Video:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-12-windows-features-to-try/windows-features-to-try.mp4
+- **Thumbnail:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-12-windows-features-to-try/windows-features-to-try_thumbnail.jpg
+- **Playlist:** 🖥️ Windows Tips & Tricks
+- **Tags:** windows features, windows 11 tips, live captions, magnifier, phone link, pc tips, tech tips, shorts, nexoratechx
+
+**Description:**
+
+```
+Try these today! 🪄 5 Windows features most people never use:
+
+1️⃣ Win + Plus — Magnifier (Zoom into your screen)
+2️⃣ Win + Ctrl + L — Live Captions (Captions for any audio (Win 11))
+3️⃣ Win + Ctrl + O — On-Screen Keyboard (Type without a keyboard)
+4️⃣ Focus — Focus Sessions (Timer in the Clock app)
+5️⃣ Phone Link — Phone Link (Texts and calls on your PC)
+
+💬 Which one will you try? Tell me in the comments!
+🔔 Subscribe to NEXORATECHX for daily tech tips, tricks & hacks.
+
+#shorts #windows11 #windowstips #hiddenfeatures #pctips #productivity #techtips #nexoratechx
+```
+
+## 30. 5 Google Maps Tricks You Should Know 🗺️ #shorts
+
+- **Video:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-12-google-maps-tricks/google-maps-tricks.mp4
+- **Thumbnail:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-12-google-maps-tricks/google-maps-tricks_thumbnail.jpg
+- **Playlist:** 🌐 Internet Tips & Digital Skills
+- **Tags:** google maps tricks, google maps tips, offline maps, share location, street view, internet tips, tech tips, shorts, nexoratechx
+
+**Description:**
+
+```
+Travel smarter! 🗺️ 5 Google Maps tricks you should know:
+
+1️⃣ Offline — Offline Maps (Download maps for no signal)
+2️⃣ Live Location — Share Location (Let friends see where you are)
+3️⃣ Measure — Measure Distance (Right-click → Measure distance)
+4️⃣ Street View — Street View (See the place before you go)
+5️⃣ Add Stop — Add Stops (Plan a trip with many stops)
+
+💬 Which one was new to you? Tell me in the comments!
+🔔 Subscribe to NEXORATECHX for daily tech tips, tricks & hacks.
+
+#shorts #googlemaps #maps #travelhacks #internettips #digitalskills #techtips #nexoratechx
+```
+
+## 31. 5 ChatGPT Prompts for Students 🎓 #shorts
+
+- **Video:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-12-chatgpt-for-students/chatgpt-for-students.mp4
+- **Thumbnail:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-12-chatgpt-for-students/chatgpt-for-students_thumbnail.jpg
+- **Playlist:** 🤖 AI Tools & ChatGPT Tutorials
+- **Tags:** chatgpt for students, study tips, chatgpt prompts, ai for students, ai tools, learn with ai, tech tips, shorts, nexoratechx
+
+**Description:**
+
+```
+Study smarter with AI! 🎓 5 ChatGPT prompts every student should try:
+
+1️⃣ Explain — Explain Simply ("Explain like I'm 12")
+2️⃣ Quiz Me — Quiz Yourself ("Quiz me on this topic")
+3️⃣ Flashcards — Make Flashcards (Turn notes into flashcards)
+4️⃣ Summary — Summarize ("Summarize this chapter")
+5️⃣ Grammar — Check Grammar ("Fix grammar, keep my words")
+
+💬 Which one will you try? Tell me in the comments!
+🔔 Subscribe to NEXORATECHX for daily tech tips, tricks & hacks.
+
+#shorts #chatgpt #studytips #students #ai #aitools #techtips #nexoratechx
+```
+
+## 32. 5 Ways to Uninstall Apps on Windows 🗑️ #shorts
+
+- **Video:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-12-uninstall-apps-windows/uninstall-apps-windows.mp4
+- **Thumbnail:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-12-uninstall-apps-windows/uninstall-apps-windows_thumbnail.jpg
+- **Playlist:** ⚙️ Software Tips & Installation Guides
+- **Tags:** uninstall apps, remove programs, windows 11, winget, control panel, software tips, tech tips, shorts, nexoratechx
+
+**Description:**
+
+```
+Free up space! 🗑️ 5 ways to uninstall apps on Windows:
+
+1️⃣ Settings — Installed Apps (Settings → Apps → Installed apps)
+2️⃣ Start Menu — Right-click (Right-click an app → Uninstall)
+3️⃣ Control Panel — Programs (Programs and Features)
+4️⃣ winget — Command Line (winget uninstall app-name)
+5️⃣ Restart — Restart After (Finish the clean-up)
+
+💬 Which one do you use? Tell me in the comments!
+🔔 Subscribe to NEXORATECHX for daily tech tips, tricks & hacks.
+
+#shorts #windows11 #software #uninstall #pctips #windowstips #techtips #nexoratechx
+```
+
+## 33. 5 Canva Video Editing Tricks 🎬 #shorts
+
+- **Video:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-12-canva-video-tricks/canva-video-tricks.mp4
+- **Thumbnail:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-12-canva-video-tricks/canva-video-tricks_thumbnail.jpg
+- **Playlist:** 🎨 Graphic Design & Canva Tutorials
+- **Tags:** canva video editing, canva tips, canva tutorial, edit videos, video editing, canva video, tech tips, shorts, nexoratechx
+
+**Description:**
+
+```
+Edit videos in Canva! 🎬 5 easy video editing tricks:
+
+1️⃣ Trim — Trim Clips (Cut the start or end)
+2️⃣ Split — Split Clips (Cut a clip into parts)
+3️⃣ Audio — Add Music (Free tracks in Audio)
+4️⃣ Transitions — Add Transitions (Between pages or clips)
+5️⃣ MP4 — Download MP4 (Share anywhere)
+
+💬 Which one will you try? Tell me in the comments!
+🔔 Subscribe to NEXORATECHX for daily tech tips, tricks & hacks.
+
+#shorts #canva #canvatips #videoediting #canvatutorial #contentcreator #techtips #nexoratechx
 ```

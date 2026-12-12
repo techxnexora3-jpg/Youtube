@@ -1,0 +1,70 @@
+{
+ "accent": [
+  255,
+  160,
+  0
+ ],
+ "accent2": [
+  255,
+  80,
+  80
+ ],
+ "intro": [
+  "5 WAYS TO",
+  "UNINSTALL APPS",
+  "on Windows"
+ ],
+ "tips": [
+  [
+   "Settings",
+   "Installed Apps",
+   "Settings → Apps → Installed apps"
+  ],
+  [
+   "Start Menu",
+   "Right-click",
+   "Right-click an app → Uninstall"
+  ],
+  [
+   "Control Panel",
+   "Programs",
+   "Programs and Features"
+  ],
+  [
+   "winget",
+   "Command Line",
+   "winget uninstall app-name"
+  ],
+  [
+   "Restart",
+   "Restart After",
+   "Finish the clean-up"
+  ]
+ ],
+ "lines": [
+  "Five ways to uninstall apps on Windows. Let's go!",
+  "One. Open Settings, Apps, then Installed apps.",
+  "Two. Right click an app in Start, and choose Uninstall.",
+  "Three. Use Programs and Features in Control Panel.",
+  "Four. Type winget uninstall in Terminal.",
+  "Five. Restart your PC to finish the clean up.",
+  "Which one do you use? Comment below, and subscribe to Nexora Tech X!"
+ ],
+ "thumb": {
+  "line1": "UNINSTALL",
+  "line2": "APPS",
+  "badge": "5 WAYS",
+  "v_keys": [
+   "Settings",
+   "winget"
+  ]
+ },
+ "outro": [
+  "Which one",
+  "do you use?"
+ ],
+ "vo_dir": ".",
+ "work_dir": ".",
+ "out": "uninstall-apps-windows.mp4",
+ "thumb_v_out": "uninstall-apps-windows_thumbnail.jpg"
+}

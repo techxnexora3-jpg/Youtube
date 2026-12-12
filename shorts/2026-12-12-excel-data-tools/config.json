@@ -1,0 +1,70 @@
+{
+ "accent": [
+  33,
+  214,
+  120
+ ],
+ "accent2": [
+  0,
+  200,
+  255
+ ],
+ "intro": [
+  "5 EXCEL",
+  "DATA TOOLS",
+  "everyone should use"
+ ],
+ "tips": [
+  [
+   "Duplicates",
+   "Remove Duplicates",
+   "Data → Remove Duplicates"
+  ],
+  [
+   "Text to Columns",
+   "Split Text",
+   "Split names into columns"
+  ],
+  [
+   "Drop-down",
+   "Drop-down Lists",
+   "Data → Data Validation"
+  ],
+  [
+   "Sort",
+   "Sort Data",
+   "A to Z in one click"
+  ],
+  [
+   "Conditional",
+   "Highlight Cells",
+   "Home → Conditional Formatting"
+  ]
+ ],
+ "lines": [
+  "Five Excel data tools everyone should use. Let's go!",
+  "One. Remove Duplicates cleans repeated rows.",
+  "Two. Text to Columns splits text into columns.",
+  "Three. Data Validation makes drop down lists.",
+  "Four. Sort your data from A to Z.",
+  "Five. Conditional Formatting highlights important cells.",
+  "Which one was new to you? Comment below, and subscribe to Nexora Tech X!"
+ ],
+ "thumb": {
+  "line1": "5 EXCEL",
+  "line2": "DATA TOOLS",
+  "badge": "USE THEM DAILY",
+  "v_keys": [
+   "Duplicates",
+   "Drop-down"
+  ]
+ },
+ "outro": [
+  "Which one",
+  "was new to you?"
+ ],
+ "vo_dir": ".",
+ "work_dir": ".",
+ "out": "excel-data-tools.mp4",
+ "thumb_v_out": "excel-data-tools_thumbnail.jpg"
+}
