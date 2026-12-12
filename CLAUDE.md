@@ -78,15 +78,15 @@ Add a video: YouTube API `POST playlistItems?part=snippet` with `{"snippet":{"pl
 | 2026-12-08 | 5 ChatGPT Features You're Not Using 🤖 #shorts | ✅ Public 2026-12-10 — https://youtube.com/shorts/sp6UTrBizjw (vertical thumbnail verified, in playlist) | AI Tools | — |
 | 2026-12-08 | 5 Free Apps Every Windows PC Needs ⚙️ #shorts | ✅ Public 2026-12-09 — https://youtube.com/shorts/j-oCZQ1RYE4 (vertical thumbnail verified, in playlist) | Software | — |
 | 2026-12-08 | 5 Windows Shortcuts That Save Time ⏱️ #shorts | ✅ Public 2026-12-10 — https://youtube.com/shorts/Y2s48i7mCtI (vertical thumbnail verified, in playlist) | Windows | — |
-| 2026-12-08 | 5 Canva Design Tips for Pro Results 🎨 #shorts | ⏳ pending upload (Zapier limit) | Canva | — |
+| 2026-12-08 | 5 Canva Design Tips for Pro Results 🎨 #shorts | ✅ Public 2026-12-12 — https://youtube.com/shorts/0AuFB66poD0 (in Canva playlist, vertical thumbnail verified) | Canva | — |
 | 2026-12-08 | 5 Gmail Tricks You Should Be Using 📧 #shorts | ✅ Public 2026-12-10 — https://youtube.com/shorts/FIKSbbOWl3g (vertical thumbnail verified, in playlist) | Internet | — |
 | 2026-12-09 | 5 Ways to Speed Up a Slow PC 🚀 #shorts | ⏳ pending upload (Zapier limit) | Computer | — |
-| 2026-12-09 | 5 Excel Date Formulas You Need 📅 #shorts | ⏳ pending upload (Zapier limit) | Excel | — |
-| 2026-12-09 | 5 PowerPoint Design Tricks Pros Use ✨ #shorts | ⏳ pending upload (Zapier limit) | Word & PowerPoint | — |
+| 2026-12-09 | 5 Excel Date Formulas You Need 📅 #shorts | ✅ Public 2026-12-12 — https://youtube.com/shorts/v1hqlrenIT8 (in Excel playlist, vertical thumbnail verified) | Excel | — |
+| 2026-12-09 | 5 PowerPoint Design Tricks Pros Use ✨ #shorts | ✅ Public 2026-12-12 — https://youtube.com/shorts/mUTibs5M_Dw (in Word & PowerPoint playlist, vertical thumbnail verified) | Word & PowerPoint | — |
 | 2026-12-09 | 5 Windows Shortcuts Power Users Love 💪 #shorts | ⏳ pending upload (Zapier limit) | Windows | — |
 | 2026-12-09 | 5 YouTube Shortcuts You Should Know ▶️ #shorts | ⏳ pending upload (Zapier limit) | Internet | — |
-| 2026-12-09 | 5 Ways to Use AI Every Day 🤖 #shorts | ⏳ pending upload (Zapier limit) | AI Tools | — |
-| 2026-12-09 | 5 Hidden VLC Tricks You'll Love 🎬 #shorts | ⏳ pending upload (Zapier limit) | Software | — |
+| 2026-12-09 | 5 Ways to Use AI Every Day 🤖 #shorts | ✅ Public 2026-12-12 — https://youtube.com/shorts/krXf1VaTgBY (in AI Tools playlist, vertical thumbnail verified) | AI Tools | — |
+| 2026-12-09 | 5 Hidden VLC Tricks You'll Love 🎬 #shorts | ✅ Public 2026-12-11 — https://youtube.com/shorts/scosD0etuRA (in Software playlist, vertical thumbnail set 2026-12-12) | Software | — |
 | 2026-12-09 | 5 Canva Features Beginners Miss 🎨 #shorts | ⏳ pending upload (Zapier limit) | Canva | — |
 | 2026-12-10 | 5 Laptop Battery Tips That Really Work 🔋 #shorts | ⏳ pending upload (Zapier limit) | Computer | — |
 | 2026-12-10 | 5 Excel Text Formulas That Clean Data 🧹 #shorts | ⏳ pending upload (Zapier limit) | Excel | — |
