@@ -123,3 +123,16 @@ Add a video: YouTube API `POST playlistItems?part=snippet` with `{"snippet":{"pl
 
 ## Tools
 See `tools/README.md` — config-driven voice, video and thumbnail generators.
+
+## 2026-12-13 — CHANNEL SWITCH: ExcelNova (owner's decision, overrides older channel rules)
+22. From 2026-12-13 ALL work goes to **ExcelNova** — https://www.youtube.com/@mianusman5623 — channel `UC8KYyrgjMJYNXXc6IRqm-EA`, uploads playlist `UU8KYyrgjMJYNXXc6IRqm-EA`. Zapier YouTube default connection = `024270b7-7c45-8620-8af3-e5cf165b0761` (ExcelNova). NEXORATECHX is no longer used.
+23. ExcelNova has exactly **3 playlists (final)**:
+    | Playlist | ID | What goes in |
+    |---|---|---|
+    | Excel, Word & PowerPoint Tips | PLM9782FyPzxw | Excel, Word, PowerPoint, Office |
+    | Computer Fix | PLcC74oyr1w_I | PC problems, speed-up, Windows fixes, battery, Wi-Fi |
+    | Tricks and Tips | PLLixvGopgLnE | shortcuts, hidden features, apps, browser, AI, Canva, other tips |
+    All existing ExcelNova videos were sorted into these (old "Public Watch time" playlist left as is).
+24. Branding: every new video/thumbnail/description says **ExcelNova** (not NEXORATECHX). Videos rendered with NEXORATECHX branding must be re-rendered before uploading to ExcelNova.
+25. Always make **high-CTR thumbnails** (big bold 2–4 word hook, strong contrast, bright accent colors, one clear focal visual) and verify the vertical thumbnail after upload.
+26. Owner: work automatically, never ask permission.
