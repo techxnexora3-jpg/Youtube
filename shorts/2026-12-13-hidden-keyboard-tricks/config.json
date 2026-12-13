@@ -1,0 +1,70 @@
+{
+ "accent": [
+  170,
+  90,
+  255
+ ],
+ "accent2": [
+  255,
+  200,
+  0
+ ],
+ "intro": [
+  "5 HIDDEN",
+  "KEYBOARD",
+  "tricks"
+ ],
+ "tips": [
+  [
+   "Win + .",
+   "Emoji Panel",
+   "Add emojis anywhere"
+  ],
+  [
+   "Win + V",
+   "Clipboard History",
+   "Paste older copies"
+  ],
+  [
+   "Ctrl + Backspace",
+   "Delete a Word",
+   "Erase a whole word"
+  ],
+  [
+   "Win + L",
+   "Lock Your PC",
+   "Lock in one second"
+  ],
+  [
+   "Ctrl + Shift + T",
+   "Reopen Tab",
+   "Bring back a closed tab"
+  ]
+ ],
+ "lines": [
+  "Five hidden keyboard tricks you'll use daily. Let's go!",
+  "One. Windows period opens the emoji panel.",
+  "Two. Windows V shows your clipboard history.",
+  "Three. Control Backspace deletes a whole word.",
+  "Four. Windows L locks your PC.",
+  "Five. Control Shift T reopens a closed tab.",
+  "Which one was new to you? Comment below, and subscribe to Excel Nova!"
+ ],
+ "thumb": {
+  "line1": "HIDDEN",
+  "line2": "KEYBOARD TRICKS",
+  "badge": "USE DAILY",
+  "v_keys": [
+   "Win + V",
+   "Win + ."
+  ]
+ },
+ "outro": [
+  "Which one",
+  "was new to you?"
+ ],
+ "vo_dir": ".",
+ "work_dir": ".",
+ "out": "hidden-keyboard-tricks.mp4",
+ "thumb_v_out": "hidden-keyboard-tricks_thumbnail.jpg"
+}

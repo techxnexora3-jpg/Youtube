@@ -1,0 +1,69 @@
+{
+ "accent": [
+  255,
+  80,
+  80
+ ],
+ "accent2": [
+  255,
+  200,
+  0
+ ],
+ "intro": [
+  "NO SOUND",
+  "ON WINDOWS?",
+  "try these fixes"
+ ],
+ "tips": [
+  [
+   "Volume",
+   "Check Volume",
+   "Click the speaker icon"
+  ],
+  [
+   "Output",
+   "Pick the Device",
+   "Settings → System → Sound"
+  ],
+  [
+   "Get Help",
+   "Troubleshooter",
+   "Run the audio troubleshooter"
+  ],
+  [
+   "Driver",
+   "Update Driver",
+   "Device Manager → Sound"
+  ],
+  [
+   "Restart",
+   "Restart PC",
+   "Fixes most sound glitches"
+  ]
+ ],
+ "lines": [
+  "No sound on Windows? Try these five fixes!",
+  "One. Check the volume and mute button.",
+  "Two. Pick the right output device in Sound settings.",
+  "Three. Run the audio troubleshooter.",
+  "Four. Update the sound driver in Device Manager.",
+  "Five. Restart your PC.",
+  "Which fix worked for you? Comment below, and subscribe to Excel Nova!"
+ ],
+ "thumb": {
+  "line1": "NO SOUND?",
+  "line2": "FIX IT NOW",
+  "badge": "5 FIXES",
+  "v_keys": [
+   "Settings → Sound"
+  ]
+ },
+ "outro": [
+  "Which fix",
+  "worked for you?"
+ ],
+ "vo_dir": ".",
+ "work_dir": ".",
+ "out": "fix-no-sound-windows.mp4",
+ "thumb_v_out": "fix-no-sound-windows_thumbnail.jpg"
+}

@@ -1,0 +1,70 @@
+{
+ "accent": [
+  255,
+  120,
+  60
+ ],
+ "accent2": [
+  255,
+  200,
+  0
+ ],
+ "intro": [
+  "5 POWERPOINT",
+  "TIME SAVERS",
+  "work faster"
+ ],
+ "tips": [
+  [
+   "Ctrl + D",
+   "Duplicate",
+   "Copy a slide or shape fast"
+  ],
+  [
+   "Ctrl + G",
+   "Group Objects",
+   "Move many shapes together"
+  ],
+  [
+   "Align",
+   "Align Objects",
+   "Shape Format → Align"
+  ],
+  [
+   "Master",
+   "Slide Master",
+   "View → Slide Master"
+  ],
+  [
+   "Reuse",
+   "Reuse Slides",
+   "Home → New Slide → Reuse"
+  ]
+ ],
+ "lines": [
+  "Five PowerPoint tricks to save time. Let's go!",
+  "One. Control D duplicates a slide or shape.",
+  "Two. Control G groups objects together.",
+  "Three. Use Align to line shapes up perfectly.",
+  "Four. Change every slide at once with Slide Master.",
+  "Five. Reuse slides from another deck.",
+  "Which one was new to you? Comment below, and subscribe to Excel Nova!"
+ ],
+ "thumb": {
+  "line1": "POWERPOINT",
+  "line2": "TIME SAVERS",
+  "badge": "WORK FASTER",
+  "v_keys": [
+   "Ctrl + D",
+   "Ctrl + G"
+  ]
+ },
+ "outro": [
+  "Which one",
+  "was new to you?"
+ ],
+ "vo_dir": ".",
+ "work_dir": ".",
+ "out": "powerpoint-time-savers.mp4",
+ "thumb_v_out": "powerpoint-time-savers_thumbnail.jpg"
+}

@@ -50,6 +50,8 @@ def ctext(d, y, s, font, fill, x=None):
 def glow_text(img, y, s, font, color, alpha=1.0):
     layer = Image.new("RGBA", img.size, (0, 0, 0, 0))
     ld = ImageDraw.Draw(layer)
+    while ld.textlength(s, font=font) > 1000 and font.size > 40:
+        font = F(X, font.size - 4)
     w = ld.textlength(s, font=font)
     ld.text(((W - w) / 2, y), s, font=font, fill=color + (int(255 * alpha),))
     blur = layer.filter(ImageFilter.GaussianBlur(18))
@@ -57,11 +59,15 @@ def glow_text(img, y, s, font, color, alpha=1.0):
 
 def keycaps(img, y, combo, a):
     keys = [k.strip() for k in combo.split("+")]
-    f = F(X, 70)
+    fs = 70
     d = ImageDraw.Draw(img)
-    widths = [max(150, d.textlength(k, font=f) + 80) for k in keys]
-    plus = 70
-    total = sum(widths) + plus * (len(keys) - 1)
+    while True:
+        f = F(X, fs)
+        widths = [max(150, d.textlength(k, font=f) + 80) for k in keys]
+        plus = 70
+        total = sum(widths) + plus * (len(keys) - 1)
+        if total <= 1020 or fs <= 40: break
+        fs -= 4
     x = (W - total) / 2
     for i, (k, kw) in enumerate(zip(keys, widths)):
         ka = ease(a * 3 - i * 0.4)
@@ -70,7 +76,7 @@ def keycaps(img, y, combo, a):
         d.rounded_rectangle([x, y + dy + 12, x + kw, y + 150 + dy + 12], 26, fill=(0, 60, 80))
         d.rounded_rectangle([x, y + dy, x + kw, y + 150 + dy], 26, fill=(18, 26, 52), outline=col, width=5)
         tw = d.textlength(k, font=f)
-        d.text((x + (kw - tw) / 2, y + dy + 32), k, font=f, fill=mix(WHITE, ka))
+        d.text((x + (kw - tw) / 2, y + dy + 32 + (70 - fs) * 0.5), k, font=f, fill=mix(WHITE, ka))
         x += kw
         if i < len(keys) - 1:
             pw = d.textlength("+", font=f)
@@ -79,7 +85,7 @@ def keycaps(img, y, combo, a):
 
 ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
                        "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "medium",
-                       "-crf", "20", "-pix_fmt", "yuv420p", f"{OUT}/video.mp4"], stdin=subprocess.PIPE)
+                       "-crf", "16", "-pix_fmt", "yuv420p", f"{OUT}/video.mp4"], stdin=subprocess.PIPE)
 
 for n in range(N):
     t = n / FPS
@@ -89,8 +95,8 @@ for n in range(N):
         yy = (py - sp * t) % H
         d.ellipse([px - r, yy - r, px + r, yy + r], fill=CYAN + (90,))
     # top brand bar
-    d.text((60, 70), "NEXORA", font=F(X, 46), fill=WHITE)
-    d.text((60 + d.textlength("NEXORA", font=F(X, 46)), 70), "TECHX", font=F(X, 46), fill=CYAN)
+    d.text((60, 70), "EXCEL", font=F(X, 46), fill=WHITE)
+    d.text((60 + d.textlength("EXCEL", font=F(X, 46)), 70), "NOVA", font=F(X, 46), fill=(33, 214, 120))
 
     if t < INTRO:
         a = ease(t / 0.8)

@@ -88,38 +88,46 @@ Add a video: YouTube API `POST playlistItems?part=snippet` with `{"snippet":{"pl
 | 2026-12-09 | 5 Ways to Use AI Every Day 🤖 #shorts | ✅ Public 2026-12-12 — https://youtube.com/shorts/krXf1VaTgBY (in AI Tools playlist, vertical thumbnail verified) | AI Tools | — |
 | 2026-12-09 | 5 Hidden VLC Tricks You'll Love 🎬 #shorts | ✅ Public 2026-12-11 — https://youtube.com/shorts/scosD0etuRA (in Software playlist, vertical thumbnail set 2026-12-12) | Software | — |
 | 2026-12-09 | 5 Canva Features Beginners Miss 🎨 #shorts | ✅ Public 2026-12-13 — https://youtube.com/shorts/QOfNTwHoWL0 (in Canva playlist, vertical thumbnail verified) | Canva | — |
-| 2026-12-10 | 5 Laptop Battery Tips That Really Work 🔋 #shorts | ⏳ pending upload (Zapier limit) | Computer | — |
+| 2026-12-10 | 5 Laptop Battery Tips That Really Work 🔋 #shorts | ⏭️ skipped — made for NEXORATECHX; owner switched to ExcelNova (not for old videos) | Computer | — |
 | 2026-12-10 | 5 Excel Text Formulas That Clean Data 🧹 #shorts | ✅ Public 2026-12-13 — https://youtube.com/shorts/HbtidC4puwk (in Excel playlist, vertical thumbnail verified) | Excel | — |
 | 2026-12-10 | 5 Word Formatting Shortcuts to Save Time 📝 #shorts | ✅ Public 2026-12-13 — https://youtube.com/shorts/469Sbt3FIQc (in Word & PowerPoint playlist, vertical thumbnail verified) | Word & PowerPoint | — |
 | 2026-12-10 | 5 Windows Settings You Should Turn On ⚙️ #shorts | ✅ Public 2026-12-13 — https://youtube.com/shorts/qXOqpl777e8 (in Windows playlist, thumbnail pending (429 retry)) | Windows | — |
 | 2026-12-10 | 5 Hidden Chrome Features You Should Use 🌐 #shorts | ✅ Public 2026-12-13 — https://youtube.com/shorts/SHNagnqvDz0 (in Internet playlist, thumbnail pending (429 retry)) | Internet | — |
 | 2026-12-10 | 5 AI Mistakes Everyone Makes 🤖 #shorts | ✅ Public 2026-12-13 — https://youtube.com/shorts/x1CUmkwnOyE (in AI Tools playlist, vertical thumbnail verified) | AI Tools | — |
 | 2026-12-10 | 5 Tips to Install Software Safely 🛡️ #shorts | ✅ Public 2026-12-13 — https://youtube.com/shorts/1AlsRk4VLus (in Software playlist, vertical thumbnail verified) | Software | — |
-| 2026-12-10 | 5 Canva Text Tricks for Eye-Catching Designs ✍️ #shorts | ⏳ pending upload (Zapier limit) | Canva | — |
-| 2026-12-11 | 5 PC Shortcuts Every Beginner Needs 💻 #shorts | ⏳ pending upload (Zapier limit) | Computer | — |
-| 2026-12-11 | 5 Excel Chart Tricks in Seconds 📈 #shorts | ⏳ pending upload (Zapier limit) | Excel | — |
-| 2026-12-11 | 5 PowerPoint Presenting Tricks 🎯 #shorts | ⏳ pending upload (Zapier limit) | Word & PowerPoint | — |
-| 2026-12-11 | 5 Quick Fixes When Windows Acts Up 🛠️ #shorts | ⏳ pending upload (Zapier limit) | Windows | — |
-| 2026-12-11 | 5 Tips for Faster Wi-Fi at Home 📶 #shorts | ⏳ pending upload (Zapier limit) | Internet | — |
-| 2026-12-11 | 5 Free AI Chatbots You Can Use Today 🤖 #shorts | ⏳ pending upload (Zapier limit) | AI Tools | — |
-| 2026-12-11 | 5 Free Alternatives to Paid Software 💸 #shorts | ⏳ pending upload (Zapier limit) | Software | — |
-| 2026-12-11 | 5 Canva Photo Editing Tricks 📸 #shorts | ⏳ pending upload (Zapier limit) | Canva | — |
-| 2026-12-12 | 5 Function Keys You Should Know ⌨️ #shorts | ⏳ pending upload (Zapier limit) | Computer | — |
-| 2026-12-12 | 5 Excel Data Tools Everyone Should Use 🧰 #shorts | ⏳ pending upload (Zapier limit) | Excel | — |
-| 2026-12-12 | 5 Microsoft Word Features You Didn't Know 📝 #shorts | ⏳ pending upload (Zapier limit) | Word & PowerPoint | — |
-| 2026-12-12 | 5 Windows Features You Should Try 🪄 #shorts | ⏳ pending upload (Zapier limit) | Windows | — |
-| 2026-12-12 | 5 Google Maps Tricks You Should Know 🗺️ #shorts | ⏳ pending upload (Zapier limit) | Internet | — |
-| 2026-12-12 | 5 ChatGPT Prompts for Students 🎓 #shorts | ⏳ pending upload (Zapier limit) | AI Tools | — |
-| 2026-12-12 | 5 Ways to Uninstall Apps on Windows 🗑️ #shorts | ⏳ pending upload (Zapier limit) | Software | — |
-| 2026-12-12 | 5 Canva Video Editing Tricks 🎬 #shorts | ⏳ pending upload (Zapier limit) | Canva | — |
-| 2026-12-13 | 5 Tips to Make Your Computer Last Longer 💻 #shorts | ⏳ pending upload (Zapier limit) | Computer | — |
-| 2026-12-13 | 5 Excel Math Formulas You'll Use Every Day 🧮 #shorts | ⏳ pending upload (Zapier limit) | Excel | — |
-| 2026-12-13 | 5 Word Table Tricks You Need 📋 #shorts | ⏳ pending upload (Zapier limit) | Word & PowerPoint | — |
-| 2026-12-13 | 5 Ways to Take a Screenshot on Windows 📸 #shorts | ⏳ pending upload (Zapier limit) | Windows | — |
-| 2026-12-13 | 5 Google Docs Tricks You Should Know 📄 #shorts | ⏳ pending upload (Zapier limit) | Internet | — |
-| 2026-12-13 | 5 Tips for Better AI Images 🎨 #shorts | ⏳ pending upload (Zapier limit) | AI Tools | — |
-| 2026-12-13 | 5 ZIP File Tricks on Windows 🗜️ #shorts | ⏳ pending upload (Zapier limit) | Software | — |
-| 2026-12-13 | 5 Canva Presentation Tips 🎤 #shorts | ⏳ pending upload (Zapier limit) | Canva | — |
+| 2026-12-10 | 5 Canva Text Tricks for Eye-Catching Designs ✍️ #shorts | ⏭️ skipped — made for NEXORATECHX; owner switched to ExcelNova (not for old videos) | Canva | — |
+| 2026-12-11 | 5 PC Shortcuts Every Beginner Needs 💻 #shorts | ⏭️ skipped — made for NEXORATECHX; owner switched to ExcelNova (not for old videos) | Computer | — |
+| 2026-12-11 | 5 Excel Chart Tricks in Seconds 📈 #shorts | ⏭️ skipped — made for NEXORATECHX; owner switched to ExcelNova (not for old videos) | Excel | — |
+| 2026-12-11 | 5 PowerPoint Presenting Tricks 🎯 #shorts | ⏭️ skipped — made for NEXORATECHX; owner switched to ExcelNova (not for old videos) | Word & PowerPoint | — |
+| 2026-12-11 | 5 Quick Fixes When Windows Acts Up 🛠️ #shorts | ⏭️ skipped — made for NEXORATECHX; owner switched to ExcelNova (not for old videos) | Windows | — |
+| 2026-12-11 | 5 Tips for Faster Wi-Fi at Home 📶 #shorts | ⏭️ skipped — made for NEXORATECHX; owner switched to ExcelNova (not for old videos) | Internet | — |
+| 2026-12-11 | 5 Free AI Chatbots You Can Use Today 🤖 #shorts | ⏭️ skipped — made for NEXORATECHX; owner switched to ExcelNova (not for old videos) | AI Tools | — |
+| 2026-12-11 | 5 Free Alternatives to Paid Software 💸 #shorts | ⏭️ skipped — made for NEXORATECHX; owner switched to ExcelNova (not for old videos) | Software | — |
+| 2026-12-11 | 5 Canva Photo Editing Tricks 📸 #shorts | ⏭️ skipped — made for NEXORATECHX; owner switched to ExcelNova (not for old videos) | Canva | — |
+| 2026-12-12 | 5 Function Keys You Should Know ⌨️ #shorts | ⏭️ skipped — made for NEXORATECHX; owner switched to ExcelNova (not for old videos) | Computer | — |
+| 2026-12-12 | 5 Excel Data Tools Everyone Should Use 🧰 #shorts | ⏭️ skipped — made for NEXORATECHX; owner switched to ExcelNova (not for old videos) | Excel | — |
+| 2026-12-12 | 5 Microsoft Word Features You Didn't Know 📝 #shorts | ⏭️ skipped — made for NEXORATECHX; owner switched to ExcelNova (not for old videos) | Word & PowerPoint | — |
+| 2026-12-12 | 5 Windows Features You Should Try 🪄 #shorts | ⏭️ skipped — made for NEXORATECHX; owner switched to ExcelNova (not for old videos) | Windows | — |
+| 2026-12-12 | 5 Google Maps Tricks You Should Know 🗺️ #shorts | ⏭️ skipped — made for NEXORATECHX; owner switched to ExcelNova (not for old videos) | Internet | — |
+| 2026-12-12 | 5 ChatGPT Prompts for Students 🎓 #shorts | ⏭️ skipped — made for NEXORATECHX; owner switched to ExcelNova (not for old videos) | AI Tools | — |
+| 2026-12-12 | 5 Ways to Uninstall Apps on Windows 🗑️ #shorts | ⏭️ skipped — made for NEXORATECHX; owner switched to ExcelNova (not for old videos) | Software | — |
+| 2026-12-12 | 5 Canva Video Editing Tricks 🎬 #shorts | ⏭️ skipped — made for NEXORATECHX; owner switched to ExcelNova (not for old videos) | Canva | — |
+| 2026-12-13 | 5 Tips to Make Your Computer Last Longer 💻 #shorts | ⏭️ skipped — made for NEXORATECHX; owner switched to ExcelNova (not for old videos) | Computer | — |
+| 2026-12-13 | 5 Excel Math Formulas You'll Use Every Day 🧮 #shorts | ⏭️ skipped — made for NEXORATECHX; owner switched to ExcelNova (not for old videos) | Excel | — |
+| 2026-12-13 | 5 Word Table Tricks You Need 📋 #shorts | ⏭️ skipped — made for NEXORATECHX; owner switched to ExcelNova (not for old videos) | Word & PowerPoint | — |
+| 2026-12-13 | 5 Ways to Take a Screenshot on Windows 📸 #shorts | ⏭️ skipped — made for NEXORATECHX; owner switched to ExcelNova (not for old videos) | Windows | — |
+| 2026-12-13 | 5 Google Docs Tricks You Should Know 📄 #shorts | ⏭️ skipped — made for NEXORATECHX; owner switched to ExcelNova (not for old videos) | Internet | — |
+| 2026-12-13 | 5 Tips for Better AI Images 🎨 #shorts | ⏭️ skipped — made for NEXORATECHX; owner switched to ExcelNova (not for old videos) | AI Tools | — |
+| 2026-12-13 | 5 ZIP File Tricks on Windows 🗜️ #shorts | ⏭️ skipped — made for NEXORATECHX; owner switched to ExcelNova (not for old videos) | Software | — |
+| 2026-12-13 | 5 Canva Presentation Tips 🎤 #shorts | ⏭️ skipped — made for NEXORATECHX; owner switched to ExcelNova (not for old videos) | Canva | — |
+| 2026-12-13 | 5 Excel Flash Fill Tricks (Ctrl + E) ⚡ | ExcelNova #shorts | ⏳ pending upload (Zapier limit) | Excel, Word & PowerPoint Tips | — |
+| 2026-12-13 | 5 Excel Printing Tricks Everyone Needs 🖨️ | ExcelNova #shorts | ⏳ pending upload (Zapier limit) | Excel, Word & PowerPoint Tips | — |
+| 2026-12-13 | 5 Word Tricks for Perfect Documents 📄 | ExcelNova #shorts | ⏳ pending upload (Zapier limit) | Excel, Word & PowerPoint Tips | — |
+| 2026-12-13 | 5 PowerPoint Tricks to Save Time ⏱️ | ExcelNova #shorts | ⏳ pending upload (Zapier limit) | Excel, Word & PowerPoint Tips | — |
+| 2026-12-13 | No Sound on Windows? Try These 5 Fixes 🔊 | ExcelNova #shorts | ⏳ pending upload (Zapier limit) | Computer Fix | — |
+| 2026-12-13 | PC Frozen? 5 Quick Fixes 🧊 | ExcelNova #shorts | ⏳ pending upload (Zapier limit) | Computer Fix | — |
+| 2026-12-13 | 5 Hidden Keyboard Tricks You'll Use Daily ⌨️ | ExcelNova #shorts | ⏳ pending upload (Zapier limit) | Tricks and Tips | — |
+| 2026-12-13 | 5 Google Sheets Tricks Excel Users Should Know 📗 | ExcelNova #shorts | ⏳ pending upload (Zapier limit) | Tricks and Tips | — |
 
 ## Tools
 See `tools/README.md` — config-driven voice, video and thumbnail generators.
@@ -136,3 +144,4 @@ See `tools/README.md` — config-driven voice, video and thumbnail generators.
 24. Branding: every new video/thumbnail/description says **ExcelNova** (not NEXORATECHX). Videos rendered with NEXORATECHX branding must be re-rendered before uploading to ExcelNova.
 25. Always make **high-CTR thumbnails** (big bold 2–4 word hook, strong contrast, bright accent colors, one clear focal visual) and verify the vertical thumbnail after upload.
 26. Owner: work automatically, never ask permission.
+27. Old NEXORATECHX videos are NOT re-made or uploaded to ExcelNova (owner: "not for old video"). Only NEW videos, made for ExcelNova, with new high-CTR thumbnails (make_thumb_v.py ExcelNova style). Daily mix: Excel/Word/PowerPoint first, plus Computer Fix and Tricks and Tips.

@@ -1,0 +1,69 @@
+{
+ "accent": [
+  60,
+  140,
+  255
+ ],
+ "accent2": [
+  255,
+  200,
+  0
+ ],
+ "intro": [
+  "5 WORD TRICKS",
+  "PERFECT",
+  "documents"
+ ],
+ "tips": [
+  [
+   "Ctrl + Enter",
+   "Page Break",
+   "Start a new page cleanly"
+  ],
+  [
+   "Page No.",
+   "Page Numbers",
+   "Insert → Page Number"
+  ],
+  [
+   "Contents",
+   "Table of Contents",
+   "References → Table of Contents"
+  ],
+  [
+   "Watermark",
+   "Add a Watermark",
+   "Design → Watermark"
+  ],
+  [
+   "Margins",
+   "Change Margins",
+   "Layout → Margins"
+  ]
+ ],
+ "lines": [
+  "Five Word tricks for perfect documents. Let's go!",
+  "One. Control Enter starts a new page.",
+  "Two. Add page numbers from the Insert tab.",
+  "Three. Make a table of contents from References.",
+  "Four. Add a watermark from the Design tab.",
+  "Five. Change margins from the Layout tab.",
+  "Which one was new to you? Comment below, and subscribe to Excel Nova!"
+ ],
+ "thumb": {
+  "line1": "PERFECT",
+  "line2": "WORD DOCS",
+  "badge": "5 TRICKS",
+  "v_keys": [
+   "Ctrl + Enter"
+  ]
+ },
+ "outro": [
+  "Which one",
+  "was new to you?"
+ ],
+ "vo_dir": ".",
+ "work_dir": ".",
+ "out": "word-page-tricks.mp4",
+ "thumb_v_out": "word-page-tricks_thumbnail.jpg"
+}

@@ -1,0 +1,69 @@
+{
+ "accent": [
+  33,
+  214,
+  120
+ ],
+ "accent2": [
+  0,
+  200,
+  255
+ ],
+ "intro": [
+  "5 EXCEL",
+  "PRINTING",
+  "tricks"
+ ],
+ "tips": [
+  [
+   "Fit Page",
+   "Fit to One Page",
+   "Scaling → Fit Sheet on One Page"
+  ],
+  [
+   "Print Titles",
+   "Repeat Headers",
+   "Page Layout → Print Titles"
+  ],
+  [
+   "Print Area",
+   "Print a Part",
+   "Page Layout → Print Area"
+  ],
+  [
+   "Gridlines",
+   "Print Gridlines",
+   "Page Layout → Gridlines → Print"
+  ],
+  [
+   "Breaks",
+   "Page Break Preview",
+   "View → Page Break Preview"
+  ]
+ ],
+ "lines": [
+  "Five Excel printing tricks everyone needs. Let's go!",
+  "One. Fit the whole sheet on one page.",
+  "Two. Use Print Titles to repeat headers on every page.",
+  "Three. Set a print area to print only part.",
+  "Four. Turn on gridlines so they print.",
+  "Five. Use page break preview to control pages.",
+  "Which one was new to you? Comment below, and subscribe to Excel Nova!"
+ ],
+ "thumb": {
+  "line1": "PRINT EXCEL",
+  "line2": "LIKE A PRO",
+  "badge": "5 TRICKS",
+  "v_keys": [
+   "Ctrl + P"
+  ]
+ },
+ "outro": [
+  "Which one",
+  "was new to you?"
+ ],
+ "vo_dir": ".",
+ "work_dir": ".",
+ "out": "excel-printing-tricks.mp4",
+ "thumb_v_out": "excel-printing-tricks_thumbnail.jpg"
+}

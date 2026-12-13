@@ -6,9 +6,7 @@ taking that playlist's oldest pending video. Usage: python3 tools/next_uploads.p
 import json, sys, os
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 N = int(sys.argv[1]) if len(sys.argv) > 1 else 8
-NAMES = {"PLAeqGajIjBrA": "Computer", "PLeoZ6PU0o1iE": "Excel", "PLFb9ZULlSg2g": "Word & PowerPoint",
-         "PLRvjyjR2nRFo": "Windows", "PLDD9JdHkwvtw": "Internet", "PLYYb7paPDo7Y": "AI Tools",
-         "PLH1vs6aliHIQ": "Software", "PLV2Ae3zsyxfw": "Canva"}
+NAMES = {"PLM9782FyPzxw": "Excel, Word & PowerPoint Tips", "PLcC74oyr1w_I": "Computer Fix", "PLLixvGopgLnE": "Tricks and Tips"}  # ExcelNova
 rows = [l for l in open(f"{R}/CLAUDE.md").read().split("\n") if l.startswith("| 2026-")]
 import re
 count = {n: 0 for n in NAMES.values()}
@@ -23,7 +21,7 @@ for l in rows:
         p = p.strip()
         if p in count: count[p] += 1; last[p] = max(last[p], d)
 plan = json.load(open(f"{R}/tools/upload_plan_2026-12.json"))
-queue = {n: [e for e in plan if NAMES[e["playlist"]] == n and e["title"] in pending_titles] for n in count}
+queue = {n: [e for e in plan if NAMES.get(e["playlist"]) == n and e["title"] in pending_titles] for n in count}
 picks = []
 order = list(NAMES.values())
 used = set()  # at most one video per playlist per day, until every playlist with pending videos had one
@@ -33,4 +31,4 @@ while len(picks) < N and any(queue.values()):
     n = min(cand, key=lambda n: (last[n], count[n], order.index(n)))
     picks.append(queue[n].pop(0)); count[n] += 1; used.add(n)
 for e in picks:
-    print(f"{NAMES[e['playlist']]:<18} {e['slug']}")
+    print(f"{NAMES[e['playlist']]:<30} {e['slug']}")

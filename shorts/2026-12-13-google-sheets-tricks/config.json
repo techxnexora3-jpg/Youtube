@@ -1,0 +1,69 @@
+{
+ "accent": [
+  52,
+  168,
+  83
+ ],
+ "accent2": [
+  255,
+  200,
+  0
+ ],
+ "intro": [
+  "5 GOOGLE SHEETS",
+  "TRICKS",
+  "for Excel users"
+ ],
+ "tips": [
+  [
+   "Explore",
+   "Instant Charts",
+   "Explore button, bottom right"
+  ],
+  [
+   "=GOOGLETRANSLATE",
+   "Translate Cells",
+   "Translate text in a cell"
+  ],
+  [
+   "=IMAGE",
+   "Add Images",
+   "Put a picture in a cell"
+  ],
+  [
+   "History",
+   "Version History",
+   "File → Version history"
+  ],
+  [
+   "Share",
+   "Safe Sharing",
+   "Share as Viewer or Commenter"
+  ]
+ ],
+ "lines": [
+  "Five Google Sheets tricks Excel users should know. Let's go!",
+  "One. The Explore button makes charts for you.",
+  "Two. GOOGLETRANSLATE translates text in a cell.",
+  "Three. The IMAGE formula puts a picture in a cell.",
+  "Four. Version history brings back old versions.",
+  "Five. Share as viewer so no one can edit.",
+  "Which one was new to you? Comment below, and subscribe to Excel Nova!"
+ ],
+ "thumb": {
+  "line1": "GOOGLE SHEETS",
+  "line2": "TRICKS",
+  "badge": "FOR EXCEL USERS",
+  "v_keys": [
+   "=IMAGE"
+  ]
+ },
+ "outro": [
+  "Which one",
+  "was new to you?"
+ ],
+ "vo_dir": ".",
+ "work_dir": ".",
+ "out": "google-sheets-tricks.mp4",
+ "thumb_v_out": "google-sheets-tricks_thumbnail.jpg"
+}

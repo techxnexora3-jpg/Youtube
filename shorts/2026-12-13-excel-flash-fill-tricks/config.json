@@ -1,0 +1,69 @@
+{
+ "accent": [
+  33,
+  214,
+  120
+ ],
+ "accent2": [
+  255,
+  200,
+  0
+ ],
+ "intro": [
+  "5 FLASH FILL",
+  "TRICKS",
+  "Ctrl + E in Excel"
+ ],
+ "tips": [
+  [
+   "Ctrl + E",
+   "Split Names",
+   "Type one first name, press Ctrl + E"
+  ],
+  [
+   "Join",
+   "Join Columns",
+   "Type one full name, Ctrl + E"
+  ],
+  [
+   "Numbers",
+   "Extract Numbers",
+   "Pull digits out of text"
+  ],
+  [
+   "Format",
+   "Fix Formats",
+   "Phone numbers in one style"
+  ],
+  [
+   "Case",
+   "Fix Name Case",
+   "john → John in seconds"
+  ]
+ ],
+ "lines": [
+  "Five Excel Flash Fill tricks with Control E. Let's go!",
+  "One. Type one first name, then press Control E to split names.",
+  "Two. Type one full name to join two columns.",
+  "Three. Pull numbers out of mixed text.",
+  "Four. Put phone numbers in the same format.",
+  "Five. Fix name case in seconds.",
+  "Which one was new to you? Comment below, and subscribe to Excel Nova!"
+ ],
+ "thumb": {
+  "line1": "CTRL + E",
+  "line2": "MAGIC",
+  "badge": "FLASH FILL",
+  "v_keys": [
+   "Ctrl + E"
+  ]
+ },
+ "outro": [
+  "Which one",
+  "was new to you?"
+ ],
+ "vo_dir": ".",
+ "work_dir": ".",
+ "out": "excel-flash-fill-tricks.mp4",
+ "thumb_v_out": "excel-flash-fill-tricks_thumbnail.jpg"
+}

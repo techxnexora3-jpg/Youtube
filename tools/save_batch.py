@@ -7,7 +7,11 @@ R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PL = {"PLAeqGajIjBrA": ("Computer", "💻 Computer Tips & Tricks"), "PLeoZ6PU0o1iE": ("Excel", "📊 Microsoft Excel Tutorials"),
       "PLFb9ZULlSg2g": ("Word & PowerPoint", "📝 Microsoft Word & PowerPoint"), "PLRvjyjR2nRFo": ("Windows", "🖥️ Windows Tips & Tricks"),
       "PLDD9JdHkwvtw": ("Internet", "🌐 Internet Tips & Digital Skills"), "PLYYb7paPDo7Y": ("AI Tools", "🤖 AI Tools & ChatGPT Tutorials"),
-      "PLH1vs6aliHIQ": ("Software", "⚙️ Software Tips & Installation Guides"), "PLV2Ae3zsyxfw": ("Canva", "🎨 Graphic Design & Canva Tutorials")}
+      "PLH1vs6aliHIQ": ("Software", "⚙️ Software Tips & Installation Guides"), "PLV2Ae3zsyxfw": ("Canva", "🎨 Graphic Design & Canva Tutorials"),
+      # ExcelNova (from 2026-12-13)
+      "PLM9782FyPzxw": ("Excel, Word & PowerPoint Tips", "Excel, Word & PowerPoint Tips"), "PLcC74oyr1w_I": ("Computer Fix", "Computer Fix"),
+      "PLLixvGopgLnE": ("Tricks and Tips", "Tricks and Tips")}
+EN = {"PLM9782FyPzxw", "PLcC74oyr1w_I", "PLLixvGopgLnE"}
 plan = json.load(open(f"{R}/tools/upload_plan_2026-12.json"))
 log = open(f"{R}/CLAUDE.md").read()
 rows = []
@@ -34,9 +38,9 @@ if rows:
     log = log.replace(last, last + "\n" + "\n".join(rows), 1); open(f"{R}/CLAUDE.md", "w").write(log)
 # rebuild the manual upload sheet from everything still pending
 pend = [l for l in log.split("\n") if "⏳ pending upload" in l]
-items = [p for p in plan if any(f"| {p['title']} |" in l for l in pend)]
+items = [p for p in plan if p["playlist"] in EN and any(f"| {p['title']} |" in l for l in pend)]
 raw = "https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/"
-o = [f"# Publish now — manual upload sheet\n\n{len(items)} videos waiting because Zapier's YouTube upload only allows about 5 a day. For each one in YouTube Studio: Create → Upload → video link below (download first) → paste title, description, tags → Category: Science & Technology → Not made for kids → set thumbnail → add to playlist → Public.\n\nTell Claude which ones you uploaded so it doesn't upload them twice.\n"]
+o = [f"# Publish now — manual upload sheet\n\n{len(items)} videos waiting because Zapier's YouTube upload only allows about 5 a day. For each one in YouTube Studio: Create → Upload → video link below (download first) → paste title, description, tags → Category: Education → Not made for kids → set thumbnail → add to playlist → Public.\n\nTell Claude which ones you uploaded so it doesn't upload them twice.\n"]
 for i, p in enumerate(items, 1):
     o.append(f"## {i}. {p['title']}\n\n- **Video:** {raw}{p['repo_dir']}/{p['slug']}.mp4\n- **Thumbnail:** {raw}{p['repo_dir']}/{p['slug']}_thumbnail.jpg\n- **Playlist:** {PL[p['playlist']][1]}\n- **Tags:** {', '.join(p['tags'])}\n\n**Description:**\n\n```\n{p['description']}\n```\n")
 open(f"{R}/PUBLISH_NOW.md", "w").write("\n".join(o))
