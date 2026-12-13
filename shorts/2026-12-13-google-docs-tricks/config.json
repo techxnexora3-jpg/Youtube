@@ -1,0 +1,70 @@
+{
+ "accent": [
+  66,
+  133,
+  244
+ ],
+ "accent2": [
+  255,
+  200,
+  0
+ ],
+ "intro": [
+  "5 GOOGLE DOCS",
+  "TRICKS",
+  "you should know"
+ ],
+ "tips": [
+  [
+   "Voice",
+   "Voice Typing",
+   "Tools → Voice typing"
+  ],
+  [
+   "@",
+   "Smart Chips",
+   "Type @ to add people & dates"
+  ],
+  [
+   "History",
+   "Version History",
+   "File → Version history"
+  ],
+  [
+   "Offline",
+   "Work Offline",
+   "Edit without internet"
+  ],
+  [
+   "Ctrl + Alt + M",
+   "Add a Comment",
+   "Comment on any text"
+  ]
+ ],
+ "lines": [
+  "Five Google Docs tricks you should know. Let's go!",
+  "One. Voice typing lets you type by talking.",
+  "Two. Type the at sign to add people and dates.",
+  "Three. Version history brings back old versions.",
+  "Four. Turn on offline mode to work without internet.",
+  "Five. Control Alt M adds a comment.",
+  "Which one was new to you? Comment below, and subscribe to Nexora Tech X!"
+ ],
+ "thumb": {
+  "line1": "5 GOOGLE DOCS",
+  "line2": "TRICKS",
+  "badge": "WORK SMARTER",
+  "v_keys": [
+   "Voice",
+   "History"
+  ]
+ },
+ "outro": [
+  "Which one",
+  "was new to you?"
+ ],
+ "vo_dir": ".",
+ "work_dir": ".",
+ "out": "google-docs-tricks.mp4",
+ "thumb_v_out": "google-docs-tricks_thumbnail.jpg"
+}

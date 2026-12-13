@@ -1,6 +1,6 @@
 # Publish now — manual upload sheet
 
-23 videos waiting because Zapier's YouTube upload only allows about 5 a day. For each one in YouTube Studio: Create → Upload → video link below (download first) → paste title, description, tags → Category: Science & Technology → Not made for kids → set thumbnail → add to playlist → Public.
+31 videos waiting because Zapier's YouTube upload only allows about 5 a day. For each one in YouTube Studio: Create → Upload → video link below (download first) → paste title, description, tags → Category: Science & Technology → Not made for kids → set thumbnail → add to playlist → Public.
 
 Tell Claude which ones you uploaded so it doesn't upload them twice.
 
@@ -554,4 +554,196 @@ Edit videos in Canva! 🎬 5 easy video editing tricks:
 🔔 Subscribe to NEXORATECHX for daily tech tips, tricks & hacks.
 
 #shorts #canva #canvatips #videoediting #canvatutorial #contentcreator #techtips #nexoratechx
+```
+
+## 24. 5 Tips to Make Your Computer Last Longer 💻 #shorts
+
+- **Video:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-13-computer-care-tips/computer-care-tips.mp4
+- **Thumbnail:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-13-computer-care-tips/computer-care-tips_thumbnail.jpg
+- **Playlist:** 💻 Computer Tips & Tricks
+- **Tags:** computer care, pc maintenance, make pc last longer, laptop tips, computer tips, pc tips, tech tips, shorts, nexoratechx
+
+**Description:**
+
+```
+Protect your PC! 💻 5 simple tips to make your computer last longer:
+
+1️⃣ Dust — Clean the Dust (Keep the air vents clear)
+2️⃣ Airflow — Keep It Cool (Use it on a hard, flat surface)
+3️⃣ Surge — Surge Protector (Protect it from power spikes)
+4️⃣ Shut Down — Shut Down Properly (Don't just pull the plug)
+5️⃣ Updates — Stay Updated (Install updates and drivers)
+
+💬 Which one was new to you? Tell me in the comments!
+🔔 Subscribe to NEXORATECHX for daily tech tips, tricks & hacks.
+
+#shorts #computertips #pctips #pcmaintenance #laptoptips #techtips #nexoratechx
+```
+
+## 25. 5 Excel Math Formulas You'll Use Every Day 🧮 #shorts
+
+- **Video:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-13-excel-math-formulas/excel-math-formulas.mp4
+- **Thumbnail:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-13-excel-math-formulas/excel-math-formulas_thumbnail.jpg
+- **Playlist:** 📊 Microsoft Excel Tutorials
+- **Tags:** excel formulas, excel sumif, excel round, iferror, excel tips, microsoft excel, tech tips, shorts, nexoratechx
+
+**Description:**
+
+```
+Do math faster in Excel! 🧮 5 formulas you'll use every day:
+
+1️⃣ =ROUND — Round Numbers (=ROUND(A1, 2))
+2️⃣ =SUMIF — Sum With a Rule (Add only matching rows)
+3️⃣ =MAX / =MIN — Biggest & Smallest (Find the top and bottom)
+4️⃣ =COUNTA — Count Filled Cells (Counts anything not empty)
+5️⃣ =IFERROR — Hide Errors (Show a blank instead)
+
+💬 Which one was new to you? Tell me in the comments!
+🔔 Subscribe to NEXORATECHX for daily tech tips, tricks & hacks.
+
+#shorts #excel #excelformulas #exceltips #microsoftexcel #spreadsheets #techtips #nexoratechx
+```
+
+## 26. 5 Word Table Tricks You Need 📋 #shorts
+
+- **Video:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-13-word-table-tricks/word-table-tricks.mp4
+- **Thumbnail:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-13-word-table-tricks/word-table-tricks_thumbnail.jpg
+- **Playlist:** 📝 Microsoft Word & PowerPoint
+- **Tags:** word tables, word table tricks, microsoft word, office tips, ms word, word tips, tech tips, shorts, nexoratechx
+
+**Description:**
+
+```
+Make better tables in Word! 📋 5 table tricks you need:
+
+1️⃣ Tab — Add a Row (Press Tab in the last cell)
+2️⃣ Convert — Text to Table (Insert → Table → Convert)
+3️⃣ Header — Repeat Header Row (Shows on every page)
+4️⃣ Ctrl + Shift + Enter — Split Table (Splits at the cursor)
+5️⃣ AutoFit — AutoFit (Fit columns to the text)
+
+💬 Which one was new to you? Tell me in the comments!
+🔔 Subscribe to NEXORATECHX for daily tech tips, tricks & hacks.
+
+#shorts #microsoftword #wordtips #wordtables #officetips #productivity #techtips #nexoratechx
+```
+
+## 27. 5 Ways to Take a Screenshot on Windows 📸 #shorts
+
+- **Video:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-13-windows-screenshot-methods/windows-screenshot-methods.mp4
+- **Thumbnail:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-13-windows-screenshot-methods/windows-screenshot-methods_thumbnail.jpg
+- **Playlist:** 🖥️ Windows Tips & Tricks
+- **Tags:** how to screenshot, windows screenshot, snipping tool, print screen, windows 11 tips, pc tips, tech tips, shorts, nexoratechx
+
+**Description:**
+
+```
+Never struggle again! 📸 5 ways to take a screenshot on Windows:
+
+1️⃣ PrtSc — Full Screen (Copies the whole screen)
+2️⃣ Alt + PrtSc — One Window (Copies the active window)
+3️⃣ Win + Shift + S — Snip Any Area (Pick the part you want)
+4️⃣ Win + PrtSc — Save as File (Pictures → Screenshots)
+5️⃣ Snipping Tool — Delay Timer (Capture menus with a timer)
+
+💬 Which one do you use? Tell me in the comments!
+🔔 Subscribe to NEXORATECHX for daily tech tips, tricks & hacks.
+
+#shorts #windows11 #screenshot #windowstips #pctips #keyboardshortcuts #techtips #nexoratechx
+```
+
+## 28. 5 Google Docs Tricks You Should Know 📄 #shorts
+
+- **Video:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-13-google-docs-tricks/google-docs-tricks.mp4
+- **Thumbnail:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-13-google-docs-tricks/google-docs-tricks_thumbnail.jpg
+- **Playlist:** 🌐 Internet Tips & Digital Skills
+- **Tags:** google docs tricks, google docs tips, voice typing, version history, google docs, internet tips, tech tips, shorts, nexoratechx
+
+**Description:**
+
+```
+Work smarter in Google Docs! 📄 5 tricks you should know:
+
+1️⃣ Voice — Voice Typing (Tools → Voice typing)
+2️⃣ @ — Smart Chips (Type @ to add people & dates)
+3️⃣ History — Version History (File → Version history)
+4️⃣ Offline — Work Offline (Edit without internet)
+5️⃣ Ctrl + Alt + M — Add a Comment (Comment on any text)
+
+💬 Which one was new to you? Tell me in the comments!
+🔔 Subscribe to NEXORATECHX for daily tech tips, tricks & hacks.
+
+#shorts #googledocs #google #productivity #internettips #digitalskills #techtips #nexoratechx
+```
+
+## 29. 5 Tips for Better AI Images 🎨 #shorts
+
+- **Video:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-13-ai-image-prompt-tips/ai-image-prompt-tips.mp4
+- **Thumbnail:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-13-ai-image-prompt-tips/ai-image-prompt-tips_thumbnail.jpg
+- **Playlist:** 🤖 AI Tools & ChatGPT Tutorials
+- **Tags:** ai image prompts, ai art tips, ai image generator, prompt tips, ai tools, ai for beginners, tech tips, shorts, nexoratechx
+
+**Description:**
+
+```
+Make better AI pictures! 🎨 5 simple prompt tips:
+
+1️⃣ Subject — Clear Subject (Say exactly what you want)
+2️⃣ Style — Pick a Style (Photo, cartoon, 3D, sketch)
+3️⃣ Light — Set the Lighting (Sunset, studio, neon)
+4️⃣ Shape — Choose a Shape (Square, wide or tall)
+5️⃣ Tweak — Refine It (Change one thing at a time)
+
+💬 Which one will you try? Tell me in the comments!
+🔔 Subscribe to NEXORATECHX for daily tech tips, tricks & hacks.
+
+#shorts #ai #aiart #aiimages #prompts #aitools #techtips #nexoratechx
+```
+
+## 30. 5 ZIP File Tricks on Windows 🗜️ #shorts
+
+- **Video:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-13-zip-files-tips/zip-files-tips.mp4
+- **Thumbnail:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-13-zip-files-tips/zip-files-tips_thumbnail.jpg
+- **Playlist:** ⚙️ Software Tips & Installation Guides
+- **Tags:** zip files, how to zip, extract zip, 7-zip, compress files, windows 11, tech tips, shorts, nexoratechx
+
+**Description:**
+
+```
+Shrink and share files! 🗜️ 5 ZIP file tricks on Windows:
+
+1️⃣ Compress — Make a ZIP (Right-click → Compress to ZIP)
+2️⃣ Extract — Extract All (Right-click → Extract All)
+3️⃣ Many Files — Zip Many Files (Select them all first)
+4️⃣ 7-Zip — Open RAR & 7z (Free with 7-Zip)
+5️⃣ Password — Add a Password (7-Zip → Add to archive)
+
+💬 Which one was new to you? Tell me in the comments!
+🔔 Subscribe to NEXORATECHX for daily tech tips, tricks & hacks.
+
+#shorts #zipfiles #7zip #windows11 #software #pctips #techtips #nexoratechx
+```
+
+## 31. 5 Canva Presentation Tips 🎤 #shorts
+
+- **Video:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-13-canva-presentation-tips/canva-presentation-tips.mp4
+- **Thumbnail:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-13-canva-presentation-tips/canva-presentation-tips_thumbnail.jpg
+- **Playlist:** 🎨 Graphic Design & Canva Tutorials
+- **Tags:** canva presentation, canva tips, canva tutorial, presentation tips, canva slides, presenter view, tech tips, shorts, nexoratechx
+
+**Description:**
+
+```
+Present like a pro with Canva! 🎤 5 presentation tips:
+
+1️⃣ Templates — Start With a Template (Search Presentations)
+2️⃣ Present — Present Full Screen (Click Present)
+3️⃣ Notes — Presenter View (See your notes)
+4️⃣ Record — Present & Record (Record yourself talking)
+5️⃣ Share — Share a Link (Send it to anyone)
+
+💬 Which one will you try? Tell me in the comments!
+🔔 Subscribe to NEXORATECHX for daily tech tips, tricks & hacks.
+
+#shorts #canva #canvatips #presentation #canvatutorial #slides #techtips #nexoratechx
 ```

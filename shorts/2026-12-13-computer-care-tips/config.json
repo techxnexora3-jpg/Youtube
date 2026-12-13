@@ -1,0 +1,70 @@
+{
+ "accent": [
+  0,
+  229,
+  255
+ ],
+ "accent2": [
+  255,
+  120,
+  60
+ ],
+ "intro": [
+  "5 TIPS TO MAKE",
+  "YOUR PC",
+  "last longer"
+ ],
+ "tips": [
+  [
+   "Dust",
+   "Clean the Dust",
+   "Keep the air vents clear"
+  ],
+  [
+   "Airflow",
+   "Keep It Cool",
+   "Use it on a hard, flat surface"
+  ],
+  [
+   "Surge",
+   "Surge Protector",
+   "Protect it from power spikes"
+  ],
+  [
+   "Shut Down",
+   "Shut Down Properly",
+   "Don't just pull the plug"
+  ],
+  [
+   "Updates",
+   "Stay Updated",
+   "Install updates and drivers"
+  ]
+ ],
+ "lines": [
+  "Five tips to make your computer last longer. Let's go!",
+  "One. Clean the dust from the air vents.",
+  "Two. Use it on a hard, flat surface to keep it cool.",
+  "Three. Plug it into a surge protector.",
+  "Four. Shut it down properly.",
+  "Five. Keep Windows and drivers updated.",
+  "Which one was new to you? Comment below, and subscribe to Nexora Tech X!"
+ ],
+ "thumb": {
+  "line1": "MAKE YOUR PC",
+  "line2": "LAST LONGER",
+  "badge": "5 EASY TIPS",
+  "v_keys": [
+   "Dust",
+   "Airflow"
+  ]
+ },
+ "outro": [
+  "Which one",
+  "was new to you?"
+ ],
+ "vo_dir": ".",
+ "work_dir": ".",
+ "out": "computer-care-tips.mp4",
+ "thumb_v_out": "computer-care-tips_thumbnail.jpg"
+}

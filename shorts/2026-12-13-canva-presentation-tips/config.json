@@ -1,0 +1,70 @@
+{
+ "accent": [
+  0,
+  196,
+  204
+ ],
+ "accent2": [
+  255,
+  120,
+  60
+ ],
+ "intro": [
+  "5 CANVA",
+  "PRESENTATION",
+  "tips"
+ ],
+ "tips": [
+  [
+   "Templates",
+   "Start With a Template",
+   "Search Presentations"
+  ],
+  [
+   "Present",
+   "Present Full Screen",
+   "Click Present"
+  ],
+  [
+   "Notes",
+   "Presenter View",
+   "See your notes"
+  ],
+  [
+   "Record",
+   "Present & Record",
+   "Record yourself talking"
+  ],
+  [
+   "Share",
+   "Share a Link",
+   "Send it to anyone"
+  ]
+ ],
+ "lines": [
+  "Five Canva presentation tips. Let's go!",
+  "One. Start with a presentation template.",
+  "Two. Click Present to go full screen.",
+  "Three. Use presenter view to see your notes.",
+  "Four. Present and record a video of your talk.",
+  "Five. Share it with a link.",
+  "Which one will you try? Comment below, and subscribe to Nexora Tech X!"
+ ],
+ "thumb": {
+  "line1": "CANVA",
+  "line2": "PRESENTATIONS",
+  "badge": "5 TIPS",
+  "v_keys": [
+   "Present",
+   "Record"
+  ]
+ },
+ "outro": [
+  "Which one",
+  "will you try?"
+ ],
+ "vo_dir": ".",
+ "work_dir": ".",
+ "out": "canva-presentation-tips.mp4",
+ "thumb_v_out": "canva-presentation-tips_thumbnail.jpg"
+}

@@ -1,0 +1,70 @@
+{
+ "accent": [
+  0,
+  200,
+  255
+ ],
+ "accent2": [
+  255,
+  80,
+  160
+ ],
+ "intro": [
+  "5 WAYS TO",
+  "SCREENSHOT",
+  "on Windows"
+ ],
+ "tips": [
+  [
+   "PrtSc",
+   "Full Screen",
+   "Copies the whole screen"
+  ],
+  [
+   "Alt + PrtSc",
+   "One Window",
+   "Copies the active window"
+  ],
+  [
+   "Win + Shift + S",
+   "Snip Any Area",
+   "Pick the part you want"
+  ],
+  [
+   "Win + PrtSc",
+   "Save as File",
+   "Pictures → Screenshots"
+  ],
+  [
+   "Snipping Tool",
+   "Delay Timer",
+   "Capture menus with a timer"
+  ]
+ ],
+ "lines": [
+  "Five ways to take a screenshot on Windows. Let's go!",
+  "One. Print Screen copies the whole screen.",
+  "Two. Alt Print Screen copies one window.",
+  "Three. Windows Shift S lets you snip any area.",
+  "Four. Windows Print Screen saves it as a file.",
+  "Five. Snipping Tool has a delay timer.",
+  "Which one do you use? Comment below, and subscribe to Nexora Tech X!"
+ ],
+ "thumb": {
+  "line1": "SCREENSHOT",
+  "line2": "ON WINDOWS",
+  "badge": "5 WAYS",
+  "v_keys": [
+   "Win + Shift + S",
+   "PrtSc"
+  ]
+ },
+ "outro": [
+  "Which one",
+  "do you use?"
+ ],
+ "vo_dir": ".",
+ "work_dir": ".",
+ "out": "windows-screenshot-methods.mp4",
+ "thumb_v_out": "windows-screenshot-methods_thumbnail.jpg"
+}

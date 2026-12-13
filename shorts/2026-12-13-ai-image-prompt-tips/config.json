@@ -1,0 +1,70 @@
+{
+ "accent": [
+  170,
+  90,
+  255
+ ],
+ "accent2": [
+  0,
+  229,
+  255
+ ],
+ "intro": [
+  "5 TIPS FOR",
+  "BETTER",
+  "AI images"
+ ],
+ "tips": [
+  [
+   "Subject",
+   "Clear Subject",
+   "Say exactly what you want"
+  ],
+  [
+   "Style",
+   "Pick a Style",
+   "Photo, cartoon, 3D, sketch"
+  ],
+  [
+   "Light",
+   "Set the Lighting",
+   "Sunset, studio, neon"
+  ],
+  [
+   "Shape",
+   "Choose a Shape",
+   "Square, wide or tall"
+  ],
+  [
+   "Tweak",
+   "Refine It",
+   "Change one thing at a time"
+  ]
+ ],
+ "lines": [
+  "Five tips for better AI images. Let's go!",
+  "One. Describe a clear subject.",
+  "Two. Pick a style, like photo or cartoon.",
+  "Three. Set the lighting, like sunset or studio.",
+  "Four. Choose a shape, square, wide or tall.",
+  "Five. Refine it, one change at a time.",
+  "Which one will you try? Comment below, and subscribe to Nexora Tech X!"
+ ],
+ "thumb": {
+  "line1": "BETTER",
+  "line2": "AI IMAGES",
+  "badge": "5 PROMPT TIPS",
+  "v_keys": [
+   "Style",
+   "Light"
+  ]
+ },
+ "outro": [
+  "Which one",
+  "will you try?"
+ ],
+ "vo_dir": ".",
+ "work_dir": ".",
+ "out": "ai-image-prompt-tips.mp4",
+ "thumb_v_out": "ai-image-prompt-tips_thumbnail.jpg"
+}

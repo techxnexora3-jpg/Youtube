@@ -1,0 +1,70 @@
+{
+ "accent": [
+  255,
+  160,
+  0
+ ],
+ "accent2": [
+  0,
+  200,
+  255
+ ],
+ "intro": [
+  "5 ZIP FILE",
+  "TRICKS",
+  "on Windows"
+ ],
+ "tips": [
+  [
+   "Compress",
+   "Make a ZIP",
+   "Right-click → Compress to ZIP"
+  ],
+  [
+   "Extract",
+   "Extract All",
+   "Right-click → Extract All"
+  ],
+  [
+   "Many Files",
+   "Zip Many Files",
+   "Select them all first"
+  ],
+  [
+   "7-Zip",
+   "Open RAR & 7z",
+   "Free with 7-Zip"
+  ],
+  [
+   "Password",
+   "Add a Password",
+   "7-Zip → Add to archive"
+  ]
+ ],
+ "lines": [
+  "Five ZIP file tricks on Windows. Let's go!",
+  "One. Right click and compress to a ZIP file.",
+  "Two. Right click a ZIP and choose Extract All.",
+  "Three. Select many files to zip them together.",
+  "Four. Free 7 Zip opens RAR and 7 Z files.",
+  "Five. 7 Zip can add a password.",
+  "Which one was new to you? Comment below, and subscribe to Nexora Tech X!"
+ ],
+ "thumb": {
+  "line1": "5 ZIP FILE",
+  "line2": "TRICKS",
+  "badge": "WINDOWS",
+  "v_keys": [
+   "Compress",
+   "Extract"
+  ]
+ },
+ "outro": [
+  "Which one",
+  "was new to you?"
+ ],
+ "vo_dir": ".",
+ "work_dir": ".",
+ "out": "zip-files-tips.mp4",
+ "thumb_v_out": "zip-files-tips_thumbnail.jpg"
+}

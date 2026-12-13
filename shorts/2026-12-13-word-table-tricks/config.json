@@ -1,0 +1,70 @@
+{
+ "accent": [
+  60,
+  140,
+  255
+ ],
+ "accent2": [
+  255,
+  200,
+  0
+ ],
+ "intro": [
+  "5 WORD",
+  "TABLE TRICKS",
+  "you need"
+ ],
+ "tips": [
+  [
+   "Tab",
+   "Add a Row",
+   "Press Tab in the last cell"
+  ],
+  [
+   "Convert",
+   "Text to Table",
+   "Insert → Table → Convert"
+  ],
+  [
+   "Header",
+   "Repeat Header Row",
+   "Shows on every page"
+  ],
+  [
+   "Ctrl + Shift + Enter",
+   "Split Table",
+   "Splits at the cursor"
+  ],
+  [
+   "AutoFit",
+   "AutoFit",
+   "Fit columns to the text"
+  ]
+ ],
+ "lines": [
+  "Five Microsoft Word table tricks you need. Let's go!",
+  "One. Press Tab in the last cell to add a row.",
+  "Two. Convert text to a table from the Insert menu.",
+  "Three. Repeat the header row on every page.",
+  "Four. Control Shift Enter splits a table.",
+  "Five. AutoFit sizes columns to your text.",
+  "Which one was new to you? Comment below, and subscribe to Nexora Tech X!"
+ ],
+ "thumb": {
+  "line1": "5 WORD",
+  "line2": "TABLE TRICKS",
+  "badge": "YOU NEED THESE",
+  "v_keys": [
+   "Tab",
+   "AutoFit"
+  ]
+ },
+ "outro": [
+  "Which one",
+  "was new to you?"
+ ],
+ "vo_dir": ".",
+ "work_dir": ".",
+ "out": "word-table-tricks.mp4",
+ "thumb_v_out": "word-table-tricks_thumbnail.jpg"
+}
