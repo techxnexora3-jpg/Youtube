@@ -120,14 +120,14 @@ Add a video: YouTube API `POST playlistItems?part=snippet` with `{"snippet":{"pl
 | 2026-12-13 | 5 Tips for Better AI Images 🎨 #shorts | ⏭️ skipped — made for NEXORATECHX; owner switched to ExcelNova (not for old videos) | AI Tools | — |
 | 2026-12-13 | 5 ZIP File Tricks on Windows 🗜️ #shorts | ⏭️ skipped — made for NEXORATECHX; owner switched to ExcelNova (not for old videos) | Software | — |
 | 2026-12-13 | 5 Canva Presentation Tips 🎤 #shorts | ⏭️ skipped — made for NEXORATECHX; owner switched to ExcelNova (not for old videos) | Canva | — |
-| 2026-12-13 | 5 Excel Flash Fill Tricks (Ctrl + E) ⚡ | ExcelNova #shorts | ⏳ pending upload (Zapier limit) | Excel, Word & PowerPoint Tips | — |
-| 2026-12-13 | 5 Excel Printing Tricks Everyone Needs 🖨️ | ExcelNova #shorts | ⏳ pending upload (Zapier limit) | Excel, Word & PowerPoint Tips | — |
-| 2026-12-13 | 5 Word Tricks for Perfect Documents 📄 | ExcelNova #shorts | ⏳ pending upload (Zapier limit) | Excel, Word & PowerPoint Tips | — |
-| 2026-12-13 | 5 PowerPoint Tricks to Save Time ⏱️ | ExcelNova #shorts | ⏳ pending upload (Zapier limit) | Excel, Word & PowerPoint Tips | — |
-| 2026-12-13 | No Sound on Windows? Try These 5 Fixes 🔊 | ExcelNova #shorts | ⏳ pending upload (Zapier limit) | Computer Fix | — |
-| 2026-12-13 | PC Frozen? 5 Quick Fixes 🧊 | ExcelNova #shorts | ⏳ pending upload (Zapier limit) | Computer Fix | — |
-| 2026-12-13 | 5 Hidden Keyboard Tricks You'll Use Daily ⌨️ | ExcelNova #shorts | ⏳ pending upload (Zapier limit) | Tricks and Tips | — |
-| 2026-12-13 | 5 Google Sheets Tricks Excel Users Should Know 📗 | ExcelNova #shorts | ⏳ pending upload (Zapier limit) | Tricks and Tips | — |
+| 2026-12-13 | 5 Excel Flash Fill Tricks (Ctrl + E) ⚡ ¦ ExcelNova #shorts | ⏳ pending upload (Zapier limit) | Excel, Word & PowerPoint Tips | — |
+| 2026-12-13 | 5 Excel Printing Tricks Everyone Needs 🖨️ ¦ ExcelNova #shorts | ⏳ pending upload (Zapier limit) | Excel, Word & PowerPoint Tips | — |
+| 2026-12-13 | 5 Word Tricks for Perfect Documents 📄 ¦ ExcelNova #shorts | ⏳ pending upload (Zapier limit) | Excel, Word & PowerPoint Tips | — |
+| 2026-12-13 | 5 PowerPoint Tricks to Save Time ⏱️ ¦ ExcelNova #shorts | ⏳ pending upload (Zapier limit) | Excel, Word & PowerPoint Tips | — |
+| 2026-12-13 | No Sound on Windows? Try These 5 Fixes 🔊 ¦ ExcelNova #shorts | ⏳ pending upload (Zapier limit) | Computer Fix | — |
+| 2026-12-13 | PC Frozen? 5 Quick Fixes 🧊 ¦ ExcelNova #shorts | ⏳ pending upload (Zapier limit) | Computer Fix | — |
+| 2026-12-13 | 5 Hidden Keyboard Tricks You'll Use Daily ⌨️ ¦ ExcelNova #shorts | ⏳ pending upload (Zapier limit) | Tricks and Tips | — |
+| 2026-12-13 | 5 Google Sheets Tricks Excel Users Should Know 📗 ¦ ExcelNova #shorts | ⏳ pending upload (Zapier limit) | Tricks and Tips | — |
 
 ## Tools
 See `tools/README.md` — config-driven voice, video and thumbnail generators.

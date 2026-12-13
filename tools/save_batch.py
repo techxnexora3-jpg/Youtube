@@ -15,6 +15,7 @@ EN = {"PLM9782FyPzxw", "PLcC74oyr1w_I", "PLLixvGopgLnE"}
 plan = json.load(open(f"{R}/tools/upload_plan_2026-12.json"))
 log = open(f"{R}/CLAUDE.md").read()
 rows = []
+norm = lambda t: t.replace("|", "¦")  # titles may contain | (breaks the log table)
 def yt_safe(t):  # YouTube rejects < and > in descriptions
     t = t.replace("Shift + > — Speed Up (Shift + < slows down)", "Shift + . — Speed Up (Shift + , slows down)")
     return t.replace(" > ", " → ").replace("<", "‹").replace(">", "›")
@@ -30,15 +31,15 @@ for m in json.load(open(f"{B}/meta.json")):
         if p["slug"] == s: p["description"] = m["description"]
     if not any(p["slug"] == s for p in plan):
         plan.append(dict(m, repo_dir=rd, due_utc=f"{D}T13:00:00Z", due_riyadh=f"{D}T16:00:00+03:00"))
-    if m["title"] not in log:
-        rows.append(f"| {D} | {m['title']} | ⏳ pending upload (Zapier limit) | {PL[m['playlist']][0]} | — |")
+    if norm(m["title"]) not in log:
+        rows.append(f"| {D} | {norm(m['title'])} | ⏳ pending upload (Zapier limit) | {PL[m['playlist']][0]} | — |")
 json.dump(plan, open(f"{R}/tools/upload_plan_2026-12.json", "w"), ensure_ascii=False, indent=1)
 if rows:
     last = [l for l in log.split("\n") if l.startswith("| 2026-")][-1]
     log = log.replace(last, last + "\n" + "\n".join(rows), 1); open(f"{R}/CLAUDE.md", "w").write(log)
 # rebuild the manual upload sheet from everything still pending
 pend = [l for l in log.split("\n") if "⏳ pending upload" in l]
-items = [p for p in plan if p["playlist"] in EN and any(f"| {p['title']} |" in l for l in pend)]
+items = [p for p in plan if p["playlist"] in EN and any(f"| {norm(p['title'])} |" in l for l in pend)]
 raw = "https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/"
 o = [f"# Publish now — manual upload sheet\n\n{len(items)} videos waiting because Zapier's YouTube upload only allows about 5 a day. For each one in YouTube Studio: Create → Upload → video link below (download first) → paste title, description, tags → Category: Education → Not made for kids → set thumbnail → add to playlist → Public.\n\nTell Claude which ones you uploaded so it doesn't upload them twice.\n"]
 for i, p in enumerate(items, 1):

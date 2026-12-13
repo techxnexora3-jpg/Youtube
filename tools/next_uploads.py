@@ -17,11 +17,11 @@ for l in rows:
     if "pending upload" in c[2]:
         pending_titles.add(c[1]); continue
     m = re.search(r"Public (\d{4}-\d\d-\d\d)", c[2]); d = m.group(1) if m else min(c[0][:10], "2026-12-07")  # older rows show planned slots; all were live by 12-07
-    for p in c[3].split(","):
+    for p in ([c[3]] if c[3] in count else c[3].split(",")):
         p = p.strip()
         if p in count: count[p] += 1; last[p] = max(last[p], d)
 plan = json.load(open(f"{R}/tools/upload_plan_2026-12.json"))
-queue = {n: [e for e in plan if NAMES.get(e["playlist"]) == n and e["title"] in pending_titles] for n in count}
+queue = {n: [e for e in plan if NAMES.get(e["playlist"]) == n and e["title"].replace("|", "¦") in pending_titles] for n in count}
 picks = []
 order = list(NAMES.values())
 used = set()  # at most one video per playlist per day, until every playlist with pending videos had one
