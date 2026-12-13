@@ -1,106 +1,10 @@
 # Publish now — manual upload sheet
 
-28 videos waiting because Zapier's YouTube upload only allows about 5 a day. For each one in YouTube Studio: Create → Upload → video link below (download first) → paste title, description, tags → Category: Science & Technology → Not made for kids → set thumbnail → add to playlist → Public.
+23 videos waiting because Zapier's YouTube upload only allows about 5 a day. For each one in YouTube Studio: Create → Upload → video link below (download first) → paste title, description, tags → Category: Science & Technology → Not made for kids → set thumbnail → add to playlist → Public.
 
 Tell Claude which ones you uploaded so it doesn't upload them twice.
 
-## 1. 5 Ways to Speed Up a Slow PC 🚀 #shorts
-
-- **Video:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-09-speed-up-slow-pc/speed-up-slow-pc.mp4
-- **Thumbnail:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-09-speed-up-slow-pc/speed-up-slow-pc_thumbnail.jpg
-- **Playlist:** 💻 Computer Tips & Tricks
-- **Tags:** speed up pc, slow computer fix, pc tips, computer tips, windows 11, startup apps, tech tips, shorts, nexoratechx
-
-**Description:**
-
-```
-Is your computer slow? 🚀 5 easy ways to speed up your PC:
-
-1️⃣ Startup Apps — Turn Off Startup Apps (Task Manager → Startup apps)
-2️⃣ Restart — Restart Regularly (Clears memory and fixes glitches)
-3️⃣ Storage Sense — Free Up Space (Settings → System → Storage)
-4️⃣ Uninstall — Remove Unused Apps (Settings → Apps)
-5️⃣ Update — Install Updates (Windows Update and drivers)
-
-💬 Which one will you try? Tell me in the comments!
-🔔 Subscribe to NEXORATECHX for daily tech tips, tricks & hacks.
-
-#shorts #pctips #speeduppc #computertips #windows11 #techhacks #techtips #nexoratechx
-```
-
-## 2. 5 Windows Shortcuts Power Users Love 💪 #shorts
-
-- **Video:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-09-windows-power-shortcuts/windows-power-shortcuts.mp4
-- **Thumbnail:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-09-windows-power-shortcuts/windows-power-shortcuts_thumbnail.jpg
-- **Playlist:** 🖥️ Windows Tips & Tricks
-- **Tags:** windows shortcuts, windows 11 tips, keyboard shortcuts, virtual desktops, pc tips, productivity, tech tips, shorts, nexoratechx
-
-**Description:**
-
-```
-Work like a power user! 💪 5 Windows shortcuts you'll love:
-
-1️⃣ Win + R — Run Box (Open anything fast)
-2️⃣ Win + M — Minimize All (Clear your screen)
-3️⃣ Win + Ctrl + → — Switch Desktops (Move between virtual desktops)
-4️⃣ Win + Shift + → — Move to Monitor (Send a window to your other screen)
-5️⃣ Win + P — Display Mode (Duplicate or extend screens)
-
-💬 Which one was new to you? Tell me in the comments!
-🔔 Subscribe to NEXORATECHX for daily tech tips, tricks & hacks.
-
-#shorts #windows11 #windowstips #keyboardshortcuts #pctips #productivity #techtips #nexoratechx
-```
-
-## 3. 5 YouTube Shortcuts You Should Know ▶️ #shorts
-
-- **Video:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-09-youtube-shortcuts/youtube-shortcuts.mp4
-- **Thumbnail:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-09-youtube-shortcuts/youtube-shortcuts_thumbnail.jpg
-- **Playlist:** 🌐 Internet Tips & Digital Skills
-- **Tags:** youtube shortcuts, youtube tips, keyboard shortcuts, youtube tricks, internet tips, digital skills, tech tips, shorts, nexoratechx
-
-**Description:**
-
-```
-Control YouTube like a pro! ▶️ 5 keyboard shortcuts on your computer:
-
-1️⃣ K — Play / Pause (Works on any video page)
-2️⃣ J / L — Skip 10 Seconds (Back or forward)
-3️⃣ M — Mute (Sound on or off)
-4️⃣ Shift + . — Speed Up (Shift + , slows down)
-5️⃣ C — Captions (Turn subtitles on or off)
-
-💬 Which one was new to you? Tell me in the comments!
-🔔 Subscribe to NEXORATECHX for daily tech tips, tricks & hacks.
-
-#shorts #youtube #youtubetips #keyboardshortcuts #internettips #digitalskills #techtips #nexoratechx
-```
-
-## 4. 5 Canva Features Beginners Miss 🎨 #shorts
-
-- **Video:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-09-canva-beginner-features/canva-beginner-features.mp4
-- **Thumbnail:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-09-canva-beginner-features/canva-beginner-features_thumbnail.jpg
-- **Playlist:** 🎨 Graphic Design & Canva Tutorials
-- **Tags:** canva, canva tips, canva tutorial, canva for beginners, graphic design, canva features, tech tips, shorts, nexoratechx
-
-**Description:**
-
-```
-Get more out of Canva! 🎨 5 features beginners often miss:
-
-1️⃣ Styles — One-Click Styles (Fonts and colors in one click)
-2️⃣ Frames — Photo Frames (Drop photos into shapes)
-3️⃣ Grids — Clean Grids (Neat photo layouts)
-4️⃣ Animate — Add Animation (Make text and photos move)
-5️⃣ Charts — Add Charts (Elements → Charts)
-
-💬 Which one will you try? Tell me in the comments!
-🔔 Subscribe to NEXORATECHX for daily tech tips, tricks & hacks.
-
-#shorts #canva #canvatips #graphicdesign #canvatutorial #designtips #techtips #nexoratechx
-```
-
-## 5. 5 Laptop Battery Tips That Really Work 🔋 #shorts
+## 1. 5 Laptop Battery Tips That Really Work 🔋 #shorts
 
 - **Video:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-10-laptop-battery-tips/laptop-battery-tips.mp4
 - **Thumbnail:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-10-laptop-battery-tips/laptop-battery-tips_thumbnail.jpg
@@ -124,7 +28,7 @@ Make your laptop battery last longer! 🔋 5 tips that really work:
 #shorts #laptop #batterylife #laptoptips #computertips #pctips #techtips #nexoratechx
 ```
 
-## 6. 5 Excel Text Formulas That Clean Data 🧹 #shorts
+## 2. 5 Excel Text Formulas That Clean Data 🧹 #shorts
 
 - **Video:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-10-excel-text-formulas/excel-text-formulas.mp4
 - **Thumbnail:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-10-excel-text-formulas/excel-text-formulas_thumbnail.jpg
@@ -148,7 +52,7 @@ Clean messy data in seconds! 🧹 5 Excel text formulas you should know:
 #shorts #excel #excelformulas #exceltips #datacleaning #microsoftexcel #techtips #nexoratechx
 ```
 
-## 7. 5 Word Formatting Shortcuts to Save Time 📝 #shorts
+## 3. 5 Word Formatting Shortcuts to Save Time 📝 #shorts
 
 - **Video:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-10-word-formatting-shortcuts/word-formatting-shortcuts.mp4
 - **Thumbnail:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-10-word-formatting-shortcuts/word-formatting-shortcuts_thumbnail.jpg
@@ -172,7 +76,7 @@ Format documents faster! 📝 5 Microsoft Word formatting shortcuts:
 #shorts #microsoftword #wordtips #keyboardshortcuts #officetips #productivity #techtips #nexoratechx
 ```
 
-## 8. 5 Windows Settings You Should Turn On ⚙️ #shorts
+## 4. 5 Windows Settings You Should Turn On ⚙️ #shorts
 
 - **Video:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-10-windows-settings-to-turn-on/windows-settings-to-turn-on.mp4
 - **Thumbnail:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-10-windows-settings-to-turn-on/windows-settings-to-turn-on_thumbnail.jpg
@@ -196,7 +100,7 @@ Change these today! ⚙️ 5 Windows 11 settings you should turn on:
 #shorts #windows11 #windowstips #windowssettings #pctips #productivity #techtips #nexoratechx
 ```
 
-## 9. 5 Hidden Chrome Features You Should Use 🌐 #shorts
+## 5. 5 Hidden Chrome Features You Should Use 🌐 #shorts
 
 - **Video:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-10-chrome-hidden-features/chrome-hidden-features.mp4
 - **Thumbnail:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-10-chrome-hidden-features/chrome-hidden-features_thumbnail.jpg
@@ -220,7 +124,7 @@ Your browser can do more! 🌐 5 hidden Google Chrome features:
 #shorts #chrome #googlechrome #browsertips #internettips #digitalskills #techtips #nexoratechx
 ```
 
-## 10. 5 AI Mistakes Everyone Makes 🤖 #shorts
+## 6. 5 AI Mistakes Everyone Makes 🤖 #shorts
 
 - **Video:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-10-ai-mistakes-to-avoid/ai-mistakes-to-avoid.mp4
 - **Thumbnail:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-10-ai-mistakes-to-avoid/ai-mistakes-to-avoid_thumbnail.jpg
@@ -244,31 +148,7 @@ Using AI tools like ChatGPT? 🤖 Avoid these 5 common mistakes:
 #shorts #ai #chatgpt #aitools #aitips #artificialintelligence #techtips #nexoratechx
 ```
 
-## 11. 5 Tips to Install Software Safely 🛡️ #shorts
-
-- **Video:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-10-install-software-safely/install-software-safely.mp4
-- **Thumbnail:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-10-install-software-safely/install-software-safely_thumbnail.jpg
-- **Playlist:** ⚙️ Software Tips & Installation Guides
-- **Tags:** install software safely, safe downloads, winget, microsoft store, pc security, software tips, tech tips, shorts, nexoratechx
-
-**Description:**
-
-```
-Stay safe when installing apps! 🛡️ 5 tips for safe software downloads:
-
-1️⃣ Official Site — Use the Official Site (Download from the real maker)
-2️⃣ Fake Buttons — Avoid Fake Buttons (Ads that say Download)
-3️⃣ Uncheck — Uncheck Extra Offers (Skip bundled toolbars)
-4️⃣ Store / winget — Use Microsoft Store (Or winget install)
-5️⃣ Scan — Scan the File (Windows Security)
-
-💬 Which one do you use? Tell me in the comments!
-🔔 Subscribe to NEXORATECHX for daily tech tips, tricks & hacks.
-
-#shorts #software #pcsecurity #windows11 #installation #pctips #techtips #nexoratechx
-```
-
-## 12. 5 Canva Text Tricks for Eye-Catching Designs ✍️ #shorts
+## 7. 5 Canva Text Tricks for Eye-Catching Designs ✍️ #shorts
 
 - **Video:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-10-canva-text-tricks/canva-text-tricks.mp4
 - **Thumbnail:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-10-canva-text-tricks/canva-text-tricks_thumbnail.jpg
@@ -292,7 +172,7 @@ Make your text pop in Canva! ✍️ 5 easy text tricks:
 #shorts #canva #canvatips #graphicdesign #canvatutorial #typography #techtips #nexoratechx
 ```
 
-## 13. 5 PC Shortcuts Every Beginner Needs 💻 #shorts
+## 8. 5 PC Shortcuts Every Beginner Needs 💻 #shorts
 
 - **Video:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-11-beginner-pc-shortcuts/beginner-pc-shortcuts.mp4
 - **Thumbnail:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-11-beginner-pc-shortcuts/beginner-pc-shortcuts_thumbnail.jpg
@@ -316,7 +196,7 @@ New to computers? 💻 5 keyboard shortcuts every beginner needs:
 #shorts #keyboardshortcuts #pctips #computertips #beginners #productivity #techtips #nexoratechx
 ```
 
-## 14. 5 Excel Chart Tricks in Seconds 📈 #shorts
+## 9. 5 Excel Chart Tricks in Seconds 📈 #shorts
 
 - **Video:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-11-excel-chart-tricks/excel-chart-tricks.mp4
 - **Thumbnail:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-11-excel-chart-tricks/excel-chart-tricks_thumbnail.jpg
@@ -340,7 +220,7 @@ Make charts in seconds! 📈 5 Excel chart tricks you should know:
 #shorts #excel #excelcharts #exceltips #dataviz #microsoftexcel #techtips #nexoratechx
 ```
 
-## 15. 5 PowerPoint Presenting Tricks 🎯 #shorts
+## 10. 5 PowerPoint Presenting Tricks 🎯 #shorts
 
 - **Video:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-11-powerpoint-presenting-tricks/powerpoint-presenting-tricks.mp4
 - **Thumbnail:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-11-powerpoint-presenting-tricks/powerpoint-presenting-tricks_thumbnail.jpg
@@ -364,7 +244,7 @@ Present like a pro! 🎯 5 PowerPoint tricks to use during your slideshow:
 #shorts #powerpoint #presentationtips #publicspeaking #officetips #productivity #techtips #nexoratechx
 ```
 
-## 16. 5 Quick Fixes When Windows Acts Up 🛠️ #shorts
+## 11. 5 Quick Fixes When Windows Acts Up 🛠️ #shorts
 
 - **Video:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-11-windows-quick-fixes/windows-quick-fixes.mp4
 - **Thumbnail:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-11-windows-quick-fixes/windows-quick-fixes_thumbnail.jpg
@@ -388,7 +268,7 @@ Windows acting up? 🛠️ Try these 5 quick fixes:
 #shorts #windows11 #windowstips #pcfix #troubleshooting #pctips #techtips #nexoratechx
 ```
 
-## 17. 5 Tips for Faster Wi-Fi at Home 📶 #shorts
+## 12. 5 Tips for Faster Wi-Fi at Home 📶 #shorts
 
 - **Video:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-11-wifi-speed-tips/wifi-speed-tips.mp4
 - **Thumbnail:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-11-wifi-speed-tips/wifi-speed-tips_thumbnail.jpg
@@ -412,7 +292,7 @@ Slow internet? 📶 5 easy tips for faster Wi-Fi at home:
 #shorts #wifi #internettips #fasterinternet #router #digitalskills #techtips #nexoratechx
 ```
 
-## 18. 5 Free AI Chatbots You Can Use Today 🤖 #shorts
+## 13. 5 Free AI Chatbots You Can Use Today 🤖 #shorts
 
 - **Video:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-11-free-ai-chatbots/free-ai-chatbots.mp4
 - **Thumbnail:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-11-free-ai-chatbots/free-ai-chatbots_thumbnail.jpg
@@ -436,7 +316,7 @@ Try AI for free! 🤖 5 AI chatbots with free versions you can use today:
 #shorts #ai #aitools #chatgpt #gemini #copilot #techtips #nexoratechx
 ```
 
-## 19. 5 Free Alternatives to Paid Software 💸 #shorts
+## 14. 5 Free Alternatives to Paid Software 💸 #shorts
 
 - **Video:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-11-free-software-alternatives/free-software-alternatives.mp4
 - **Thumbnail:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-11-free-software-alternatives/free-software-alternatives_thumbnail.jpg
@@ -460,7 +340,7 @@ Stop paying for software! 💸 5 free alternatives that really work:
 #shorts #freesoftware #software #opensource #pctips #savemoney #techtips #nexoratechx
 ```
 
-## 20. 5 Canva Photo Editing Tricks 📸 #shorts
+## 15. 5 Canva Photo Editing Tricks 📸 #shorts
 
 - **Video:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-11-canva-photo-editing/canva-photo-editing.mp4
 - **Thumbnail:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-11-canva-photo-editing/canva-photo-editing_thumbnail.jpg
@@ -484,7 +364,7 @@ Edit photos fast in Canva! 📸 5 simple photo editing tricks:
 #shorts #canva #canvatips #photoediting #graphicdesign #canvatutorial #techtips #nexoratechx
 ```
 
-## 21. 5 Function Keys You Should Know ⌨️ #shorts
+## 16. 5 Function Keys You Should Know ⌨️ #shorts
 
 - **Video:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-12-function-keys-explained/function-keys-explained.mp4
 - **Thumbnail:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-12-function-keys-explained/function-keys-explained_thumbnail.jpg
@@ -508,7 +388,7 @@ What do the F keys do? ⌨️ 5 function keys you should know:
 #shorts #keyboardshortcuts #functionkeys #pctips #computertips #productivity #techtips #nexoratechx
 ```
 
-## 22. 5 Excel Data Tools Everyone Should Use 🧰 #shorts
+## 17. 5 Excel Data Tools Everyone Should Use 🧰 #shorts
 
 - **Video:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-12-excel-data-tools/excel-data-tools.mp4
 - **Thumbnail:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-12-excel-data-tools/excel-data-tools_thumbnail.jpg
@@ -532,7 +412,7 @@ Work with data like a pro! 🧰 5 Excel data tools everyone should use:
 #shorts #excel #exceltips #datacleaning #microsoftexcel #spreadsheets #techtips #nexoratechx
 ```
 
-## 23. 5 Microsoft Word Features You Didn't Know 📝 #shorts
+## 18. 5 Microsoft Word Features You Didn't Know 📝 #shorts
 
 - **Video:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-12-word-hidden-features/word-hidden-features.mp4
 - **Thumbnail:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-12-word-hidden-features/word-hidden-features_thumbnail.jpg
@@ -556,7 +436,7 @@ Word can do more than you think! 📝 5 Microsoft Word features you didn't know:
 #shorts #microsoftword #wordtips #officetips #productivity #msword #techtips #nexoratechx
 ```
 
-## 24. 5 Windows Features You Should Try 🪄 #shorts
+## 19. 5 Windows Features You Should Try 🪄 #shorts
 
 - **Video:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-12-windows-features-to-try/windows-features-to-try.mp4
 - **Thumbnail:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-12-windows-features-to-try/windows-features-to-try_thumbnail.jpg
@@ -580,7 +460,7 @@ Try these today! 🪄 5 Windows features most people never use:
 #shorts #windows11 #windowstips #hiddenfeatures #pctips #productivity #techtips #nexoratechx
 ```
 
-## 25. 5 Google Maps Tricks You Should Know 🗺️ #shorts
+## 20. 5 Google Maps Tricks You Should Know 🗺️ #shorts
 
 - **Video:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-12-google-maps-tricks/google-maps-tricks.mp4
 - **Thumbnail:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-12-google-maps-tricks/google-maps-tricks_thumbnail.jpg
@@ -604,7 +484,7 @@ Travel smarter! 🗺️ 5 Google Maps tricks you should know:
 #shorts #googlemaps #maps #travelhacks #internettips #digitalskills #techtips #nexoratechx
 ```
 
-## 26. 5 ChatGPT Prompts for Students 🎓 #shorts
+## 21. 5 ChatGPT Prompts for Students 🎓 #shorts
 
 - **Video:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-12-chatgpt-for-students/chatgpt-for-students.mp4
 - **Thumbnail:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-12-chatgpt-for-students/chatgpt-for-students_thumbnail.jpg
@@ -628,7 +508,7 @@ Study smarter with AI! 🎓 5 ChatGPT prompts every student should try:
 #shorts #chatgpt #studytips #students #ai #aitools #techtips #nexoratechx
 ```
 
-## 27. 5 Ways to Uninstall Apps on Windows 🗑️ #shorts
+## 22. 5 Ways to Uninstall Apps on Windows 🗑️ #shorts
 
 - **Video:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-12-uninstall-apps-windows/uninstall-apps-windows.mp4
 - **Thumbnail:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-12-uninstall-apps-windows/uninstall-apps-windows_thumbnail.jpg
@@ -652,7 +532,7 @@ Free up space! 🗑️ 5 ways to uninstall apps on Windows:
 #shorts #windows11 #software #uninstall #pctips #windowstips #techtips #nexoratechx
 ```
 
-## 28. 5 Canva Video Editing Tricks 🎬 #shorts
+## 23. 5 Canva Video Editing Tricks 🎬 #shorts
 
 - **Video:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-12-canva-video-tricks/canva-video-tricks.mp4
 - **Thumbnail:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-12-canva-video-tricks/canva-video-tricks_thumbnail.jpg

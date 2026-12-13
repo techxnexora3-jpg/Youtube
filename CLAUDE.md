@@ -80,21 +80,21 @@ Add a video: YouTube API `POST playlistItems?part=snippet` with `{"snippet":{"pl
 | 2026-12-08 | 5 Windows Shortcuts That Save Time ⏱️ #shorts | ✅ Public 2026-12-10 — https://youtube.com/shorts/Y2s48i7mCtI (vertical thumbnail verified, in playlist) | Windows | — |
 | 2026-12-08 | 5 Canva Design Tips for Pro Results 🎨 #shorts | ✅ Public 2026-12-12 — https://youtube.com/shorts/0AuFB66poD0 (in Canva playlist, vertical thumbnail verified) | Canva | — |
 | 2026-12-08 | 5 Gmail Tricks You Should Be Using 📧 #shorts | ✅ Public 2026-12-10 — https://youtube.com/shorts/FIKSbbOWl3g (vertical thumbnail verified, in playlist) | Internet | — |
-| 2026-12-09 | 5 Ways to Speed Up a Slow PC 🚀 #shorts | ✅ Public 2026-12-12 — https://youtube.com/shorts/FXD_r1TpBGQ (Computer playlist + thumbnail still to set) | Computer | — |
+| 2026-12-09 | 5 Ways to Speed Up a Slow PC 🚀 #shorts | ✅ Public 2026-12-12 — https://youtube.com/shorts/FXD_r1TpBGQ (in Computer playlist, vertical thumbnail verified 2026-12-13) | Computer | — |
 | 2026-12-09 | 5 Excel Date Formulas You Need 📅 #shorts | ✅ Public 2026-12-12 — https://youtube.com/shorts/v1hqlrenIT8 (in Excel playlist, vertical thumbnail verified) | Excel | — |
 | 2026-12-09 | 5 PowerPoint Design Tricks Pros Use ✨ #shorts | ✅ Public 2026-12-12 — https://youtube.com/shorts/mUTibs5M_Dw (in Word & PowerPoint playlist, vertical thumbnail verified) | Word & PowerPoint | — |
 | 2026-12-09 | 5 Windows Shortcuts Power Users Love 💪 #shorts | ✅ Public 2026-12-12 — https://youtube.com/shorts/ZmjHhUq28Yg (in Windows playlist, vertical thumbnail verified) | Windows | — |
 | 2026-12-09 | 5 YouTube Shortcuts You Should Know ▶️ #shorts | ✅ Public 2026-12-12 — https://youtube.com/shorts/bmmacTxtN4c (in Internet playlist, vertical thumbnail verified) | Internet | — |
 | 2026-12-09 | 5 Ways to Use AI Every Day 🤖 #shorts | ✅ Public 2026-12-12 — https://youtube.com/shorts/krXf1VaTgBY (in AI Tools playlist, vertical thumbnail verified) | AI Tools | — |
 | 2026-12-09 | 5 Hidden VLC Tricks You'll Love 🎬 #shorts | ✅ Public 2026-12-11 — https://youtube.com/shorts/scosD0etuRA (in Software playlist, vertical thumbnail set 2026-12-12) | Software | — |
-| 2026-12-09 | 5 Canva Features Beginners Miss 🎨 #shorts | ⏳ pending upload (Zapier limit) | Canva | — |
+| 2026-12-09 | 5 Canva Features Beginners Miss 🎨 #shorts | ✅ Public 2026-12-13 — https://youtube.com/shorts/QOfNTwHoWL0 (in Canva playlist, vertical thumbnail verified) | Canva | — |
 | 2026-12-10 | 5 Laptop Battery Tips That Really Work 🔋 #shorts | ⏳ pending upload (Zapier limit) | Computer | — |
 | 2026-12-10 | 5 Excel Text Formulas That Clean Data 🧹 #shorts | ⏳ pending upload (Zapier limit) | Excel | — |
 | 2026-12-10 | 5 Word Formatting Shortcuts to Save Time 📝 #shorts | ⏳ pending upload (Zapier limit) | Word & PowerPoint | — |
 | 2026-12-10 | 5 Windows Settings You Should Turn On ⚙️ #shorts | ⏳ pending upload (Zapier limit) | Windows | — |
 | 2026-12-10 | 5 Hidden Chrome Features You Should Use 🌐 #shorts | ⏳ pending upload (Zapier limit) | Internet | — |
 | 2026-12-10 | 5 AI Mistakes Everyone Makes 🤖 #shorts | ⏳ pending upload (Zapier limit) | AI Tools | — |
-| 2026-12-10 | 5 Tips to Install Software Safely 🛡️ #shorts | ⏳ pending upload (Zapier limit) | Software | — |
+| 2026-12-10 | 5 Tips to Install Software Safely 🛡️ #shorts | ✅ Public 2026-12-13 — https://youtube.com/shorts/1AlsRk4VLus (in Software playlist, vertical thumbnail verified) | Software | — |
 | 2026-12-10 | 5 Canva Text Tricks for Eye-Catching Designs ✍️ #shorts | ⏳ pending upload (Zapier limit) | Canva | — |
 | 2026-12-11 | 5 PC Shortcuts Every Beginner Needs 💻 #shorts | ⏳ pending upload (Zapier limit) | Computer | — |
 | 2026-12-11 | 5 Excel Chart Tricks in Seconds 📈 #shorts | ⏳ pending upload (Zapier limit) | Excel | — |
