@@ -31,7 +31,7 @@ Rules the channel owner has set. Follow them for every video.
 11. **Playlists:** every new video is added to its matching playlist(s) below right after upload.
 12. **One thread per task:** each new task (a new video, playlist work, etc.) gets its own new Claude session/thread. Make a new session using this repo.
 13. **Work automatically — do not ask for confirmation.** Pick the topic details, script, design, title and playlist yourself and publish Public, following these rules. Only stop if something is truly blocked.
-14. **Platforms: YouTube only, via Zapier.** TikTok was removed by the owner on 2026-12-07 — do not post to TikTok or use Buffer.
+14. **Platforms: YouTube only, via Zapier (Buffer as YouTube backup — see rule 28).** TikTok was removed by the owner on 2026-12-07 — do not post to TikTok.
 15. **Posting times ("viral time") — UPDATED 2026-12-07 below in rule 18; old text:** schedule, don't dump. **2 videos per day** on YouTube, at **10:00 AM and 4:00 PM Asia/Riyadh** (07:00 and 13:00 UTC) — owner's instruction 2026-12-06 ("from 10 am to 4 pm"). YouTube: upload private with `publish_at` set to the slot; if the slot has already passed, upload Public right away. Re-check YouTube Analytics once the channel has data and suggest changes to the owner.
 16. **Batch size:** when asked for a batch, make 2 videos per playlist.
 17. **Zapier upload limit:** Zapier's YouTube "Upload Video" stops ("throttled without retry") after about 5 uploads; it worked again ~20 h later. Upload at most 5 per run, oldest slot first, and retry the rest later.
@@ -124,8 +124,8 @@ Add a video: YouTube API `POST playlistItems?part=snippet` with `{"snippet":{"pl
 | 2026-12-13 | 5 Excel Printing Tricks Everyone Needs 🖨️ ¦ ExcelNova #shorts | ⏳ pending upload (Zapier limit) | Excel, Word & PowerPoint Tips | — |
 | 2026-12-13 | 5 Word Tricks for Perfect Documents 📄 ¦ ExcelNova #shorts | ⏳ pending upload (Zapier limit) | Excel, Word & PowerPoint Tips | — |
 | 2026-12-13 | 5 PowerPoint Tricks to Save Time ⏱️ ¦ ExcelNova #shorts | ⏳ pending upload (Zapier limit) | Excel, Word & PowerPoint Tips | — |
-| 2026-12-13 | No Sound on Windows? Try These 5 Fixes 🔊 ¦ ExcelNova #shorts | ⏳ pending upload (Zapier limit) | Computer Fix | — |
-| 2026-12-13 | PC Frozen? 5 Quick Fixes 🧊 ¦ ExcelNova #shorts | ⏳ pending upload (Zapier limit) | Computer Fix | — |
+| 2026-12-13 | No Sound on Windows? Try These 5 Fixes 🔊 ¦ ExcelNova #shorts | ✅ Public 2026-12-13 via Buffer — https://youtube.com/shorts/0FDxtTA45V4 (in Computer Fix, vertical thumbnail verified) | Computer Fix | — |
+| 2026-12-13 | PC Frozen? 5 Quick Fixes 🧊 ¦ ExcelNova #shorts | ✅ Public 2026-12-13 via Buffer — https://youtube.com/shorts/epK3AopkbK4 (in Computer Fix, vertical thumbnail verified) | Computer Fix | — |
 | 2026-12-13 | 5 Hidden Keyboard Tricks You'll Use Daily ⌨️ ¦ ExcelNova #shorts | ⏳ pending upload (Zapier limit) | Tricks and Tips | — |
 | 2026-12-13 | 5 Google Sheets Tricks Excel Users Should Know 📗 ¦ ExcelNova #shorts | ⏳ pending upload (Zapier limit) | Tricks and Tips | — |
 
@@ -145,3 +145,5 @@ See `tools/README.md` — config-driven voice, video and thumbnail generators.
 25. Always make **high-CTR thumbnails** (big bold 2–4 word hook, strong contrast, bright accent colors, one clear focal visual) and verify the vertical thumbnail after upload.
 26. Owner: work automatically, never ask permission.
 27. Old NEXORATECHX videos are NOT re-made or uploaded to ExcelNova (owner: "not for old video"). Only NEW videos, made for ExcelNova, with new high-CTR thumbnails (make_thumb_v.py ExcelNova style). Daily mix: Excel/Word/PowerPoint first, plus Computer Fix and Tricks and Tips.
+28. **Buffer = backup uploader** (owner 2026-12-13: "when zapier block go to buffer and finish job"). When Zapier `youtube_upload_video` is throttled, upload with Zapier action **Buffer › Add to Queue** (`buffer_add_to_queue`): organizationId `6b15264df4c7640bdcd191eb`, channelId `6b1e8380ce80d47a499b3861` (ExcelNova YouTube), method `share_now`, dynamic_properties: text = description, video = raw.githubusercontent mp4 URL, yt_title, yt_category "27", yt_visibility "public", yt_license "youtube", yt_made_for_kids false, scheduling_type "direct". (The Buffer MCP's own upload_asset/create_post need extra connector permissions — use the Zapier action.) Then read the Buffer post (`get_post`) until status "sent"; its `externalLink` holds the YouTube video ID. Then do the usual playlist add + vertical thumbnail via Zapier YouTube and verify `shortsAspectRatio`.
+29. **Owner: "you are responsible for growth."** Titles = searchable keyword first (what people type), then a short hook; ≤ 70 chars where possible; no markdown (`**`, `#`, "Title:"). Description first 2 lines = keyword-rich summary; then steps; then CTA; 3–8 relevant hashtags. Tags = topic keywords only (no unrelated tags). Category 27 Education. Backup of old metadata: `tools/excelnova_metadata_backup_2026-12-13.json`.

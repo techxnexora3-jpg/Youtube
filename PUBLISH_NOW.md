@@ -1,6 +1,6 @@
 # Publish now — manual upload sheet
 
-8 videos waiting because Zapier's YouTube upload only allows about 5 a day. For each one in YouTube Studio: Create → Upload → video link below (download first) → paste title, description, tags → Category: Education → Not made for kids → set thumbnail → add to playlist → Public.
+6 videos waiting because Zapier's YouTube upload only allows about 5 a day. For each one in YouTube Studio: Create → Upload → video link below (download first) → paste title, description, tags → Category: Education → Not made for kids → set thumbnail → add to playlist → Public.
 
 Tell Claude which ones you uploaded so it doesn't upload them twice.
 
@@ -100,55 +100,7 @@ Build slides faster! ⏱️ 5 PowerPoint time savers:
 #shorts #powerpoint #powerpointtips #officetips #presentation #productivity #excelnova
 ```
 
-## 5. No Sound on Windows? Try These 5 Fixes 🔊 | ExcelNova #shorts
-
-- **Video:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-13-fix-no-sound-windows/fix-no-sound-windows.mp4
-- **Thumbnail:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-13-fix-no-sound-windows/fix-no-sound-windows_thumbnail.jpg
-- **Playlist:** Computer Fix
-- **Tags:** no sound windows, fix sound windows 11, audio not working, computer fix, windows tips, pc fix, excelnova, shorts
-
-**Description:**
-
-```
-Sound not working? 🔊 5 easy fixes for Windows:
-
-1️⃣ Volume — Check Volume (Click the speaker icon)
-2️⃣ Output — Pick the Device (Settings → System → Sound)
-3️⃣ Get Help — Troubleshooter (Run the audio troubleshooter)
-4️⃣ Driver — Update Driver (Device Manager → Sound)
-5️⃣ Restart — Restart PC (Fixes most sound glitches)
-
-💬 Which one worked for you? Tell me in the comments!
-🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!
-
-#shorts #windows11 #nosound #pcfix #computerfix #windowstips #excelnova
-```
-
-## 6. PC Frozen? 5 Quick Fixes 🧊 | ExcelNova #shorts
-
-- **Video:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-13-fix-frozen-pc/fix-frozen-pc.mp4
-- **Thumbnail:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-13-fix-frozen-pc/fix-frozen-pc_thumbnail.jpg
-- **Playlist:** Computer Fix
-- **Tags:** frozen pc fix, computer frozen, not responding fix, computer fix, windows 11, pc tips, excelnova, shorts
-
-**Description:**
-
-```
-Computer stuck? 🧊 5 quick fixes for a frozen PC:
-
-1️⃣ Ctrl + Shift + Esc — End Task (Close the stuck app)
-2️⃣ Alt + F4 — Close Window (Closes the active app)
-3️⃣ Win + Ctrl + Shift + B — Reset Display (Restarts the graphics driver)
-4️⃣ Ctrl + Alt + Del — Restart (Power icon → Restart)
-5️⃣ Power — Hold Power (Last resort: hold 10 seconds)
-
-💬 Which one worked for you? Tell me in the comments!
-🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!
-
-#shorts #pcfix #computerfix #windows11 #frozenpc #windowstips #excelnova
-```
-
-## 7. 5 Hidden Keyboard Tricks You'll Use Daily ⌨️ | ExcelNova #shorts
+## 5. 5 Hidden Keyboard Tricks You'll Use Daily ⌨️ | ExcelNova #shorts
 
 - **Video:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-13-hidden-keyboard-tricks/hidden-keyboard-tricks.mp4
 - **Thumbnail:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-13-hidden-keyboard-tricks/hidden-keyboard-tricks_thumbnail.jpg
@@ -172,7 +124,7 @@ Your keyboard can do more! ⌨️ 5 hidden tricks:
 #shorts #keyboardshortcuts #pctips #windows11 #techtips #productivity #excelnova
 ```
 
-## 8. 5 Google Sheets Tricks Excel Users Should Know 📗 | ExcelNova #shorts
+## 6. 5 Google Sheets Tricks Excel Users Should Know 📗 | ExcelNova #shorts
 
 - **Video:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-13-google-sheets-tricks/google-sheets-tricks.mp4
 - **Thumbnail:** https://raw.githubusercontent.com/techxnexora3-jpg/youtube/main/shorts/2026-12-13-google-sheets-tricks/google-sheets-tricks_thumbnail.jpg
