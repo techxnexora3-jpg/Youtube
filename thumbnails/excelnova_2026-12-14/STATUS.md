@@ -10,8 +10,8 @@ Order: most-viewed videos first. Spread over 3 days because of the Zapier 250 ca
 | Batch | When | Videos |
 |---|---|---|
 | 1 | 2026-12-14 ✅ done (30/30 verified) | 30 |
-| 2 | 20 set early on 2026-12-14; last 20 on 2026-12-15 ~02:00 UTC | 40 |
-| 3 | 2026-12-16 ~02:00 UTC | 35 |
+| 2 | ✅ done 2026-12-14 (owner asked early) | 40 |
+| 3 | 2026-12-15 ~02:00 UTC (moved up) | 35 |
 
 ## Status
 
@@ -67,26 +67,26 @@ Order: most-viewed videos first. Spread over 3 days because of the Zapier 250 ca
 | 48 | 2 | Acdqu_6Rdck | Short | Microsoft Excel Shortcut Keys ¦ 50 Excel Keyboard Shortcuts  | ✅ set 2026-12-14 (early, owner asked) |
 | 49 | 2 | CLJN6z3H8yY | Short | 📊 **30 Must-Know Excel Formulas for Beginners ¦ Excel Tips & | ✅ set 2026-12-14 (early, owner asked) |
 | 50 | 2 | aY7mHy8RaV4 | Short | 5 Microsoft Word Tips for Beginners ¦ Easy Shortcuts to Work | ✅ set 2026-12-14 (early, owner asked) |
-| 51 | 2 | BqauSQm2nXU | Short | Top Excel Formulas & Functions You Must Know ¦ Complete Exce | ⏳ pending |
-| 52 | 2 | qN7sz11miYo | Short | Create a REPT Chart in Excel 🔥 ¦ No Chart Tool Needed! ¦ Exc | ⏳ pending |
-| 53 | 2 | IuXOT6EQSL8 | Short | 🚀 Subscribe to **ExcelNova** for more Excel formulas, tips,  | ⏳ pending |
-| 54 | 2 | bgrLGYjdcV0 | Short | # 📊 Dynamic Project Tracker in Excel ¦ Manage Tasks, Deadlin | ⏳ pending |
-| 55 | 2 | BVB4y-Qyi9c | Short | Excel Keyboard Shortcuts ¦ Essential Shortcuts Every Beginne | ⏳ pending |
-| 56 | 2 | r7uFup3SOHc | Short | 📊 **Excel Shortcut Keys for Beginners ¦ Learn Excel Faster!  | ⏳ pending |
-| 57 | 2 | lHeMi6SagVU | Short | ⏱️ **1 Minute Excel Magic! 🚀** | ⏳ pending |
-| 58 | 2 | tVU7XxQkHp4 | Short | 📊 *Microsoft Excel Ctrl Shortcut Keys A–Z ¦ Complete Keyboar | ⏳ pending |
-| 59 | 2 | 1NMH4amAdK0 | Short | AUTO WORK HOURS IN EXCEL ¦ Easy Excel Formula & Tutorial ¦ E | ⏳ pending |
-| 60 | 2 | Tjygmu0D_cU | Short | 🔥 5 Microsoft Word Tricks You Must Know! 😱💻 | ⏳ pending |
-| 61 | 2 | X7-HMX1Ewq8 | Short | How to Create a Progress Bar with Percentage in Excel ¦ Easy | ⏳ pending |
-| 62 | 2 | jCFrI9p3dLA | Short | 📊 **Excel Shortcut Keys for Beginners ¦ Learn Excel Faster!  | ⏳ pending |
-| 63 | 2 | 8-dtW-CTZzE | Short | Convert Hours to Minutes & Seconds in Excel ¦ Easy Excel For | ⏳ pending |
-| 64 | 2 | S3WAbgph2vg | Short | **🔥 EASY VLOOKUP IN EXCEL! ¦ ExcelNova** | ⏳ pending |
-| 65 | 2 | qsqaimeuEow | Short | * 05 Important CTRL Shortcut Keys in Excel 📊 ¦ ExcelNova #Sh | ⏳ pending |
-| 66 | 2 | 3Xg1HZ0e5Z4 | Short | ⌨️ 30 Important MS Word Shortcut Keys for Beginners ¦ Micros | ⏳ pending |
-| 67 | 2 | jZ6pm6n0Lh0 | Short | 🖱️ **Computer Mouse Functions for Beginners ¦ Basic Computer | ⏳ pending |
-| 68 | 2 | GrIxYQ7XFz4 | Short | ⌨️ 10 Essential Excel Shortcut Keys Every Beginner Should Kn | ⏳ pending |
-| 69 | 2 | HhgF5llq73E | Short | **Excel Shortcut Keys for Beginners ¦ Learn Excel Faster! ⌨️ | ⏳ pending |
-| 70 | 2 | sUo0qnB6bLQ | Short | Excel Shortcut Keys ¦ Save Time in Excel | ⏳ pending |
+| 51 | 2 | BqauSQm2nXU | Short | Top Excel Formulas & Functions You Must Know ¦ Complete Exce | ✅ set 2026-12-14 (early, owner asked) |
+| 52 | 2 | qN7sz11miYo | Short | Create a REPT Chart in Excel 🔥 ¦ No Chart Tool Needed! ¦ Exc | ✅ set 2026-12-14 (early, owner asked) |
+| 53 | 2 | IuXOT6EQSL8 | Short | 🚀 Subscribe to **ExcelNova** for more Excel formulas, tips,  | ✅ set 2026-12-14 (early, owner asked) |
+| 54 | 2 | bgrLGYjdcV0 | Short | # 📊 Dynamic Project Tracker in Excel ¦ Manage Tasks, Deadlin | ✅ set 2026-12-14 (early, owner asked) |
+| 55 | 2 | BVB4y-Qyi9c | Short | Excel Keyboard Shortcuts ¦ Essential Shortcuts Every Beginne | ✅ set 2026-12-14 (early, owner asked) |
+| 56 | 2 | r7uFup3SOHc | Short | 📊 **Excel Shortcut Keys for Beginners ¦ Learn Excel Faster!  | ✅ set 2026-12-14 (early, owner asked) |
+| 57 | 2 | lHeMi6SagVU | Short | ⏱️ **1 Minute Excel Magic! 🚀** | ✅ set 2026-12-14 (early, owner asked) |
+| 58 | 2 | tVU7XxQkHp4 | Short | 📊 *Microsoft Excel Ctrl Shortcut Keys A–Z ¦ Complete Keyboar | ✅ set 2026-12-14 (early, owner asked) |
+| 59 | 2 | 1NMH4amAdK0 | Short | AUTO WORK HOURS IN EXCEL ¦ Easy Excel Formula & Tutorial ¦ E | ✅ set 2026-12-14 (early, owner asked) |
+| 60 | 2 | Tjygmu0D_cU | Short | 🔥 5 Microsoft Word Tricks You Must Know! 😱💻 | ✅ set 2026-12-14 (early, owner asked) |
+| 61 | 2 | X7-HMX1Ewq8 | Short | How to Create a Progress Bar with Percentage in Excel ¦ Easy | ✅ set 2026-12-14 (early, owner asked) |
+| 62 | 2 | jCFrI9p3dLA | Short | 📊 **Excel Shortcut Keys for Beginners ¦ Learn Excel Faster!  | ✅ set 2026-12-14 (early, owner asked) |
+| 63 | 2 | 8-dtW-CTZzE | Short | Convert Hours to Minutes & Seconds in Excel ¦ Easy Excel For | ✅ set 2026-12-14 (early, owner asked) |
+| 64 | 2 | S3WAbgph2vg | Short | **🔥 EASY VLOOKUP IN EXCEL! ¦ ExcelNova** | ✅ set 2026-12-14 (early, owner asked) |
+| 65 | 2 | qsqaimeuEow | Short | * 05 Important CTRL Shortcut Keys in Excel 📊 ¦ ExcelNova #Sh | ✅ set 2026-12-14 (early, owner asked) |
+| 66 | 2 | 3Xg1HZ0e5Z4 | Short | ⌨️ 30 Important MS Word Shortcut Keys for Beginners ¦ Micros | ✅ set 2026-12-14 (early, owner asked) |
+| 67 | 2 | jZ6pm6n0Lh0 | Short | 🖱️ **Computer Mouse Functions for Beginners ¦ Basic Computer | ✅ set 2026-12-14 (early, owner asked) |
+| 68 | 2 | GrIxYQ7XFz4 | Short | ⌨️ 10 Essential Excel Shortcut Keys Every Beginner Should Kn | ✅ set 2026-12-14 (early, owner asked) |
+| 69 | 2 | HhgF5llq73E | Short | **Excel Shortcut Keys for Beginners ¦ Learn Excel Faster! ⌨️ | ✅ set 2026-12-14 (early, owner asked) |
+| 70 | 2 | sUo0qnB6bLQ | Short | Excel Shortcut Keys ¦ Save Time in Excel | ✅ set 2026-12-14 (early, owner asked) |
 | 71 | 3 | kf2esXTwgXA | Short | 📊 **Complete Excel Formula Guide for Beginners to Advanced ¦ | ⏳ pending |
 | 72 | 3 | GKHD3zR57Bg | 16:9 | Excel Spreadsheet Tutorial for Beginners ¦ Create Your First | ⏳ pending |
 | 73 | 3 | 30eRcFzcrdQ | Short | 🎯 **SMART DROPDOWN IN EXCEL ¦ ExcelNova** | ⏳ pending |
@@ -122,3 +122,7 @@ Order: most-viewed videos first. Spread over 3 days because of the Zapier 250 ca
 | 103 | 3 | mVeZHLvhvxQ | 16:9 | 🚀 **Microsoft Word Shortcut Keys for Beginners ¦ 10 Shortcut | ⏳ pending |
 | 104 | 3 | _dnJaoRa0ug | 16:9 | 50 Most Useful Excel Formulas for Beginners 📊 ¦ Microsoft Ex | ⏳ pending |
 | 105 | 3 | 8rBMAceXmvI | 16:9 | 📊 30 Important CTRL Shortcut Keys in Excel ¦ Excel Tips & Tr | ⏳ pending |
+
+
+## Shorts covers (manual)
+The API cannot change the Shorts-feed cover (oar2). The owner changes the 90 Shorts covers by hand using `README.md` / `change_covers.html` in this folder.
