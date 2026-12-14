@@ -9,7 +9,7 @@ Order: most-viewed videos first. Spread over 3 days because of the Zapier 250 ca
 
 | Batch | When | Videos |
 |---|---|---|
-| 1 | 2026-12-14 (today, now) | 30 |
+| 1 | 2026-12-14 ✅ done (30/30 verified) | 30 |
 | 2 | 2026-12-15 ~02:00 UTC | 40 |
 | 3 | 2026-12-16 ~02:00 UTC | 35 |
 
@@ -17,36 +17,36 @@ Order: most-viewed videos first. Spread over 3 days because of the Zapier 250 ca
 
 | # | Batch | Video | Shape | Old title | Status |
 |---|---|---|---|---|---|
-| 1 | 1 | 7_fPXku-nUA | Short | **MS Excel Formula Shortcuts ¦ 15 Excel Formulas & Keyboard  | ⏳ pending |
-| 2 | 1 | k60hwCldkq8 | Short | MS Word 10 Most Used Keyboard Shortcuts for Beginners ¦ Micr | ⏳ pending |
-| 3 | 1 | NlKClRqDSC0 | Short | **MS Excel Shortcut Keys A to Z ¦ Complete Keyboard Shortcut | ⏳ pending |
-| 4 | 1 | HduFNsvWgGk | Short | How to Assign Grades in Excel Using IF Function ¦ Easy Excel | ⏳ pending |
-| 5 | 1 | eg9cHB0g66I | Short | **Subtraction Formula in Microsoft Excel** with this easy st | ⏳ pending |
-| 6 | 1 | yyO2XyR67Ks | Short | Microsoft Office Shortcut Keys for Beginners ¦ 50+ Essential | ⏳ pending |
-| 7 | 1 | F6IectYHCRI | Short | 30 Excel Formulas You Should Know ¦ Microsoft Excel Tutorial | ⏳ pending |
-| 8 | 1 | GXl3h-mZL1I | Short | 30 Powerful ALT Key Combinations in Microsoft Excel ¦ Advanc | ⏳ pending |
-| 9 | 1 | n1GE6-oSXCk | Short | **Title:** Daily Used MS Word Shortcut Keys ¦ 20 Essential K | ⏳ pending |
-| 10 | 1 | BNckaMTyY18 | Short | ⏱️ Convert Hours to Minutes & Seconds in Excel ¦ Easy Excel  | ⏳ pending |
-| 11 | 1 | -QJsNrCxUFY | Short | Advanced Excel Keyboard Shortcuts ¦ 20+ Excel Tips & Tricks  | ⏳ pending |
-| 12 | 1 | RCpm4ZL3Ihw | Short | 📅 **Automate Date & Day in Excel Instantly! ⚡ ¦ Excel Tips & | ⏳ pending |
-| 13 | 1 | RroTPr0TOz4 | Short | Professional Salary Sheet in Excel 💰 ¦ Automatic Salary Calc | ⏳ pending |
-| 14 | 1 | MeIoBFZpdnM | Short | MS Word Shortcut Keys: 20 Essential Keyboard Shortcuts for F | ⏳ pending |
-| 15 | 1 | tgmGR8-pTMo | Short | Microsoft Word Shortcut Keys for Beginners ¦ 10 Essential Ke | ⏳ pending |
-| 16 | 1 | iU0pcjl__xM | Short | Microsoft Excel & Word Keyboard Shortcuts ¦ All CTRL + A to  | ⏳ pending |
-| 17 | 1 | 4AHVywldUi0 | Short | 📊 **EASY PERCENTAGE IN EXCEL ¦ Calculate Percentage in Secon | ⏳ pending |
-| 18 | 1 | hadb-BPoEsE | Short | 📊 Basic Excel Formulas for Beginners! 🚀 ¦ Learn Microsoft Ex | ⏳ pending |
-| 19 | 1 | Be250F7SB3I | 16:9 | Excel 101: Everything You Need to Know to Get Started | ⏳ pending |
-| 20 | 1 | jUmMKPHYJ5Q | Short | Microsoft Word Shortcut Keys for Beginners ¦ 10 Essential Ke | ⏳ pending |
-| 21 | 1 | berGEYwY7xA | Short | # 📊 Dynamic Project Tracker in Excel ¦ Manage Tasks, Deadlin | ⏳ pending |
-| 22 | 1 | jLOw3VPr1vM | Short | 🔥 **AUTO ATTENDANCE SHEET IN EXCEL ¦ Track Employee Attendan | ⏳ pending |
-| 23 | 1 | 3ejGn5ZM05M | Short | **Microsoft Excel Shortcut Keys ¦ Ctrl, Shift & Alt Key Comb | ⏳ pending |
-| 24 | 1 | BSUiijMGy7w | Short | 🌐 *Google Chrome Shortcut Keys ¦ Browse Faster & Smarter! ⌨️ | ⏳ pending |
-| 25 | 1 | 65dWqD10yTA | Short | **✨ XLOOKUP MAGIC IN EXCEL! ⚡ ¦ ExcelNova** | ⏳ pending |
-| 26 | 1 | J512e-2FZJQ | Short | 📊 Learn all Microsoft Excel Function Keys from F1 to F12! | ⏳ pending |
-| 27 | 1 | uuUtWPrRbiU | Short | ⌨️ Parts of a Computer Keyboard ¦ Computer Basics for Beginn | ⏳ pending |
-| 28 | 1 | UwLFjxqTn9Y | Short | 📄 **Microsoft Word Shortcut Keys for Beginners ¦ Complete Ke | ⏳ pending |
-| 29 | 1 | pJYT5ceA6aM | Short | 📊 **Excel IF Formula Explained ¦ Easy IF Function Tutorial f | ⏳ pending |
-| 30 | 1 | 07Ehdf1soIY | Short | Excel Shortcut Keys ¦ 20+ Excel Keyboard Shortcuts You Must  | ⏳ pending |
+| 1 | 1 | 7_fPXku-nUA | Short | **MS Excel Formula Shortcuts ¦ 15 Excel Formulas & Keyboard  | ✅ set & verified 2026-12-14 |
+| 2 | 1 | k60hwCldkq8 | Short | MS Word 10 Most Used Keyboard Shortcuts for Beginners ¦ Micr | ✅ set & verified 2026-12-14 |
+| 3 | 1 | NlKClRqDSC0 | Short | **MS Excel Shortcut Keys A to Z ¦ Complete Keyboard Shortcut | ✅ set & verified 2026-12-14 |
+| 4 | 1 | HduFNsvWgGk | Short | How to Assign Grades in Excel Using IF Function ¦ Easy Excel | ✅ set & verified 2026-12-14 |
+| 5 | 1 | eg9cHB0g66I | Short | **Subtraction Formula in Microsoft Excel** with this easy st | ✅ set & verified 2026-12-14 |
+| 6 | 1 | yyO2XyR67Ks | Short | Microsoft Office Shortcut Keys for Beginners ¦ 50+ Essential | ✅ set & verified 2026-12-14 |
+| 7 | 1 | F6IectYHCRI | Short | 30 Excel Formulas You Should Know ¦ Microsoft Excel Tutorial | ✅ set & verified 2026-12-14 |
+| 8 | 1 | GXl3h-mZL1I | Short | 30 Powerful ALT Key Combinations in Microsoft Excel ¦ Advanc | ✅ set & verified 2026-12-14 |
+| 9 | 1 | n1GE6-oSXCk | Short | **Title:** Daily Used MS Word Shortcut Keys ¦ 20 Essential K | ✅ set & verified 2026-12-14 |
+| 10 | 1 | BNckaMTyY18 | Short | ⏱️ Convert Hours to Minutes & Seconds in Excel ¦ Easy Excel  | ✅ set & verified 2026-12-14 |
+| 11 | 1 | -QJsNrCxUFY | Short | Advanced Excel Keyboard Shortcuts ¦ 20+ Excel Tips & Tricks  | ✅ set & verified 2026-12-14 |
+| 12 | 1 | RCpm4ZL3Ihw | Short | 📅 **Automate Date & Day in Excel Instantly! ⚡ ¦ Excel Tips & | ✅ set & verified 2026-12-14 |
+| 13 | 1 | RroTPr0TOz4 | Short | Professional Salary Sheet in Excel 💰 ¦ Automatic Salary Calc | ✅ set & verified 2026-12-14 |
+| 14 | 1 | MeIoBFZpdnM | Short | MS Word Shortcut Keys: 20 Essential Keyboard Shortcuts for F | ✅ set & verified 2026-12-14 |
+| 15 | 1 | tgmGR8-pTMo | Short | Microsoft Word Shortcut Keys for Beginners ¦ 10 Essential Ke | ✅ set & verified 2026-12-14 |
+| 16 | 1 | iU0pcjl__xM | Short | Microsoft Excel & Word Keyboard Shortcuts ¦ All CTRL + A to  | ✅ set & verified 2026-12-14 |
+| 17 | 1 | 4AHVywldUi0 | Short | 📊 **EASY PERCENTAGE IN EXCEL ¦ Calculate Percentage in Secon | ✅ set & verified 2026-12-14 |
+| 18 | 1 | hadb-BPoEsE | Short | 📊 Basic Excel Formulas for Beginners! 🚀 ¦ Learn Microsoft Ex | ✅ set & verified 2026-12-14 |
+| 19 | 1 | Be250F7SB3I | 16:9 | Excel 101: Everything You Need to Know to Get Started | ✅ set & verified 2026-12-14 |
+| 20 | 1 | jUmMKPHYJ5Q | Short | Microsoft Word Shortcut Keys for Beginners ¦ 10 Essential Ke | ✅ set & verified 2026-12-14 |
+| 21 | 1 | berGEYwY7xA | Short | # 📊 Dynamic Project Tracker in Excel ¦ Manage Tasks, Deadlin | ✅ set & verified 2026-12-14 |
+| 22 | 1 | jLOw3VPr1vM | Short | 🔥 **AUTO ATTENDANCE SHEET IN EXCEL ¦ Track Employee Attendan | ✅ set & verified 2026-12-14 |
+| 23 | 1 | 3ejGn5ZM05M | Short | **Microsoft Excel Shortcut Keys ¦ Ctrl, Shift & Alt Key Comb | ✅ set & verified 2026-12-14 |
+| 24 | 1 | BSUiijMGy7w | Short | 🌐 *Google Chrome Shortcut Keys ¦ Browse Faster & Smarter! ⌨️ | ✅ set & verified 2026-12-14 |
+| 25 | 1 | 65dWqD10yTA | Short | **✨ XLOOKUP MAGIC IN EXCEL! ⚡ ¦ ExcelNova** | ✅ set & verified 2026-12-14 |
+| 26 | 1 | J512e-2FZJQ | Short | 📊 Learn all Microsoft Excel Function Keys from F1 to F12! | ✅ set & verified 2026-12-14 |
+| 27 | 1 | uuUtWPrRbiU | Short | ⌨️ Parts of a Computer Keyboard ¦ Computer Basics for Beginn | ✅ set & verified 2026-12-14 |
+| 28 | 1 | UwLFjxqTn9Y | Short | 📄 **Microsoft Word Shortcut Keys for Beginners ¦ Complete Ke | ✅ set & verified 2026-12-14 |
+| 29 | 1 | pJYT5ceA6aM | Short | 📊 **Excel IF Formula Explained ¦ Easy IF Function Tutorial f | ✅ set & verified 2026-12-14 |
+| 30 | 1 | 07Ehdf1soIY | Short | Excel Shortcut Keys ¦ 20+ Excel Keyboard Shortcuts You Must  | ✅ set & verified 2026-12-14 |
 | 31 | 2 | fqib0qIPi8I | Short | 🔥 25 Excel Formulas You Must Know! 📊 | ⏳ pending |
 | 32 | 2 | 8uM9OasnliE | Short | Top 50 Excel Shortcut Keys ¦ Save Time in Excel | ⏳ pending |
 | 33 | 2 | U9XlVURr9ps | Short | Undo, Redo & History Shortcut Keys in Excel ¦ Ctrl + Z, Ctrl | ⏳ pending |
