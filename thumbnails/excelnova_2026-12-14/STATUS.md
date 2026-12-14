@@ -87,14 +87,14 @@ Order: most-viewed videos first. Spread over 3 days because of the Zapier 250 ca
 | 68 | 2 | GrIxYQ7XFz4 | Short | ⌨️ 10 Essential Excel Shortcut Keys Every Beginner Should Kn | ✅ set 2026-12-14 (early, owner asked) |
 | 69 | 2 | HhgF5llq73E | Short | **Excel Shortcut Keys for Beginners ¦ Learn Excel Faster! ⌨️ | ✅ set 2026-12-14 (early, owner asked) |
 | 70 | 2 | sUo0qnB6bLQ | Short | Excel Shortcut Keys ¦ Save Time in Excel | ✅ set 2026-12-14 (early, owner asked) |
-| 71 | 3 | kf2esXTwgXA | Short | 📊 **Complete Excel Formula Guide for Beginners to Advanced ¦ | ⏳ pending |
-| 72 | 3 | GKHD3zR57Bg | 16:9 | Excel Spreadsheet Tutorial for Beginners ¦ Create Your First | ⏳ pending |
-| 73 | 3 | 30eRcFzcrdQ | Short | 🎯 **SMART DROPDOWN IN EXCEL ¦ ExcelNova** | ⏳ pending |
-| 74 | 3 | T3hIAo5F1Q4 | Short | **Title:** Daily Used Excel Shortcut Keys ¦ Essential Shortc | ⏳ pending |
-| 75 | 3 | sjqe_PTG3Qs | Short | # Excel Shortcuts You Need to Know ¦ Microsoft Excel Tips &  | ⏳ pending |
-| 76 | 3 | CIp0a-_cmxA | Short | 🔥 **REMOVE DUPLICATES IN EXCEL ¦ Clean Your Data Instantly!* | ⏳ pending |
-| 77 | 3 | z8aVIy6pKSA | 16:9 | 📊 How to Create & Format Tables in Excel ¦ Excel for Beginne | ⏳ pending |
-| 78 | 3 | aWpzyXqEu2w | Short | **Microsoft Excel X Keys ¦ Complete Keyboard Shortcuts ¦ Exc | ⏳ pending |
+| 71 | 3 | kf2esXTwgXA | Short | 📊 **Complete Excel Formula Guide for Beginners to Advanced ¦ | ✅ set 2026-12-14 (owner asked) |
+| 72 | 3 | GKHD3zR57Bg | 16:9 | Excel Spreadsheet Tutorial for Beginners ¦ Create Your First | ✅ set 2026-12-14 (owner asked) |
+| 73 | 3 | 30eRcFzcrdQ | Short | 🎯 **SMART DROPDOWN IN EXCEL ¦ ExcelNova** | ✅ set 2026-12-14 (owner asked) |
+| 74 | 3 | T3hIAo5F1Q4 | Short | **Title:** Daily Used Excel Shortcut Keys ¦ Essential Shortc | ✅ set 2026-12-14 (owner asked) |
+| 75 | 3 | sjqe_PTG3Qs | Short | # Excel Shortcuts You Need to Know ¦ Microsoft Excel Tips &  | ✅ set 2026-12-14 (owner asked) |
+| 76 | 3 | CIp0a-_cmxA | Short | 🔥 **REMOVE DUPLICATES IN EXCEL ¦ Clean Your Data Instantly!* | ✅ set 2026-12-14 (owner asked) |
+| 77 | 3 | z8aVIy6pKSA | 16:9 | 📊 How to Create & Format Tables in Excel ¦ Excel for Beginne | ✅ set 2026-12-14 (owner asked) |
+| 78 | 3 | aWpzyXqEu2w | Short | **Microsoft Excel X Keys ¦ Complete Keyboard Shortcuts ¦ Exc | ✅ set 2026-12-14 (owner asked) |
 | 79 | 3 | F2PoxtuiKRo | Short | 🔍 **Learn XLOOKUP Formula in Microsoft Excel!** 📊 | ⏳ pending |
 | 80 | 3 | B15jmdaFAxY | 16:9 | Excel Basic Formulas for Beginners ¦ Easy Excel Tutorial ¦ L | ⏳ pending |
 | 81 | 3 | JJt2-vpyniA | Short | Microsoft Excel & Microsoft Office Tutorials. | ⏳ pending |
