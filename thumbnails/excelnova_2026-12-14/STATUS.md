@@ -1,0 +1,124 @@
+# ExcelNova thumbnail redesign — timeline & status
+
+Owner's request 2026-12-14: new thumbnails only (no re-upload, views/comments stay).
+Files: `thumbnails/excelnova_2026-12-14/<id>.jpg` (vertical 1080×1920 for Shorts, 1280×720 for 16:9 videos). Generator: `tools/thumb_redesign/make.py` + `specs.py`.
+Set with Zapier YouTube "Update Video Thumbnail" using the raw.githubusercontent.com link; verify with `videos?part=snippet`.
+Order: most-viewed videos first. Spread over 3 days because of the Zapier 250 calls/day cap.
+
+## Timeline
+
+| Batch | When | Videos |
+|---|---|---|
+| 1 | 2026-12-14 (today, now) | 30 |
+| 2 | 2026-12-15 ~02:00 UTC | 40 |
+| 3 | 2026-12-16 ~02:00 UTC | 35 |
+
+## Status
+
+| # | Batch | Video | Shape | Old title | Status |
+|---|---|---|---|---|---|
+| 1 | 1 | 7_fPXku-nUA | Short | **MS Excel Formula Shortcuts ¦ 15 Excel Formulas & Keyboard  | ⏳ pending |
+| 2 | 1 | k60hwCldkq8 | Short | MS Word 10 Most Used Keyboard Shortcuts for Beginners ¦ Micr | ⏳ pending |
+| 3 | 1 | NlKClRqDSC0 | Short | **MS Excel Shortcut Keys A to Z ¦ Complete Keyboard Shortcut | ⏳ pending |
+| 4 | 1 | HduFNsvWgGk | Short | How to Assign Grades in Excel Using IF Function ¦ Easy Excel | ⏳ pending |
+| 5 | 1 | eg9cHB0g66I | Short | **Subtraction Formula in Microsoft Excel** with this easy st | ⏳ pending |
+| 6 | 1 | yyO2XyR67Ks | Short | Microsoft Office Shortcut Keys for Beginners ¦ 50+ Essential | ⏳ pending |
+| 7 | 1 | F6IectYHCRI | Short | 30 Excel Formulas You Should Know ¦ Microsoft Excel Tutorial | ⏳ pending |
+| 8 | 1 | GXl3h-mZL1I | Short | 30 Powerful ALT Key Combinations in Microsoft Excel ¦ Advanc | ⏳ pending |
+| 9 | 1 | n1GE6-oSXCk | Short | **Title:** Daily Used MS Word Shortcut Keys ¦ 20 Essential K | ⏳ pending |
+| 10 | 1 | BNckaMTyY18 | Short | ⏱️ Convert Hours to Minutes & Seconds in Excel ¦ Easy Excel  | ⏳ pending |
+| 11 | 1 | -QJsNrCxUFY | Short | Advanced Excel Keyboard Shortcuts ¦ 20+ Excel Tips & Tricks  | ⏳ pending |
+| 12 | 1 | RCpm4ZL3Ihw | Short | 📅 **Automate Date & Day in Excel Instantly! ⚡ ¦ Excel Tips & | ⏳ pending |
+| 13 | 1 | RroTPr0TOz4 | Short | Professional Salary Sheet in Excel 💰 ¦ Automatic Salary Calc | ⏳ pending |
+| 14 | 1 | MeIoBFZpdnM | Short | MS Word Shortcut Keys: 20 Essential Keyboard Shortcuts for F | ⏳ pending |
+| 15 | 1 | tgmGR8-pTMo | Short | Microsoft Word Shortcut Keys for Beginners ¦ 10 Essential Ke | ⏳ pending |
+| 16 | 1 | iU0pcjl__xM | Short | Microsoft Excel & Word Keyboard Shortcuts ¦ All CTRL + A to  | ⏳ pending |
+| 17 | 1 | 4AHVywldUi0 | Short | 📊 **EASY PERCENTAGE IN EXCEL ¦ Calculate Percentage in Secon | ⏳ pending |
+| 18 | 1 | hadb-BPoEsE | Short | 📊 Basic Excel Formulas for Beginners! 🚀 ¦ Learn Microsoft Ex | ⏳ pending |
+| 19 | 1 | Be250F7SB3I | 16:9 | Excel 101: Everything You Need to Know to Get Started | ⏳ pending |
+| 20 | 1 | jUmMKPHYJ5Q | Short | Microsoft Word Shortcut Keys for Beginners ¦ 10 Essential Ke | ⏳ pending |
+| 21 | 1 | berGEYwY7xA | Short | # 📊 Dynamic Project Tracker in Excel ¦ Manage Tasks, Deadlin | ⏳ pending |
+| 22 | 1 | jLOw3VPr1vM | Short | 🔥 **AUTO ATTENDANCE SHEET IN EXCEL ¦ Track Employee Attendan | ⏳ pending |
+| 23 | 1 | 3ejGn5ZM05M | Short | **Microsoft Excel Shortcut Keys ¦ Ctrl, Shift & Alt Key Comb | ⏳ pending |
+| 24 | 1 | BSUiijMGy7w | Short | 🌐 *Google Chrome Shortcut Keys ¦ Browse Faster & Smarter! ⌨️ | ⏳ pending |
+| 25 | 1 | 65dWqD10yTA | Short | **✨ XLOOKUP MAGIC IN EXCEL! ⚡ ¦ ExcelNova** | ⏳ pending |
+| 26 | 1 | J512e-2FZJQ | Short | 📊 Learn all Microsoft Excel Function Keys from F1 to F12! | ⏳ pending |
+| 27 | 1 | uuUtWPrRbiU | Short | ⌨️ Parts of a Computer Keyboard ¦ Computer Basics for Beginn | ⏳ pending |
+| 28 | 1 | UwLFjxqTn9Y | Short | 📄 **Microsoft Word Shortcut Keys for Beginners ¦ Complete Ke | ⏳ pending |
+| 29 | 1 | pJYT5ceA6aM | Short | 📊 **Excel IF Formula Explained ¦ Easy IF Function Tutorial f | ⏳ pending |
+| 30 | 1 | 07Ehdf1soIY | Short | Excel Shortcut Keys ¦ 20+ Excel Keyboard Shortcuts You Must  | ⏳ pending |
+| 31 | 2 | fqib0qIPi8I | Short | 🔥 25 Excel Formulas You Must Know! 📊 | ⏳ pending |
+| 32 | 2 | 8uM9OasnliE | Short | Top 50 Excel Shortcut Keys ¦ Save Time in Excel | ⏳ pending |
+| 33 | 2 | U9XlVURr9ps | Short | Undo, Redo & History Shortcut Keys in Excel ¦ Ctrl + Z, Ctrl | ⏳ pending |
+| 34 | 2 | 4wfDX7NLlJo | Short | **Title:** 10 Important Excel Shortcut Keys 📊 #Shorts | ⏳ pending |
+| 35 | 2 | 8GBUfcLaWBc | Short | How to Calculate Running Total in Excel ¦ Step-by-Step Excel | ⏳ pending |
+| 36 | 2 | HRdnosCLIlA | Short | 30 Excel Formulas You Should Know ¦ Microsoft Excel Tutorial | ⏳ pending |
+| 37 | 2 | qnZBpCvxol8 | Short | # 🚚 Shipment Tracker in Excel That Every Business Wishes The | ⏳ pending |
+| 38 | 2 | NHX7U3L5MXI | Short | 📊 **UNIQUE & COUNTIF FORMULAS IN EXCEL ¦ EXCELNOVA** | ⏳ pending |
+| 39 | 2 | GA3f9cTRrDo | Short | 📊 **ALT + Excel Shortcut Keys ¦ Excel Tips & Tricks for Begi | ⏳ pending |
+| 40 | 2 | MjhFKSbICO8 | Short | ExcelNova for more Excel tutorials and improve your Microsof | ⏳ pending |
+| 41 | 2 | 6Mh_WgOwCho | Short | 50 Excel Formulas You Must Know! 📊🔥 ¦ ExcelNova #Shorts | ⏳ pending |
+| 42 | 2 | UJQSWm0bLKg | Short | **MS Applications (Microsoft Office) ¦ Complete Computer Cou | ⏳ pending |
+| 43 | 2 | FK4azoMb-bg | Short | **Title:** 10 Most Useful Excel Shortcut Keys You Must Know! | ⏳ pending |
+| 44 | 2 | mEFGEGdpQbE | Short | 📊 **5 Essential Excel Shortcut Keys for Beginners ¦ ExcelNov | ⏳ pending |
+| 45 | 2 | Vdmmj0prNBI | Short | Excel Macro Tutorial for Beginners ¦ How to Record, Stop & R | ⏳ pending |
+| 46 | 2 | 2ud76PFqhJA | Short | **Important Shortcut Keys for PC 💻 ¦ 30 Keyboard Shortcuts E | ⏳ pending |
+| 47 | 2 | kFVO36mBkDI | Short | ⌨️ **Command Keyboard Shortcuts ¦ Complete Guide for Beginne | ⏳ pending |
+| 48 | 2 | Acdqu_6Rdck | Short | Microsoft Excel Shortcut Keys ¦ 50 Excel Keyboard Shortcuts  | ⏳ pending |
+| 49 | 2 | CLJN6z3H8yY | Short | 📊 **30 Must-Know Excel Formulas for Beginners ¦ Excel Tips & | ⏳ pending |
+| 50 | 2 | aY7mHy8RaV4 | Short | 5 Microsoft Word Tips for Beginners ¦ Easy Shortcuts to Work | ⏳ pending |
+| 51 | 2 | BqauSQm2nXU | Short | Top Excel Formulas & Functions You Must Know ¦ Complete Exce | ⏳ pending |
+| 52 | 2 | qN7sz11miYo | Short | Create a REPT Chart in Excel 🔥 ¦ No Chart Tool Needed! ¦ Exc | ⏳ pending |
+| 53 | 2 | IuXOT6EQSL8 | Short | 🚀 Subscribe to **ExcelNova** for more Excel formulas, tips,  | ⏳ pending |
+| 54 | 2 | bgrLGYjdcV0 | Short | # 📊 Dynamic Project Tracker in Excel ¦ Manage Tasks, Deadlin | ⏳ pending |
+| 55 | 2 | BVB4y-Qyi9c | Short | Excel Keyboard Shortcuts ¦ Essential Shortcuts Every Beginne | ⏳ pending |
+| 56 | 2 | r7uFup3SOHc | Short | 📊 **Excel Shortcut Keys for Beginners ¦ Learn Excel Faster!  | ⏳ pending |
+| 57 | 2 | lHeMi6SagVU | Short | ⏱️ **1 Minute Excel Magic! 🚀** | ⏳ pending |
+| 58 | 2 | tVU7XxQkHp4 | Short | 📊 *Microsoft Excel Ctrl Shortcut Keys A–Z ¦ Complete Keyboar | ⏳ pending |
+| 59 | 2 | 1NMH4amAdK0 | Short | AUTO WORK HOURS IN EXCEL ¦ Easy Excel Formula & Tutorial ¦ E | ⏳ pending |
+| 60 | 2 | Tjygmu0D_cU | Short | 🔥 5 Microsoft Word Tricks You Must Know! 😱💻 | ⏳ pending |
+| 61 | 2 | X7-HMX1Ewq8 | Short | How to Create a Progress Bar with Percentage in Excel ¦ Easy | ⏳ pending |
+| 62 | 2 | jCFrI9p3dLA | Short | 📊 **Excel Shortcut Keys for Beginners ¦ Learn Excel Faster!  | ⏳ pending |
+| 63 | 2 | 8-dtW-CTZzE | Short | Convert Hours to Minutes & Seconds in Excel ¦ Easy Excel For | ⏳ pending |
+| 64 | 2 | S3WAbgph2vg | Short | **🔥 EASY VLOOKUP IN EXCEL! ¦ ExcelNova** | ⏳ pending |
+| 65 | 2 | qsqaimeuEow | Short | * 05 Important CTRL Shortcut Keys in Excel 📊 ¦ ExcelNova #Sh | ⏳ pending |
+| 66 | 2 | 3Xg1HZ0e5Z4 | Short | ⌨️ 30 Important MS Word Shortcut Keys for Beginners ¦ Micros | ⏳ pending |
+| 67 | 2 | jZ6pm6n0Lh0 | Short | 🖱️ **Computer Mouse Functions for Beginners ¦ Basic Computer | ⏳ pending |
+| 68 | 2 | GrIxYQ7XFz4 | Short | ⌨️ 10 Essential Excel Shortcut Keys Every Beginner Should Kn | ⏳ pending |
+| 69 | 2 | HhgF5llq73E | Short | **Excel Shortcut Keys for Beginners ¦ Learn Excel Faster! ⌨️ | ⏳ pending |
+| 70 | 2 | sUo0qnB6bLQ | Short | Excel Shortcut Keys ¦ Save Time in Excel | ⏳ pending |
+| 71 | 3 | kf2esXTwgXA | Short | 📊 **Complete Excel Formula Guide for Beginners to Advanced ¦ | ⏳ pending |
+| 72 | 3 | GKHD3zR57Bg | 16:9 | Excel Spreadsheet Tutorial for Beginners ¦ Create Your First | ⏳ pending |
+| 73 | 3 | 30eRcFzcrdQ | Short | 🎯 **SMART DROPDOWN IN EXCEL ¦ ExcelNova** | ⏳ pending |
+| 74 | 3 | T3hIAo5F1Q4 | Short | **Title:** Daily Used Excel Shortcut Keys ¦ Essential Shortc | ⏳ pending |
+| 75 | 3 | sjqe_PTG3Qs | Short | # Excel Shortcuts You Need to Know ¦ Microsoft Excel Tips &  | ⏳ pending |
+| 76 | 3 | CIp0a-_cmxA | Short | 🔥 **REMOVE DUPLICATES IN EXCEL ¦ Clean Your Data Instantly!* | ⏳ pending |
+| 77 | 3 | z8aVIy6pKSA | 16:9 | 📊 How to Create & Format Tables in Excel ¦ Excel for Beginne | ⏳ pending |
+| 78 | 3 | aWpzyXqEu2w | Short | **Microsoft Excel X Keys ¦ Complete Keyboard Shortcuts ¦ Exc | ⏳ pending |
+| 79 | 3 | F2PoxtuiKRo | Short | 🔍 **Learn XLOOKUP Formula in Microsoft Excel!** 📊 | ⏳ pending |
+| 80 | 3 | B15jmdaFAxY | 16:9 | Excel Basic Formulas for Beginners ¦ Easy Excel Tutorial ¦ L | ⏳ pending |
+| 81 | 3 | JJt2-vpyniA | Short | Microsoft Excel & Microsoft Office Tutorials. | ⏳ pending |
+| 82 | 3 | JfobiouvXKo | Short | **Microsoft Excel CTRL Shortcut Keys ¦ CTRL + A to Z Complet | ⏳ pending |
+| 83 | 3 | ccuKAzYrtdY | Short | SUMIF Formula in Excel for Beginners 🔥 ¦ Learn Excel Easily  | ⏳ pending |
+| 84 | 3 | tzyX-TsXhhs | 16:9 | How to Insert Rows & Columns in Excel ¦ Easy Excel Tutorial | ⏳ pending |
+| 85 | 3 | mfA58fghuXU | 16:9 | How to Create & Format Tables in Excel ¦ Excel for Beginners | ⏳ pending |
+| 86 | 3 | PiDrPFpKhYc | Short | Microsoft Excel Ctrl Shortcut Keys for Beginners ¦ Excel Tip | ⏳ pending |
+| 87 | 3 | LaHnOOW4Uxo | Short | Learn how to use the **POWER Function in Microsoft Excel** w | ⏳ pending |
+| 88 | 3 | evMRi6iqK24 | Short | RUNNING TOTAL IN EXCEL ¦ Automatic Running Total Formula ¦ E | ⏳ pending |
+| 89 | 3 | 0uQW7SFDvJU | 16:9 | Excel Cell Formatting Tutorial ¦ Font, Border, Color & Align | ⏳ pending |
+| 90 | 3 | scQUQ48v6YQ | Short | 📊 ALT + Excel Shortcut Keys ¦ Excel Tips & Tricks for Beginn | ⏳ pending |
+| 91 | 3 | P_TtyClDrcU | Short | PRO DASHBOARD 📊 ¦ ExcelNova | ⏳ pending |
+| 92 | 3 | YikLq1Klf3I | 16:9 | 📊 Excel Shortcut Keys ¦ Excel Keyboard Shortcuts for Beginne | ⏳ pending |
+| 93 | 3 | OIvX7gEXrgQ | Short | 💰 **Struggling with Calculating Bonuses in Excel?** 😓📊 | ⏳ pending |
+| 94 | 3 | 78C5jr-2RSE | Short | 📊 20 Important Excel Formulas Everyone Should Know! 🚀 | ⏳ pending |
+| 95 | 3 | PzZ0wfRFRL8 | Short | AUTO BONUS IN EXCEL 💰 ¦ ExcelNova ¦ Easy Excel Formula & Aut | ⏳ pending |
+| 96 | 3 | jFrPocQARrM | Short | 🚀 **Master Excel Shortcuts and Boost Your Productivity!** 📊 | ⏳ pending |
+| 97 | 3 | lA9LpMqv6EA | 16:9 | Excel Shortcut Keys ¦ 20+ Excel Keyboard Shortcuts You Must  | ⏳ pending |
+| 98 | 3 | LIxUIRvQglI | 16:9 | Excel Shortcut Keys for Beginners ¦ Learn Excel Faster ¦ Exc | ⏳ pending |
+| 99 | 3 | OA9PGDJfv7g | 16:9 | 📊 How to Sort & Filter Data in Excel ¦ Complete Beginner Tut | ⏳ pending |
+| 100 | 3 | hUBcPiTW0yg | Short | 1How to Move Columns in Excel Quickly ¦ Excel Column Move Sh | ⏳ pending |
+| 101 | 3 | ZsJBfYw6c6o | Short | # 10 Excel Shortcuts You Must Know! 🚀 ¦ ExcelNova | ⏳ pending |
+| 102 | 3 | 7ptzmu6XScs | 16:9 | 📊 *30 Excel Formulas You Should Know!* 💻✨ | ⏳ pending |
+| 103 | 3 | mVeZHLvhvxQ | 16:9 | 🚀 **Microsoft Word Shortcut Keys for Beginners ¦ 10 Shortcut | ⏳ pending |
+| 104 | 3 | _dnJaoRa0ug | 16:9 | 50 Most Useful Excel Formulas for Beginners 📊 ¦ Microsoft Ex | ⏳ pending |
+| 105 | 3 | 8rBMAceXmvI | 16:9 | 📊 30 Important CTRL Shortcut Keys in Excel ¦ Excel Tips & Tr | ⏳ pending |
