@@ -121,7 +121,7 @@ Add a video: YouTube API `POST playlistItems?part=snippet` with `{"snippet":{"pl
 | 2026-12-13 | 5 ZIP File Tricks on Windows 🗜️ #shorts | ⏭️ skipped — made for NEXORATECHX; owner switched to ExcelNova (not for old videos) | Software | — |
 | 2026-12-13 | 5 Canva Presentation Tips 🎤 #shorts | ⏭️ skipped — made for NEXORATECHX; owner switched to ExcelNova (not for old videos) | Canva | — |
 | 2026-12-13 | 5 Excel Flash Fill Tricks (Ctrl + E) ⚡ ¦ ExcelNova #shorts | ✅ Public 2026-12-14 — https://youtube.com/shorts/bEXdvOKgfWQ (in playlist, vertical thumbnail set) | Excel | — |
-| 2026-12-13 | 5 Excel Printing Tricks Everyone Needs 🖨️ ¦ ExcelNova #shorts | ⏳ sent via Buffer 2026-12-14 (Zapier throttled) — YouTube ID pending; then playlist + thumbnail | Excel | — |
+| 2026-12-13 | 5 Excel Printing Tricks Everyone Needs 🖨️ ¦ ExcelNova #shorts | ✅ Public 2026-12-14 via Buffer — https://youtube.com/shorts/9_enkbHKjGg (in playlist, vertical thumbnail verified) | Excel | — |
 | 2026-12-13 | 5 Word Tricks for Perfect Documents 📄 ¦ ExcelNova #shorts | ✅ Public 2026-12-14 — https://youtube.com/shorts/3UT8lf3nWqc (in playlist, vertical thumbnail set) | Word | — |
 | 2026-12-13 | 5 PowerPoint Tricks to Save Time ⏱️ ¦ ExcelNova #shorts | ✅ Public 2026-12-14 — https://youtube.com/shorts/9f5mOgjiEmU (in playlist, vertical thumbnail set) | PowerPoint | — |
 | 2026-12-13 | No Sound on Windows? Try These 5 Fixes 🔊 ¦ ExcelNova #shorts | ✅ Public 2026-12-13 via Buffer — https://youtube.com/shorts/0FDxtTA45V4 (in Computer Tips & Tricks since 2026-12-14, vertical thumbnail verified) | Computer Tips & Tricks | — |
