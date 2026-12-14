@@ -10,7 +10,7 @@ Order: most-viewed videos first. Spread over 3 days because of the Zapier 250 ca
 | Batch | When | Videos |
 |---|---|---|
 | 1 | 2026-12-14 ✅ done (30/30 verified) | 30 |
-| 2 | 2026-12-15 ~02:00 UTC | 40 |
+| 2 | 20 set early on 2026-12-14; last 20 on 2026-12-15 ~02:00 UTC | 40 |
 | 3 | 2026-12-16 ~02:00 UTC | 35 |
 
 ## Status
@@ -47,26 +47,26 @@ Order: most-viewed videos first. Spread over 3 days because of the Zapier 250 ca
 | 28 | 1 | UwLFjxqTn9Y | Short | 📄 **Microsoft Word Shortcut Keys for Beginners ¦ Complete Ke | ✅ set & verified 2026-12-14 |
 | 29 | 1 | pJYT5ceA6aM | Short | 📊 **Excel IF Formula Explained ¦ Easy IF Function Tutorial f | ✅ set & verified 2026-12-14 |
 | 30 | 1 | 07Ehdf1soIY | Short | Excel Shortcut Keys ¦ 20+ Excel Keyboard Shortcuts You Must  | ✅ set & verified 2026-12-14 |
-| 31 | 2 | fqib0qIPi8I | Short | 🔥 25 Excel Formulas You Must Know! 📊 | ⏳ pending |
-| 32 | 2 | 8uM9OasnliE | Short | Top 50 Excel Shortcut Keys ¦ Save Time in Excel | ⏳ pending |
-| 33 | 2 | U9XlVURr9ps | Short | Undo, Redo & History Shortcut Keys in Excel ¦ Ctrl + Z, Ctrl | ⏳ pending |
-| 34 | 2 | 4wfDX7NLlJo | Short | **Title:** 10 Important Excel Shortcut Keys 📊 #Shorts | ⏳ pending |
-| 35 | 2 | 8GBUfcLaWBc | Short | How to Calculate Running Total in Excel ¦ Step-by-Step Excel | ⏳ pending |
-| 36 | 2 | HRdnosCLIlA | Short | 30 Excel Formulas You Should Know ¦ Microsoft Excel Tutorial | ⏳ pending |
-| 37 | 2 | qnZBpCvxol8 | Short | # 🚚 Shipment Tracker in Excel That Every Business Wishes The | ⏳ pending |
-| 38 | 2 | NHX7U3L5MXI | Short | 📊 **UNIQUE & COUNTIF FORMULAS IN EXCEL ¦ EXCELNOVA** | ⏳ pending |
-| 39 | 2 | GA3f9cTRrDo | Short | 📊 **ALT + Excel Shortcut Keys ¦ Excel Tips & Tricks for Begi | ⏳ pending |
-| 40 | 2 | MjhFKSbICO8 | Short | ExcelNova for more Excel tutorials and improve your Microsof | ⏳ pending |
-| 41 | 2 | 6Mh_WgOwCho | Short | 50 Excel Formulas You Must Know! 📊🔥 ¦ ExcelNova #Shorts | ⏳ pending |
-| 42 | 2 | UJQSWm0bLKg | Short | **MS Applications (Microsoft Office) ¦ Complete Computer Cou | ⏳ pending |
-| 43 | 2 | FK4azoMb-bg | Short | **Title:** 10 Most Useful Excel Shortcut Keys You Must Know! | ⏳ pending |
-| 44 | 2 | mEFGEGdpQbE | Short | 📊 **5 Essential Excel Shortcut Keys for Beginners ¦ ExcelNov | ⏳ pending |
-| 45 | 2 | Vdmmj0prNBI | Short | Excel Macro Tutorial for Beginners ¦ How to Record, Stop & R | ⏳ pending |
-| 46 | 2 | 2ud76PFqhJA | Short | **Important Shortcut Keys for PC 💻 ¦ 30 Keyboard Shortcuts E | ⏳ pending |
-| 47 | 2 | kFVO36mBkDI | Short | ⌨️ **Command Keyboard Shortcuts ¦ Complete Guide for Beginne | ⏳ pending |
-| 48 | 2 | Acdqu_6Rdck | Short | Microsoft Excel Shortcut Keys ¦ 50 Excel Keyboard Shortcuts  | ⏳ pending |
-| 49 | 2 | CLJN6z3H8yY | Short | 📊 **30 Must-Know Excel Formulas for Beginners ¦ Excel Tips & | ⏳ pending |
-| 50 | 2 | aY7mHy8RaV4 | Short | 5 Microsoft Word Tips for Beginners ¦ Easy Shortcuts to Work | ⏳ pending |
+| 31 | 2 | fqib0qIPi8I | Short | 🔥 25 Excel Formulas You Must Know! 📊 | ✅ set 2026-12-14 (early, owner asked) |
+| 32 | 2 | 8uM9OasnliE | Short | Top 50 Excel Shortcut Keys ¦ Save Time in Excel | ✅ set 2026-12-14 (early, owner asked) |
+| 33 | 2 | U9XlVURr9ps | Short | Undo, Redo & History Shortcut Keys in Excel ¦ Ctrl + Z, Ctrl | ✅ set 2026-12-14 (early, owner asked) |
+| 34 | 2 | 4wfDX7NLlJo | Short | **Title:** 10 Important Excel Shortcut Keys 📊 #Shorts | ✅ set 2026-12-14 (early, owner asked) |
+| 35 | 2 | 8GBUfcLaWBc | Short | How to Calculate Running Total in Excel ¦ Step-by-Step Excel | ✅ set 2026-12-14 (early, owner asked) |
+| 36 | 2 | HRdnosCLIlA | Short | 30 Excel Formulas You Should Know ¦ Microsoft Excel Tutorial | ✅ set 2026-12-14 (early, owner asked) |
+| 37 | 2 | qnZBpCvxol8 | Short | # 🚚 Shipment Tracker in Excel That Every Business Wishes The | ✅ set 2026-12-14 (early, owner asked) |
+| 38 | 2 | NHX7U3L5MXI | Short | 📊 **UNIQUE & COUNTIF FORMULAS IN EXCEL ¦ EXCELNOVA** | ✅ set 2026-12-14 (early, owner asked) |
+| 39 | 2 | GA3f9cTRrDo | Short | 📊 **ALT + Excel Shortcut Keys ¦ Excel Tips & Tricks for Begi | ✅ set 2026-12-14 (early, owner asked) |
+| 40 | 2 | MjhFKSbICO8 | Short | ExcelNova for more Excel tutorials and improve your Microsof | ✅ set 2026-12-14 (early, owner asked) |
+| 41 | 2 | 6Mh_WgOwCho | Short | 50 Excel Formulas You Must Know! 📊🔥 ¦ ExcelNova #Shorts | ✅ set 2026-12-14 (early, owner asked) |
+| 42 | 2 | UJQSWm0bLKg | Short | **MS Applications (Microsoft Office) ¦ Complete Computer Cou | ✅ set 2026-12-14 (early, owner asked) |
+| 43 | 2 | FK4azoMb-bg | Short | **Title:** 10 Most Useful Excel Shortcut Keys You Must Know! | ✅ set 2026-12-14 (early, owner asked) |
+| 44 | 2 | mEFGEGdpQbE | Short | 📊 **5 Essential Excel Shortcut Keys for Beginners ¦ ExcelNov | ✅ set 2026-12-14 (early, owner asked) |
+| 45 | 2 | Vdmmj0prNBI | Short | Excel Macro Tutorial for Beginners ¦ How to Record, Stop & R | ✅ set 2026-12-14 (early, owner asked) |
+| 46 | 2 | 2ud76PFqhJA | Short | **Important Shortcut Keys for PC 💻 ¦ 30 Keyboard Shortcuts E | ✅ set 2026-12-14 (early, owner asked) |
+| 47 | 2 | kFVO36mBkDI | Short | ⌨️ **Command Keyboard Shortcuts ¦ Complete Guide for Beginne | ✅ set 2026-12-14 (early, owner asked) |
+| 48 | 2 | Acdqu_6Rdck | Short | Microsoft Excel Shortcut Keys ¦ 50 Excel Keyboard Shortcuts  | ✅ set 2026-12-14 (early, owner asked) |
+| 49 | 2 | CLJN6z3H8yY | Short | 📊 **30 Must-Know Excel Formulas for Beginners ¦ Excel Tips & | ✅ set 2026-12-14 (early, owner asked) |
+| 50 | 2 | aY7mHy8RaV4 | Short | 5 Microsoft Word Tips for Beginners ¦ Easy Shortcuts to Work | ✅ set 2026-12-14 (early, owner asked) |
 | 51 | 2 | BqauSQm2nXU | Short | Top Excel Formulas & Functions You Must Know ¦ Complete Exce | ⏳ pending |
 | 52 | 2 | qN7sz11miYo | Short | Create a REPT Chart in Excel 🔥 ¦ No Chart Tool Needed! ¦ Exc | ⏳ pending |
 | 53 | 2 | IuXOT6EQSL8 | Short | 🚀 Subscribe to **ExcelNova** for more Excel formulas, tips,  | ⏳ pending |
