@@ -11,3 +11,12 @@ New titles/descriptions/hashtags/tags/category 27 for all 105 ExcelNova videos a
 
 **SEO pass complete — all 105 videos done.**
 Undo: original metadata of every video is in `../excelnova_metadata_backup_2026-12-13.json`.
+
+## 2026-12-14 — 5 playlists
+Playlists reorganised to Excel / Word / PowerPoint / Office / Computer Tips & Tricks (see CLAUDE.md rule 23).
+`new_meta.json` "▶ More …" lines now point to each video's new playlist.
+- Done: Word (10) and Office (4) videos updated live.
+- To do (after 00:00 UTC 2026-12-15): Excel (86) and Computer (5) videos — only the label of the "▶ More …" line changes
+  ("Excel, Word & PowerPoint Tips" → "Microsoft Excel tutorials", "Tricks and Tips" → "Computer Tips & Tricks"; links unchanged).
+  Fetch the LIVE snippet (videos.list, 50 ids/call), replace just that line, PUT back (keeps hand-cleaned text).
+Note: build.py still writes the old 3-playlist lines; `new_meta.json` is the source of truth now.

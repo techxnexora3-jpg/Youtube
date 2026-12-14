@@ -6,7 +6,7 @@ taking that playlist's oldest pending video. Usage: python3 tools/next_uploads.p
 import json, sys, os
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 N = int(sys.argv[1]) if len(sys.argv) > 1 else 8
-NAMES = {"PLM9782FyPzxw": "Excel, Word & PowerPoint Tips", "PLcC74oyr1w_I": "Computer Fix", "PLLixvGopgLnE": "Tricks and Tips"}  # ExcelNova
+NAMES = {"PLM9782FyPzxw": "Excel", "PLR8wZHwACII4": "Word", "PLWacXjacei-A": "PowerPoint", "PLcC74oyr1w_I": "Office", "PLLixvGopgLnE": "Computer Tips & Tricks"}  # ExcelNova, 5 playlists (2026-12-14)
 rows = [l for l in open(f"{R}/CLAUDE.md").read().split("\n") if l.startswith("| 2026-")]
 import re
 count = {n: 0 for n in NAMES.values()}

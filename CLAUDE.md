@@ -120,31 +120,33 @@ Add a video: YouTube API `POST playlistItems?part=snippet` with `{"snippet":{"pl
 | 2026-12-13 | 5 Tips for Better AI Images 🎨 #shorts | ⏭️ skipped — made for NEXORATECHX; owner switched to ExcelNova (not for old videos) | AI Tools | — |
 | 2026-12-13 | 5 ZIP File Tricks on Windows 🗜️ #shorts | ⏭️ skipped — made for NEXORATECHX; owner switched to ExcelNova (not for old videos) | Software | — |
 | 2026-12-13 | 5 Canva Presentation Tips 🎤 #shorts | ⏭️ skipped — made for NEXORATECHX; owner switched to ExcelNova (not for old videos) | Canva | — |
-| 2026-12-13 | 5 Excel Flash Fill Tricks (Ctrl + E) ⚡ ¦ ExcelNova #shorts | ⏳ pending upload (Zapier limit) | Excel, Word & PowerPoint Tips | — |
-| 2026-12-13 | 5 Excel Printing Tricks Everyone Needs 🖨️ ¦ ExcelNova #shorts | ⏳ pending upload (Zapier limit) | Excel, Word & PowerPoint Tips | — |
-| 2026-12-13 | 5 Word Tricks for Perfect Documents 📄 ¦ ExcelNova #shorts | ⏳ pending upload (Zapier limit) | Excel, Word & PowerPoint Tips | — |
-| 2026-12-13 | 5 PowerPoint Tricks to Save Time ⏱️ ¦ ExcelNova #shorts | ⏳ pending upload (Zapier limit) | Excel, Word & PowerPoint Tips | — |
-| 2026-12-13 | No Sound on Windows? Try These 5 Fixes 🔊 ¦ ExcelNova #shorts | ✅ Public 2026-12-13 via Buffer — https://youtube.com/shorts/0FDxtTA45V4 (in Computer Fix, vertical thumbnail verified) | Computer Fix | — |
-| 2026-12-13 | PC Frozen? 5 Quick Fixes 🧊 ¦ ExcelNova #shorts | ✅ Public 2026-12-13 via Buffer — https://youtube.com/shorts/epK3AopkbK4 (in Computer Fix, vertical thumbnail verified) | Computer Fix | — |
-| 2026-12-13 | 5 Hidden Keyboard Tricks You'll Use Daily ⌨️ ¦ ExcelNova #shorts | ⏳ pending upload (Zapier limit) | Tricks and Tips | — |
-| 2026-12-13 | 5 Google Sheets Tricks Excel Users Should Know 📗 ¦ ExcelNova #shorts | ⏳ pending upload (Zapier limit) | Tricks and Tips | — |
+| 2026-12-13 | 5 Excel Flash Fill Tricks (Ctrl + E) ⚡ ¦ ExcelNova #shorts | ⏳ pending upload (Zapier limit) | Excel | — |
+| 2026-12-13 | 5 Excel Printing Tricks Everyone Needs 🖨️ ¦ ExcelNova #shorts | ⏳ pending upload (Zapier limit) | Excel | — |
+| 2026-12-13 | 5 Word Tricks for Perfect Documents 📄 ¦ ExcelNova #shorts | ⏳ pending upload (Zapier limit) | Word | — |
+| 2026-12-13 | 5 PowerPoint Tricks to Save Time ⏱️ ¦ ExcelNova #shorts | ⏳ pending upload (Zapier limit) | PowerPoint | — |
+| 2026-12-13 | No Sound on Windows? Try These 5 Fixes 🔊 ¦ ExcelNova #shorts | ✅ Public 2026-12-13 via Buffer — https://youtube.com/shorts/0FDxtTA45V4 (in Computer Tips & Tricks since 2026-12-14, vertical thumbnail verified) | Computer Tips & Tricks | — |
+| 2026-12-13 | PC Frozen? 5 Quick Fixes 🧊 ¦ ExcelNova #shorts | ✅ Public 2026-12-13 via Buffer — https://youtube.com/shorts/epK3AopkbK4 (in Computer Tips & Tricks since 2026-12-14, vertical thumbnail verified) | Computer Tips & Tricks | — |
+| 2026-12-13 | 5 Hidden Keyboard Tricks You'll Use Daily ⌨️ ¦ ExcelNova #shorts | ⏳ pending upload (Zapier limit) | Computer Tips & Tricks | — |
+| 2026-12-13 | 5 Google Sheets Tricks Excel Users Should Know 📗 ¦ ExcelNova #shorts | ⏳ pending upload (Zapier limit) | Office | — |
 
 ## Tools
 See `tools/README.md` — config-driven voice, video and thumbnail generators.
 
 ## 2026-12-13 — CHANNEL SWITCH: ExcelNova (owner's decision, overrides older channel rules)
 22. From 2026-12-13 ALL work goes to **ExcelNova** — https://www.youtube.com/@mianusman5623 — channel `UC8KYyrgjMJYNXXc6IRqm-EA`, uploads playlist `UU8KYyrgjMJYNXXc6IRqm-EA`. Zapier YouTube default connection = `024270b7-7c45-8620-8af3-e5cf165b0761` (ExcelNova). NEXORATECHX is no longer used.
-23. ExcelNova has exactly **3 playlists (final)**:
+23. ExcelNova has **5 playlists** (owner 2026-12-14 — replaces the 3-playlist setup; old IDs kept and renamed):
     | Playlist | ID | What goes in |
     |---|---|---|
-    | Excel, Word & PowerPoint Tips | PLM9782FyPzxw | Excel, Word, PowerPoint, Office |
-    | Computer Fix | PLcC74oyr1w_I | PC problems, speed-up, Windows fixes, battery, Wi-Fi |
-    | Tricks and Tips | PLLixvGopgLnE | shortcuts, hidden features, apps, browser, AI, Canva, other tips |
-    All existing ExcelNova videos were sorted into these (old "Public Watch time" playlist left as is).
+    | 📊 Microsoft Excel – Formulas, Functions, Dashboards & Automation | PLM9782FyPzxw | Excel formulas, functions, dashboards, salary/attendance sheets, automation, Excel shortcuts |
+    | 📝 Microsoft Word – Formatting, Professional CVs, Templates & Tips | PLR8wZHwACII4 | Word formatting, CVs, templates, Word shortcuts |
+    | 📽️ Microsoft PowerPoint – Presentations, Slides, Animations & Designs | PLWacXjacei-A | PowerPoint slides, animations, designs |
+    | 💻 Microsoft Office – Tutorials, Shortcuts & Productivity Tips | PLcC74oyr1w_I | multi-app Office tutorials/shortcuts, productivity (also Google Sheets/Docs) |
+    | ⚙️ Computer Tips & Tricks – Windows, Settings & Troubleshooting | PLLixvGopgLnE | Windows tips, settings, software, keyboard/mouse basics, browser, PC fixes |
+    Each video goes in ONE playlist. Description line: "▶ More <playlist short name>: https://www.youtube.com/playlist?list=<ID>".
 24. Branding: every new video/thumbnail/description says **ExcelNova** (not NEXORATECHX). Videos rendered with NEXORATECHX branding must be re-rendered before uploading to ExcelNova.
 25. Always make **high-CTR thumbnails** (big bold 2–4 word hook, strong contrast, bright accent colors, one clear focal visual) and verify the vertical thumbnail after upload.
 26. Owner: work automatically, never ask permission.
-27. Old NEXORATECHX videos are NOT re-made or uploaded to ExcelNova (owner: "not for old video"). Only NEW videos, made for ExcelNova, with new high-CTR thumbnails (make_thumb_v.py ExcelNova style). Daily mix: Excel/Word/PowerPoint first, plus Computer Fix and Tricks and Tips.
+27. Old NEXORATECHX videos are NOT re-made or uploaded to ExcelNova (owner: "not for old video"). Only NEW videos, made for ExcelNova, with new high-CTR thumbnails (make_thumb_v.py ExcelNova style). Daily mix: Excel first, then Word, PowerPoint, Office and Computer Tips & Tricks in turn.
 28. **Two gateways — use whichever is clear** (owner 2026-12-13: "check both zapier and buffer, which gateway is clear publish video with him"; "when zapier block go to buffer and finish job"). Note: the Zapier MCP itself has a **250 calls/day cap** on the Pro trial (resets 00:00 UTC) — budget calls; when it is hit, nothing via Zapier works (incl. the Buffer action) until the reset. When Zapier `youtube_upload_video` is throttled, upload with Zapier action **Buffer › Add to Queue** (`buffer_add_to_queue`): organizationId `6b15264df4c7640bdcd191eb`, channelId `6b1e8380ce80d47a499b3861` (ExcelNova YouTube), method `share_now`, dynamic_properties: text = description, video = raw.githubusercontent mp4 URL, yt_title, yt_category "27", yt_visibility "public", yt_license "youtube", yt_made_for_kids false, scheduling_type "direct". (The Buffer MCP's own upload_asset/create_post need extra connector permissions — use the Zapier action.) Then read the Buffer post (`get_post`) until status "sent"; its `externalLink` holds the YouTube video ID. Then do the usual playlist add + vertical thumbnail via Zapier YouTube and verify `shortsAspectRatio`.
 29. **Owner: "you are responsible for growth."** Titles = searchable keyword first (what people type), then a short hook; ≤ 70 chars where possible; no markdown (`**`, `#`, "Title:"). Description first 2 lines = keyword-rich summary; then steps; then CTA; 3–8 relevant hashtags. Tags = topic keywords only (no unrelated tags). Category 27 Education. Backup of old metadata: `tools/excelnova_metadata_backup_2026-12-13.json`.
 30. **YouTube daily upload limit (seen 2026-12-14).** This channel can only upload a few videos per rolling 24 h. When the limit is hit, Zapier `youtube_upload_video` says "throttled without retry" and Buffer says "The daily posting limit for this channel has been reached" — most likely both are the same YouTube limit, not a gateway problem. Wait about 24 h after the last successful upload, then try again (Zapier first, then Buffer). Upload new videos one at a time, spread through the day.
