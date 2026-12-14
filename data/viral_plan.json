@@ -1,0 +1,216 @@
+{
+ "generated_from": "2026-11-14..2026-12-13",
+ "videos_per_day": 6,
+ "slots_per_playlist": {
+  "Excel": 4,
+  "Word": 0,
+  "PowerPoint": 0,
+  "Office": 1,
+  "Computer Tips & Tricks": 0,
+  "(rotating)": 1
+ },
+ "rotation_order": [
+  "PowerPoint",
+  "Computer Tips & Tricks",
+  "Word"
+ ],
+ "best_format": "single how-to",
+ "format_stats": {
+  "single how-to": {
+   "n": 47,
+   "views": 7211,
+   "score": 173.11000000000004,
+   "avg_views": 153.4,
+   "adj_views": 143.1,
+   "avg_score": 3.56
+  },
+  "list": {
+   "n": 58,
+   "views": 1450,
+   "score": 122.55000000000003,
+   "avg_views": 25.0,
+   "adj_views": 32.0,
+   "avg_score": 2.2
+  }
+ },
+ "hot_clusters": [
+  "date & time formulas",
+  "percentage & math formulas",
+  "IF / logic formulas",
+  "salary / attendance / business sheets",
+  "lookup formulas"
+ ],
+ "cluster_stats": {
+  "date & time formulas": {
+   "n": 9,
+   "views": 2480,
+   "score": 43.64,
+   "avg_views": 275.6,
+   "adj_views": 184.7,
+   "avg_score": 3.89
+  },
+  "percentage & math formulas": {
+   "n": 8,
+   "views": 1452,
+   "score": 39.46,
+   "avg_views": 181.5,
+   "adj_views": 132.0,
+   "avg_score": 3.87
+  },
+  "IF / logic formulas": {
+   "n": 2,
+   "views": 563,
+   "score": 13.79,
+   "avg_views": 281.5,
+   "adj_views": 122.3,
+   "avg_score": 3.63
+  },
+  "salary / attendance / business sheets": {
+   "n": 8,
+   "views": 1645,
+   "score": 31.47,
+   "avg_views": 205.6,
+   "adj_views": 144.1,
+   "avg_score": 3.37
+  },
+  "lookup formulas": {
+   "n": 3,
+   "views": 618,
+   "score": 14.33,
+   "avg_views": 206.0,
+   "adj_views": 116.2,
+   "avg_score": 3.35
+  },
+  "charts & visuals": {
+   "n": 1,
+   "views": 202,
+   "score": 5.37,
+   "avg_views": 202.0,
+   "adj_views": 95.8,
+   "avg_score": 3.1
+  },
+  "data tools (dropdown, duplicates, filter, sort)": {
+   "n": 2,
+   "views": 115,
+   "score": 4.96,
+   "avg_views": 57.5,
+   "adj_views": 77.5,
+   "avg_score": 2.75
+  },
+  "shortcut lists": {
+   "n": 49,
+   "views": 1376,
+   "score": 109.01000000000002,
+   "avg_views": 28.1,
+   "adj_views": 35.7,
+   "avg_score": 2.31
+  },
+  "other": {
+   "n": 13,
+   "views": 129,
+   "score": 23.349999999999998,
+   "avg_views": 9.9,
+   "adj_views": 37.6,
+   "avg_score": 2.18
+  },
+  "courses / lectures": {
+   "n": 10,
+   "views": 81,
+   "score": 10.280000000000001,
+   "avg_views": 8.1,
+   "adj_views": 41.2,
+   "avg_score": 1.82
+  }
+ },
+ "playlist_stats": {
+  "Excel": {
+   "n": 86,
+   "views": 8339,
+   "score": 252.88000000000008,
+   "avg_views": 97.0,
+   "adj_views": 95.7,
+   "avg_score": 2.93
+  },
+  "Office": {
+   "n": 4,
+   "views": 157,
+   "score": 12.219999999999999,
+   "avg_views": 39.2,
+   "adj_views": 68.1,
+   "avg_score": 2.9
+  },
+  "Computer Tips & Tricks": {
+   "n": 5,
+   "views": 42,
+   "score": 10.35,
+   "avg_views": 8.4,
+   "adj_views": 54.0,
+   "avg_score": 2.53
+  },
+  "Word": {
+   "n": 10,
+   "views": 123,
+   "score": 20.209999999999997,
+   "avg_views": 12.3,
+   "adj_views": 43.5,
+   "avg_score": 2.37
+  }
+ },
+ "make_more_like": [
+  {
+   "id": "RCpm4ZL3Ihw",
+   "title": "Show Date & Day Automatically in Excel 📅 Easy Trick",
+   "views": 940,
+   "retention": 92.4
+  },
+  {
+   "id": "BNckaMTyY18",
+   "title": "Convert Hours to Minutes & Seconds in Excel ⏱️ Easy Excel Formula",
+   "views": 1191,
+   "retention": 71.89
+  },
+  {
+   "id": "4AHVywldUi0",
+   "title": "Calculate Percentage in Excel 📊 Easy Percentage Formula",
+   "views": 601,
+   "retention": 148.15
+  },
+  {
+   "id": "pJYT5ceA6aM",
+   "title": "IF Formula in Excel 📊 IF Function Explained for Beginners",
+   "views": 403,
+   "retention": 74.83
+  },
+  {
+   "id": "NHX7U3L5MXI",
+   "title": "UNIQUE & COUNTIF in Excel 📊 Count Unique Values Easily",
+   "views": 327,
+   "retention": 95.77
+  },
+  {
+   "id": "RroTPr0TOz4",
+   "title": "Salary Sheet in Excel 💰 Automatic Salary Calculation (Payroll)",
+   "views": 918,
+   "retention": 46.45
+  },
+  {
+   "id": "eg9cHB0g66I",
+   "title": "Subtraction Formula in Microsoft Excel 📊 Easy Step-by-Step",
+   "views": 354,
+   "retention": 133.09
+  },
+  {
+   "id": "65dWqD10yTA",
+   "title": "XLOOKUP in Excel ✨ Find Any Data Instantly",
+   "views": 444,
+   "retention": 107.5
+  }
+ ],
+ "rules": [
+  "Prefer ONE practical task per Short ('How to X in Excel') over numbered shortcut lists — single how-tos get far more views.",
+  "Pick topics from hot_clusters; make sequels/variants of make_more_like (same problem, different case; next step; common mistake).",
+  "Title pattern of winners: '<Task> in Excel <emoji> <Easy/Automatic> <Formula/Trick>' — task keyword first.",
+  "Hook in first 2 s: show the finished result, then 'here's the formula'.",
+  "Never repeat an existing title; check the CLAUDE.md log and new_meta.json."
+ ]
+}
