@@ -16,7 +16,8 @@ Undo: original metadata of every video is in `../excelnova_metadata_backup_2026-
 Playlists reorganised to Excel / Word / PowerPoint / Office / Computer Tips & Tricks (see CLAUDE.md rule 23).
 `new_meta.json` "▶ More …" lines now point to each video's new playlist.
 - Done: Word (10) and Office (4) videos updated live.
-- To do (after 00:00 UTC 2026-12-15): Excel (86) and Computer (5) videos — only the label of the "▶ More …" line changes
+- ✅ Done 2026-12-15: Excel and Computer videos updated live (85 PUTs, all 200). 6 IDs no longer exist on YouTube (deleted by owner): 8rBMAceXmvI, _dnJaoRa0ug, 7ptzmu6XScs, LIxUIRvQglI, YikLq1Klf3I, lA9LpMqv6EA.
+- (was) To do: Excel (86) and Computer (5) videos — only the label of the "▶ More …" line changes
   ("Excel, Word & PowerPoint Tips" → "Microsoft Excel tutorials", "Tricks and Tips" → "Computer Tips & Tricks"; links unchanged).
   Fetch the LIVE snippet (videos.list, 50 ids/call), replace just that line, PUT back (keeps hand-cleaned text).
 Note: build.py still writes the old 3-playlist lines; `new_meta.json` is the source of truth now.
