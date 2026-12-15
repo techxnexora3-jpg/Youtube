@@ -1,12 +1,12 @@
-# Publish now — manual upload sheet
+# Publish now — upload status
 
-Nothing waiting. All 6 ExcelNova Shorts from 2026-12-13 were published on 2026-12-14 (5 via Zapier, 1 via Buffer). Do not upload them by hand.
+YouTube's daily upload limit was hit on 2026-12-15 after 1 upload (both Zapier and Buffer refused). Claude retries automatically (~09:30 UTC, then the next daily run). **Do not upload these by hand** unless the owner wants to.
 
-| Video | YouTube |
-|---|---|
-| 5 Word Tricks for Perfect Documents 📄 | https://youtube.com/shorts/3UT8lf3nWqc |
-| 5 PowerPoint Tricks to Save Time ⏱️ | https://youtube.com/shorts/9f5mOgjiEmU |
-| 5 Google Sheets Tricks Excel Users Should Know 📗 | https://youtube.com/shorts/C6qWpKf7Jpk |
-| 5 Hidden Keyboard Tricks You'll Use Daily ⌨️ | https://youtube.com/shorts/EfRSN1ZQ7ek |
-| 5 Excel Flash Fill Tricks (Ctrl + E) ⚡ | https://youtube.com/shorts/bEXdvOKgfWQ |
-| 5 Excel Printing Tricks Everyone Needs 🖨️ | https://youtube.com/shorts/9_enkbHKjGg |
+| Video | Playlist | Status |
+|---|---|---|
+| Calculate Percentage Increase in Excel 📈 Easy % Change Formula #shorts | Excel | ✅ https://youtube.com/shorts/kqweRHSgEiA |
+| Calculate Overtime Hours in Excel ⏰ Attendance Sheet Formula #shorts | Excel | ⏳ pending upload — `shorts/2026-12-15-excel-overtime-hours/` |
+| Calculate Age from Date of Birth in Excel 🎂 DATEDIF Formula #shorts | Excel | ⏳ pending upload — `shorts/2026-12-15-excel-age-from-date-of-birth/` |
+| Pass or Fail in Excel ✅ IF AND Formula Made Easy #shorts | Excel | ⏳ pending upload — `shorts/2026-12-15-excel-pass-fail-if-and/` |
+| Remove Duplicates in Google Sheets 🧹 UNIQUE Formula Trick #shorts | Office | ⏳ pending upload — `shorts/2026-12-15-google-sheets-remove-duplicates-unique/` |
+| How to Screenshot Part of Your Screen on Windows ✂️ Win + Shift + S #shorts | Computer Tips & Tricks | ⏳ pending upload — `shorts/2026-12-15-windows-screenshot-part-of-screen/` |
