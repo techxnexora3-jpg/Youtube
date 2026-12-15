@@ -1,0 +1,149 @@
+{
+ "kind": "howto",
+ "slug": "excel-age-from-date-of-birth",
+ "pl": [
+  "Microsoft Excel tutorials",
+  "PLM9782FyPzxw"
+ ],
+ "title": "Calculate Age from Date of Birth in Excel 🎂 DATEDIF Formula #shorts",
+ "accent": [
+  255,
+  120,
+  60
+ ],
+ "accent2": [
+  33,
+  214,
+  120
+ ],
+ "sheet": {
+  "cols": [
+   {
+    "h": "Name",
+    "w": 230
+   },
+   {
+    "h": "Date of Birth",
+    "w": 400
+   },
+   {
+    "h": "Age",
+    "w": 250
+   }
+  ],
+  "rows": [
+   [
+    "Ali",
+    "14-Mar-1995",
+    ""
+   ],
+   [
+    "Sara",
+    "20-Dec-2000",
+    ""
+   ],
+   [
+    "Usman",
+    "01-Jan-1988",
+    ""
+   ],
+   [
+    "Hina",
+    "09-Sep-2010",
+    ""
+   ],
+   [
+    "Bilal",
+    "30-Jun-2003",
+    ""
+   ]
+  ],
+  "result_col": 2,
+  "cell": "C2",
+  "formula": "=DATEDIF(B2,TODAY(),\"Y\")",
+  "results": [
+   "31",
+   "25",
+   "38",
+   "16",
+   "23"
+  ]
+ },
+ "steps": [
+  {
+   "cap": "The Problem",
+   "sub": "Find each person's age from the birth date"
+  },
+  {
+   "cap": "Click C2 & Type",
+   "formula": "=DATEDIF(B2,TODAY(),\"Y\")",
+   "type": true,
+   "sel": 0,
+   "sub": "\"Y\" = complete years"
+  },
+  {
+   "cap": "Press Enter",
+   "formula": "=DATEDIF(B2,TODAY(),\"Y\")",
+   "filled": 1,
+   "sel": 0,
+   "sub": "Ali is 31 years old"
+  },
+  {
+   "cap": "Drag Down",
+   "formula": "=DATEDIF(B2,TODAY(),\"Y\")",
+   "filled": "anim",
+   "sub": "Every age in one second"
+  },
+  {
+   "cap": "Auto Updates",
+   "formula": "=DATEDIF(B2,TODAY(),\"Y\")",
+   "filled": "all",
+   "sub": "TODAY() keeps ages up to date"
+  }
+ ],
+ "lines": [
+  "How to calculate age from date of birth in Excel. So easy!",
+  "Here are dates of birth. Let's find each person's age.",
+  "In C2 type: equals DATEDIF, B2, TODAY, and Y in quotes.",
+  "Press Enter. Ali is 31 years old!",
+  "Drag it down to get every age.",
+  "TODAY makes the ages update by themselves every day.",
+  "Save this, and subscribe to Excel Nova for daily Excel tricks!"
+ ],
+ "thumb": {
+  "line1": "AGE FROM",
+  "line2": "BIRTH DATE",
+  "badge": "DATEDIF FORMULA"
+ },
+ "desc": [
+  "Calculate age from date of birth in Excel with DATEDIF: =DATEDIF(B2,TODAY(),\"Y\").",
+  "Get the age in complete years, and it updates by itself every day.",
+  "",
+  "1️⃣ Put dates of birth in column B",
+  "2️⃣ In C2 type =DATEDIF(B2,TODAY(),\"Y\")",
+  "3️⃣ Press Enter",
+  "4️⃣ Drag the fill handle down",
+  "5️⃣ TODAY() keeps every age up to date (ages shown as of 15 Dec 2026)"
+ ],
+ "hashtags": "#shorts #excel #exceltips #datedif #excelformula #microsoftexcel #excelnova",
+ "tags": [
+  "calculate age in excel",
+  "age from date of birth excel",
+  "datedif excel",
+  "excel date formula",
+  "excel formula",
+  "excel tips",
+  "microsoft excel",
+  "excelnova"
+ ],
+ "outro": [
+  "Save this",
+  "for later!"
+ ],
+ "work_dir": ".",
+ "vo_dir": ".",
+ "out": "excel-age-from-date-of-birth.mp4",
+ "thumb_v_out": "excel-age-from-date-of-birth_thumbnail.jpg",
+ "description": "Calculate age from date of birth in Excel with DATEDIF: =DATEDIF(B2,TODAY(),\"Y\").\nGet the age in complete years, and it updates by itself every day.\n\n1️⃣ Put dates of birth in column B\n2️⃣ In C2 type =DATEDIF(B2,TODAY(),\"Y\")\n3️⃣ Press Enter\n4️⃣ Drag the fill handle down\n5️⃣ TODAY() keeps every age up to date (ages shown as of 15 Dec 2026)\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Microsoft Excel tutorials: https://www.youtube.com/playlist?list=PLM9782FyPzxw\n\n#shorts #excel #exceltips #datedif #excelformula #microsoftexcel #excelnova",
+ "playlist": "PLM9782FyPzxw"
+}

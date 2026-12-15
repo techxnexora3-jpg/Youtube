@@ -1,5 +1,5 @@
 {
- "generated_from": "2026-11-14..2026-12-13",
+ "generated_from": "2026-11-17..2026-12-14",
  "videos_per_day": 6,
  "slots_per_playlist": {
   "Excel": 4,
@@ -18,155 +18,155 @@
  "format_stats": {
   "single how-to": {
    "n": 47,
-   "views": 7211,
-   "score": 173.11000000000004,
-   "avg_views": 153.4,
-   "adj_views": 143.1,
-   "avg_score": 3.56
+   "views": 6766,
+   "score": 166.52,
+   "avg_views": 144.0,
+   "adj_views": 134.9,
+   "avg_score": 3.44
   },
   "list": {
-   "n": 58,
-   "views": 1450,
-   "score": 122.55000000000003,
-   "avg_views": 25.0,
-   "adj_views": 32.0,
-   "avg_score": 2.2
+   "n": 51,
+   "views": 1260,
+   "score": 114.03000000000002,
+   "avg_views": 24.7,
+   "adj_views": 32.5,
+   "avg_score": 2.32
   }
  },
  "hot_clusters": [
-  "date & time formulas",
   "percentage & math formulas",
+  "date & time formulas",
   "IF / logic formulas",
   "salary / attendance / business sheets",
   "lookup formulas"
  ],
  "cluster_stats": {
+  "percentage & math formulas": {
+   "n": 7,
+   "views": 1338,
+   "score": 37.64,
+   "avg_views": 191.1,
+   "adj_views": 132.9,
+   "avg_score": 4.04
+  },
   "date & time formulas": {
    "n": 9,
-   "views": 2480,
-   "score": 43.64,
-   "avg_views": 275.6,
-   "adj_views": 184.7,
-   "avg_score": 3.89
-  },
-  "percentage & math formulas": {
-   "n": 8,
-   "views": 1452,
-   "score": 39.46,
-   "avg_views": 181.5,
-   "adj_views": 132.0,
-   "avg_score": 3.87
+   "views": 2437,
+   "score": 42.279999999999994,
+   "avg_views": 270.8,
+   "adj_views": 181.9,
+   "avg_score": 3.83
   },
   "IF / logic formulas": {
    "n": 2,
-   "views": 563,
-   "score": 13.79,
-   "avg_views": 281.5,
-   "adj_views": 122.3,
-   "avg_score": 3.63
+   "views": 534,
+   "score": 14.06,
+   "avg_views": 267.0,
+   "adj_views": 118.9,
+   "avg_score": 3.7
   },
   "salary / attendance / business sheets": {
    "n": 8,
-   "views": 1645,
-   "score": 31.47,
-   "avg_views": 205.6,
-   "adj_views": 144.1,
-   "avg_score": 3.37
+   "views": 1585,
+   "score": 30.789999999999996,
+   "avg_views": 198.1,
+   "adj_views": 140.0,
+   "avg_score": 3.36
   },
   "lookup formulas": {
    "n": 3,
-   "views": 618,
-   "score": 14.33,
-   "avg_views": 206.0,
-   "adj_views": 116.2,
-   "avg_score": 3.35
+   "views": 600,
+   "score": 13.340000000000002,
+   "avg_views": 200.0,
+   "adj_views": 114.1,
+   "avg_score": 3.29
   },
   "charts & visuals": {
    "n": 1,
-   "views": 202,
-   "score": 5.37,
-   "avg_views": 202.0,
-   "adj_views": 95.8,
-   "avg_score": 3.1
+   "views": 31,
+   "score": 3.34,
+   "avg_views": 31.0,
+   "adj_views": 76.2,
+   "avg_score": 2.92
   },
   "data tools (dropdown, duplicates, filter, sort)": {
    "n": 2,
    "views": 115,
-   "score": 4.96,
+   "score": 4.97,
    "avg_views": 57.5,
-   "adj_views": 77.5,
-   "avg_score": 2.75
+   "adj_views": 77.0,
+   "avg_score": 2.79
   },
   "shortcut lists": {
-   "n": 49,
-   "views": 1376,
-   "score": 109.01000000000002,
-   "avg_views": 28.1,
-   "adj_views": 35.7,
-   "avg_score": 2.31
+   "n": 44,
+   "views": 1216,
+   "score": 103.87000000000002,
+   "avg_views": 27.6,
+   "adj_views": 36.0,
+   "avg_score": 2.44
   },
   "other": {
-   "n": 13,
-   "views": 129,
-   "score": 23.349999999999998,
-   "avg_views": 9.9,
-   "adj_views": 37.6,
-   "avg_score": 2.18
+   "n": 12,
+   "views": 113,
+   "score": 20.2,
+   "avg_views": 9.4,
+   "adj_views": 38.4,
+   "avg_score": 2.16
   },
   "courses / lectures": {
    "n": 10,
-   "views": 81,
-   "score": 10.280000000000001,
-   "avg_views": 8.1,
-   "adj_views": 41.2,
-   "avg_score": 1.82
+   "views": 57,
+   "score": 10.06,
+   "avg_views": 5.7,
+   "adj_views": 39.6,
+   "avg_score": 1.83
   }
  },
  "playlist_stats": {
   "Excel": {
-   "n": 86,
-   "views": 8339,
-   "score": 252.88000000000008,
-   "avg_views": 97.0,
-   "adj_views": 95.7,
-   "avg_score": 2.93
+   "n": 80,
+   "views": 7745,
+   "score": 238.7400000000001,
+   "avg_views": 96.8,
+   "adj_views": 95.5,
+   "avg_score": 2.97
   },
   "Office": {
    "n": 4,
-   "views": 157,
-   "score": 12.219999999999999,
-   "avg_views": 39.2,
-   "adj_views": 68.1,
-   "avg_score": 2.9
+   "views": 135,
+   "score": 11.59,
+   "avg_views": 33.8,
+   "adj_views": 65.8,
+   "avg_score": 2.87
   },
   "Computer Tips & Tricks": {
    "n": 5,
-   "views": 42,
-   "score": 10.35,
-   "avg_views": 8.4,
-   "adj_views": 54.0,
-   "avg_score": 2.53
+   "views": 39,
+   "score": 10.91,
+   "avg_views": 7.8,
+   "adj_views": 53.4,
+   "avg_score": 2.6
   },
   "Word": {
-   "n": 10,
-   "views": 123,
-   "score": 20.209999999999997,
-   "avg_views": 12.3,
-   "adj_views": 43.5,
-   "avg_score": 2.37
+   "n": 9,
+   "views": 107,
+   "score": 19.31,
+   "avg_views": 11.9,
+   "adj_views": 44.8,
+   "avg_score": 2.48
   }
  },
  "make_more_like": [
   {
    "id": "RCpm4ZL3Ihw",
    "title": "Show Date & Day Automatically in Excel 📅 Easy Trick",
-   "views": 940,
-   "retention": 92.4
+   "views": 941,
+   "retention": 92.37
   },
   {
    "id": "BNckaMTyY18",
    "title": "Convert Hours to Minutes & Seconds in Excel ⏱️ Easy Excel Formula",
-   "views": 1191,
+   "views": 1192,
    "retention": 71.89
   },
   {
@@ -182,28 +182,28 @@
    "retention": 74.83
   },
   {
+   "id": "RroTPr0TOz4",
+   "title": "Salary Sheet in Excel 💰 Automatic Salary Calculation (Payroll)",
+   "views": 923,
+   "retention": 46.45
+  },
+  {
    "id": "NHX7U3L5MXI",
    "title": "UNIQUE & COUNTIF in Excel 📊 Count Unique Values Easily",
    "views": 327,
    "retention": 95.77
   },
   {
-   "id": "RroTPr0TOz4",
-   "title": "Salary Sheet in Excel 💰 Automatic Salary Calculation (Payroll)",
-   "views": 918,
-   "retention": 46.45
-  },
-  {
-   "id": "eg9cHB0g66I",
-   "title": "Subtraction Formula in Microsoft Excel 📊 Easy Step-by-Step",
-   "views": 354,
-   "retention": 133.09
-  },
-  {
    "id": "65dWqD10yTA",
    "title": "XLOOKUP in Excel ✨ Find Any Data Instantly",
    "views": 444,
    "retention": 107.5
+  },
+  {
+   "id": "eg9cHB0g66I",
+   "title": "Subtraction Formula in Microsoft Excel 📊 Easy Step-by-Step",
+   "views": 295,
+   "retention": 101.05
   }
  ],
  "rules": [

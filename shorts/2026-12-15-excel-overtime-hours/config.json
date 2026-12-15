@@ -1,0 +1,158 @@
+{
+ "kind": "howto",
+ "slug": "excel-overtime-hours",
+ "pl": [
+  "Microsoft Excel tutorials",
+  "PLM9782FyPzxw"
+ ],
+ "title": "Calculate Overtime Hours in Excel ⏰ Attendance Sheet Formula #shorts",
+ "accent": [
+  255,
+  200,
+  0
+ ],
+ "accent2": [
+  255,
+  120,
+  60
+ ],
+ "sheet": {
+  "cols": [
+   {
+    "h": "Name",
+    "w": 200
+   },
+   {
+    "h": "Time In",
+    "w": 240
+   },
+   {
+    "h": "Time Out",
+    "w": 250
+   },
+   {
+    "h": "Overtime",
+    "w": 250
+   }
+  ],
+  "rows": [
+   [
+    "Ali",
+    "9:00 AM",
+    "7:00 PM",
+    ""
+   ],
+   [
+    "Sara",
+    "8:30 AM",
+    "5:30 PM",
+    ""
+   ],
+   [
+    "Usman",
+    "9:00 AM",
+    "4:00 PM",
+    ""
+   ],
+   [
+    "Hina",
+    "7:00 AM",
+    "6:30 PM",
+    ""
+   ],
+   [
+    "Bilal",
+    "10:00 AM",
+    "8:00 PM",
+    ""
+   ]
+  ],
+  "result_col": 3,
+  "cell": "D2",
+  "formula": "=MAX(0,(C2-B2)*24-8)",
+  "results": [
+   "2",
+   "1",
+   "0",
+   "3.5",
+   "2"
+  ]
+ },
+ "steps": [
+  {
+   "cap": "The Problem",
+   "sub": "Overtime = hours worked after 8 hours"
+  },
+  {
+   "cap": "Click D2 & Type",
+   "formula": "=MAX(0,(C2-B2)*24-8)",
+   "type": true,
+   "sel": 0,
+   "sub": "×24 turns time into hours"
+  },
+  {
+   "cap": "Press Enter",
+   "formula": "=MAX(0,(C2-B2)*24-8)",
+   "filled": 1,
+   "sel": 0,
+   "sub": "Ali: 2 hours overtime"
+  },
+  {
+   "cap": "Drag Down",
+   "formula": "=MAX(0,(C2-B2)*24-8)",
+   "filled": "anim",
+   "sub": "MAX(0, …) = no negative hours"
+  },
+  {
+   "cap": "Overtime Pay",
+   "formula": "=MAX(0,(C2-B2)*24-8)",
+   "filled": "all",
+   "sub": "Multiply by the hourly rate"
+  }
+ ],
+ "lines": [
+  "How to calculate overtime hours in Excel. Super easy!",
+  "Here are time in and time out. Overtime starts after eight hours.",
+  "Type: equals MAX, zero, comma, C2 minus B2, times twenty four, minus eight.",
+  "Press Enter. Ali worked 2 hours overtime.",
+  "Drag down. MAX with zero stops negative hours.",
+  "Multiply overtime by the hourly rate to get overtime pay.",
+  "Save this, and subscribe to Excel Nova for daily Excel tricks!"
+ ],
+ "thumb": {
+  "line1": "OVERTIME",
+  "line2": "HOURS",
+  "badge": "AUTO FORMULA"
+ },
+ "desc": [
+  "Calculate overtime hours in Excel from time in and time out: =MAX(0,(C2-B2)*24-8).",
+  "Perfect for attendance sheets and salary sheets (8-hour work day).",
+  "",
+  "1️⃣ Time In in column B, Time Out in column C",
+  "2️⃣ In D2 type =MAX(0,(C2-B2)*24-8)",
+  "3️⃣ Press Enter (×24 turns time into hours, −8 removes the normal day)",
+  "4️⃣ Drag down — MAX(0, …) shows 0 instead of negative hours",
+  "5️⃣ Multiply by the hourly rate for overtime pay"
+ ],
+ "hashtags": "#shorts #excel #exceltips #overtime #attendancesheet #microsoftexcel #excelnova",
+ "tags": [
+  "overtime calculation in excel",
+  "calculate overtime hours excel",
+  "attendance sheet excel",
+  "excel time formula",
+  "salary sheet excel",
+  "excel tips",
+  "microsoft excel",
+  "excelnova"
+ ],
+ "outro": [
+  "Save this",
+  "for later!"
+ ],
+ "work_dir": ".",
+ "vo_dir": ".",
+ "out": "excel-overtime-hours.mp4",
+ "thumb_v_out": "excel-overtime-hours_thumbnail.jpg",
+ "description": "Calculate overtime hours in Excel from time in and time out: =MAX(0,(C2-B2)*24-8).\nPerfect for attendance sheets and salary sheets (8-hour work day).\n\n1️⃣ Time In in column B, Time Out in column C\n2️⃣ In D2 type =MAX(0,(C2-B2)*24-8)\n3️⃣ Press Enter (×24 turns time into hours, −8 removes the normal day)\n4️⃣ Drag down — MAX(0, …) shows 0 instead of negative hours\n5️⃣ Multiply by the hourly rate for overtime pay\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Microsoft Excel tutorials: https://www.youtube.com/playlist?list=PLM9782FyPzxw\n\n#shorts #excel #exceltips #overtime #attendancesheet #microsoftexcel #excelnova",
+ "playlist": "PLM9782FyPzxw"
+}

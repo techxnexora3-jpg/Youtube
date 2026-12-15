@@ -92,8 +92,12 @@ ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "
                        "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "medium",
                        "-crf", "16", "-pix_fmt", "yuv420p", f"{OUT}/video.mp4"], stdin=subprocess.PIPE)
 
+TH = Image.open(C["thumb_v_out"]).convert("RGBA").resize((W, H)) if C.get("thumb_first") and _os.path.exists(C["thumb_v_out"]) else None  # rule 31: first frame = thumbnail
 for n in range(N):
     t = n / FPS
+    if TH is not None and t < INTRO:
+        _b = bg.convert("RGBA"); _f = ease((t - (INTRO - 0.35)) / 0.35)
+        ff.stdin.write((Image.blend(TH, _b, _f) if _f > 0 else TH).convert("RGB").tobytes()); continue
     img = bg.copy().convert("RGBA")
     d = ImageDraw.Draw(img)
     for (px, py, sp, r) in parts:

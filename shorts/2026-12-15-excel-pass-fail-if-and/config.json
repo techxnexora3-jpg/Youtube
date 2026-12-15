@@ -1,0 +1,171 @@
+{
+ "kind": "howto",
+ "slug": "excel-pass-fail-if-and",
+ "pl": [
+  "Microsoft Excel tutorials",
+  "PLM9782FyPzxw"
+ ],
+ "title": "Pass or Fail in Excel ✅ IF AND Formula Made Easy #shorts",
+ "accent": [
+  60,
+  140,
+  255
+ ],
+ "accent2": [
+  33,
+  214,
+  120
+ ],
+ "sheet": {
+  "cols": [
+   {
+    "h": "Student",
+    "w": 240
+   },
+   {
+    "h": "Maths",
+    "w": 200
+   },
+   {
+    "h": "English",
+    "w": 220
+   },
+   {
+    "h": "Result",
+    "w": 260
+   }
+  ],
+  "rows": [
+   [
+    "Ali",
+    "75",
+    "62",
+    ""
+   ],
+   [
+    "Sara",
+    "38",
+    "90",
+    ""
+   ],
+   [
+    "Usman",
+    "55",
+    "41",
+    ""
+   ],
+   [
+    "Hina",
+    "40",
+    "40",
+    ""
+   ],
+   [
+    "Bilal",
+    "82",
+    "35",
+    ""
+   ]
+  ],
+  "result_col": 3,
+  "cell": "D2",
+  "formula": "=IF(AND(B2>=40,C2>=40),\"Pass\",\"Fail\")",
+  "results": [
+   "Pass",
+   "Fail",
+   "Pass",
+   "Pass",
+   "Fail"
+  ],
+  "color_map": {
+   "Pass": [
+    16,
+    150,
+    70
+   ],
+   "Fail": [
+    220,
+    40,
+    50
+   ]
+  }
+ },
+ "steps": [
+  {
+   "cap": "The Problem",
+   "sub": "Pass only if BOTH marks are 40 or more"
+  },
+  {
+   "cap": "Click D2 & Type",
+   "formula": "=IF(AND(B2>=40,C2>=40),\"Pass\",\"Fail\")",
+   "type": true,
+   "sel": 0,
+   "sub": "AND = every condition must be true"
+  },
+  {
+   "cap": "Press Enter",
+   "formula": "=IF(AND(B2>=40,C2>=40),\"Pass\",\"Fail\")",
+   "filled": 1,
+   "sel": 0,
+   "sub": "Ali passed both subjects"
+  },
+  {
+   "cap": "Drag Down",
+   "formula": "=IF(AND(B2>=40,C2>=40),\"Pass\",\"Fail\")",
+   "filled": "anim",
+   "sub": "Sara: 38 in Maths → Fail"
+  },
+  {
+   "cap": "Your Pass Mark",
+   "formula": "=IF(AND(B2>=40,C2>=40),\"Pass\",\"Fail\")",
+   "filled": "all",
+   "sub": "Change 40 to any pass mark"
+  }
+ ],
+ "lines": [
+  "Pass or fail in Excel with one IF formula. Watch!",
+  "A student passes only if both marks are forty or more.",
+  "Type: equals IF, AND, B2 at least forty, C2 at least forty, Pass, else Fail.",
+  "Press Enter. Ali passed!",
+  "Drag down. Sara failed with thirty eight in maths.",
+  "AND checks every condition. Change forty to your pass mark.",
+  "Save this, and subscribe to Excel Nova for daily Excel tricks!"
+ ],
+ "thumb": {
+  "line1": "PASS OR",
+  "line2": "FAIL?",
+  "badge": "IF + AND FORMULA",
+  "formula": "=IF(AND(B2>=40,C2>=40),\"Pass\",\"Fail\")"
+ },
+ "desc": [
+  "Pass or Fail in Excel with IF and AND: a student passes only when every mark reaches the pass mark.",
+  "One formula for result sheets, marks sheets and grade sheets.",
+  "",
+  "1️⃣ Marks in columns B and C",
+  "2️⃣ In D2 type the IF + AND formula shown in the video (B2 and C2 greater than or equal to 40 → \"Pass\", else \"Fail\")",
+  "3️⃣ Press Enter",
+  "4️⃣ Drag the fill handle down",
+  "5️⃣ Change 40 to your own pass mark"
+ ],
+ "hashtags": "#shorts #excel #exceltips #iffunction #excelformula #microsoftexcel #excelnova",
+ "tags": [
+  "pass or fail in excel",
+  "if and formula excel",
+  "if function excel",
+  "excel result sheet",
+  "excel formula",
+  "excel tips",
+  "microsoft excel",
+  "excelnova"
+ ],
+ "outro": [
+  "Save this",
+  "for later!"
+ ],
+ "work_dir": ".",
+ "vo_dir": ".",
+ "out": "excel-pass-fail-if-and.mp4",
+ "thumb_v_out": "excel-pass-fail-if-and_thumbnail.jpg",
+ "description": "Pass or Fail in Excel with IF and AND: a student passes only when every mark reaches the pass mark.\nOne formula for result sheets, marks sheets and grade sheets.\n\n1️⃣ Marks in columns B and C\n2️⃣ In D2 type the IF + AND formula shown in the video (B2 and C2 greater than or equal to 40 → \"Pass\", else \"Fail\")\n3️⃣ Press Enter\n4️⃣ Drag the fill handle down\n5️⃣ Change 40 to your own pass mark\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Microsoft Excel tutorials: https://www.youtube.com/playlist?list=PLM9782FyPzxw\n\n#shorts #excel #exceltips #iffunction #excelformula #microsoftexcel #excelnova",
+ "playlist": "PLM9782FyPzxw"
+}

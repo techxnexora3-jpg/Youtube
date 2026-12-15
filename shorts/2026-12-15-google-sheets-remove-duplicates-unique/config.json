@@ -1,0 +1,149 @@
+{
+ "kind": "howto",
+ "slug": "google-sheets-remove-duplicates-unique",
+ "pl": [
+  "Microsoft Office tutorials",
+  "PLcC74oyr1w_I"
+ ],
+ "title": "Remove Duplicates in Google Sheets 🧹 UNIQUE Formula Trick #shorts",
+ "accent": [
+  52,
+  168,
+  83
+ ],
+ "accent2": [
+  255,
+  200,
+  0
+ ],
+ "sheet": {
+  "cols": [
+   {
+    "h": "City",
+    "w": 430
+   },
+   {
+    "h": "Unique List",
+    "w": 430
+   }
+  ],
+  "rows": [
+   [
+    "Lahore",
+    ""
+   ],
+   [
+    "Dubai",
+    ""
+   ],
+   [
+    "Lahore",
+    ""
+   ],
+   [
+    "Riyadh",
+    ""
+   ],
+   [
+    "Dubai",
+    ""
+   ],
+   [
+    "Karachi",
+    ""
+   ],
+   [
+    "Riyadh",
+    ""
+   ]
+  ],
+  "result_col": 1,
+  "cell": "B2",
+  "formula": "=UNIQUE(A2:A8)",
+  "results": [
+   "Lahore",
+   "Dubai",
+   "Riyadh",
+   "Karachi",
+   "",
+   "",
+   ""
+  ]
+ },
+ "steps": [
+  {
+   "cap": "The Problem",
+   "sub": "This list has repeated cities"
+  },
+  {
+   "cap": "Click B2 & Type",
+   "formula": "=UNIQUE(A2:A8)",
+   "type": true,
+   "sel": 0,
+   "sub": "A2:A8 = the list with repeats"
+  },
+  {
+   "cap": "Press Enter",
+   "formula": "=UNIQUE(A2:A8)",
+   "filled": "all",
+   "sel": 0,
+   "sub": "The list spills down by itself"
+  },
+  {
+   "cap": "No Dragging!",
+   "formula": "=UNIQUE(A2:A8)",
+   "filled": "all",
+   "sub": "Each city shows only once"
+  },
+  {
+   "cap": "Excel Too",
+   "formula": "=UNIQUE(A2:A8)",
+   "filled": "all",
+   "sub": "Same formula in Excel 365"
+  }
+ ],
+ "lines": [
+  "How to remove duplicates in Google Sheets with one formula!",
+  "This list of cities has repeats. Let's get each city once.",
+  "Click B2 and type: equals UNIQUE, A2 colon A8.",
+  "Press Enter. The unique list spills down by itself.",
+  "No dragging needed. Every city shows only once.",
+  "The same UNIQUE formula also works in Excel 365.",
+  "Save this, and subscribe to Excel Nova for daily Excel tricks!"
+ ],
+ "thumb": {
+  "line1": "REMOVE",
+  "line2": "DUPLICATES",
+  "badge": "GOOGLE SHEETS"
+ },
+ "desc": [
+  "Remove duplicates in Google Sheets with the UNIQUE formula: =UNIQUE(A2:A8).",
+  "Get a clean list where every value shows only once — no menus, no dragging.",
+  "",
+  "1️⃣ Your list with repeats is in A2:A8",
+  "2️⃣ In B2 type =UNIQUE(A2:A8)",
+  "3️⃣ Press Enter — the unique list spills down",
+  "4️⃣ Change the list and the result updates by itself",
+  "5️⃣ The same formula works in Excel 365 / Excel 2021"
+ ],
+ "hashtags": "#shorts #googlesheets #spreadsheet #uniqueformula #exceltips #excelnova",
+ "tags": [
+  "remove duplicates google sheets",
+  "unique formula google sheets",
+  "google sheets tips",
+  "unique function",
+  "google sheets formula",
+  "spreadsheet tips",
+  "excelnova"
+ ],
+ "outro": [
+  "Save this",
+  "for later!"
+ ],
+ "work_dir": ".",
+ "vo_dir": ".",
+ "out": "google-sheets-remove-duplicates-unique.mp4",
+ "thumb_v_out": "google-sheets-remove-duplicates-unique_thumbnail.jpg",
+ "description": "Remove duplicates in Google Sheets with the UNIQUE formula: =UNIQUE(A2:A8).\nGet a clean list where every value shows only once — no menus, no dragging.\n\n1️⃣ Your list with repeats is in A2:A8\n2️⃣ In B2 type =UNIQUE(A2:A8)\n3️⃣ Press Enter — the unique list spills down\n4️⃣ Change the list and the result updates by itself\n5️⃣ The same formula works in Excel 365 / Excel 2021\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Microsoft Office tutorials: https://www.youtube.com/playlist?list=PLcC74oyr1w_I\n\n#shorts #googlesheets #spreadsheet #uniqueformula #exceltips #excelnova",
+ "playlist": "PLcC74oyr1w_I"
+}
