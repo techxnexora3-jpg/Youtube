@@ -95,34 +95,40 @@ Order: most-viewed videos first. Spread over 3 days because of the Zapier 250 ca
 | 76 | 3 | CIp0a-_cmxA | Short | 🔥 **REMOVE DUPLICATES IN EXCEL ¦ Clean Your Data Instantly!* | ✅ set 2026-12-14 (owner asked) |
 | 77 | 3 | z8aVIy6pKSA | 16:9 | 📊 How to Create & Format Tables in Excel ¦ Excel for Beginne | ✅ set 2026-12-14 (owner asked) |
 | 78 | 3 | aWpzyXqEu2w | Short | **Microsoft Excel X Keys ¦ Complete Keyboard Shortcuts ¦ Exc | ✅ set 2026-12-14 (owner asked) |
-| 79 | 3 | F2PoxtuiKRo | Short | 🔍 **Learn XLOOKUP Formula in Microsoft Excel!** 📊 | ⏳ pending |
-| 80 | 3 | B15jmdaFAxY | 16:9 | Excel Basic Formulas for Beginners ¦ Easy Excel Tutorial ¦ L | ⏳ pending |
-| 81 | 3 | JJt2-vpyniA | Short | Microsoft Excel & Microsoft Office Tutorials. | ⏳ pending |
-| 82 | 3 | JfobiouvXKo | Short | **Microsoft Excel CTRL Shortcut Keys ¦ CTRL + A to Z Complet | ⏳ pending |
-| 83 | 3 | ccuKAzYrtdY | Short | SUMIF Formula in Excel for Beginners 🔥 ¦ Learn Excel Easily  | ⏳ pending |
-| 84 | 3 | tzyX-TsXhhs | 16:9 | How to Insert Rows & Columns in Excel ¦ Easy Excel Tutorial | ⏳ pending |
-| 85 | 3 | mfA58fghuXU | 16:9 | How to Create & Format Tables in Excel ¦ Excel for Beginners | ⏳ pending |
-| 86 | 3 | PiDrPFpKhYc | Short | Microsoft Excel Ctrl Shortcut Keys for Beginners ¦ Excel Tip | ⏳ pending |
-| 87 | 3 | LaHnOOW4Uxo | Short | Learn how to use the **POWER Function in Microsoft Excel** w | ⏳ pending |
-| 88 | 3 | evMRi6iqK24 | Short | RUNNING TOTAL IN EXCEL ¦ Automatic Running Total Formula ¦ E | ⏳ pending |
-| 89 | 3 | 0uQW7SFDvJU | 16:9 | Excel Cell Formatting Tutorial ¦ Font, Border, Color & Align | ⏳ pending |
-| 90 | 3 | scQUQ48v6YQ | Short | 📊 ALT + Excel Shortcut Keys ¦ Excel Tips & Tricks for Beginn | ⏳ pending |
-| 91 | 3 | P_TtyClDrcU | Short | PRO DASHBOARD 📊 ¦ ExcelNova | ⏳ pending |
-| 92 | 3 | YikLq1Klf3I | 16:9 | 📊 Excel Shortcut Keys ¦ Excel Keyboard Shortcuts for Beginne | ⏳ pending |
-| 93 | 3 | OIvX7gEXrgQ | Short | 💰 **Struggling with Calculating Bonuses in Excel?** 😓📊 | ⏳ pending |
-| 94 | 3 | 78C5jr-2RSE | Short | 📊 20 Important Excel Formulas Everyone Should Know! 🚀 | ⏳ pending |
-| 95 | 3 | PzZ0wfRFRL8 | Short | AUTO BONUS IN EXCEL 💰 ¦ ExcelNova ¦ Easy Excel Formula & Aut | ⏳ pending |
-| 96 | 3 | jFrPocQARrM | Short | 🚀 **Master Excel Shortcuts and Boost Your Productivity!** 📊 | ⏳ pending |
-| 97 | 3 | lA9LpMqv6EA | 16:9 | Excel Shortcut Keys ¦ 20+ Excel Keyboard Shortcuts You Must  | ⏳ pending |
-| 98 | 3 | LIxUIRvQglI | 16:9 | Excel Shortcut Keys for Beginners ¦ Learn Excel Faster ¦ Exc | ⏳ pending |
-| 99 | 3 | OA9PGDJfv7g | 16:9 | 📊 How to Sort & Filter Data in Excel ¦ Complete Beginner Tut | ⏳ pending |
-| 100 | 3 | hUBcPiTW0yg | Short | 1How to Move Columns in Excel Quickly ¦ Excel Column Move Sh | ⏳ pending |
-| 101 | 3 | ZsJBfYw6c6o | Short | # 10 Excel Shortcuts You Must Know! 🚀 ¦ ExcelNova | ⏳ pending |
-| 102 | 3 | 7ptzmu6XScs | 16:9 | 📊 *30 Excel Formulas You Should Know!* 💻✨ | ⏳ pending |
-| 103 | 3 | mVeZHLvhvxQ | 16:9 | 🚀 **Microsoft Word Shortcut Keys for Beginners ¦ 10 Shortcut | ⏳ pending |
-| 104 | 3 | _dnJaoRa0ug | 16:9 | 50 Most Useful Excel Formulas for Beginners 📊 ¦ Microsoft Ex | ⏳ pending |
-| 105 | 3 | 8rBMAceXmvI | 16:9 | 📊 30 Important CTRL Shortcut Keys in Excel ¦ Excel Tips & Tr | ⏳ pending |
+| 79 | 3 | F2PoxtuiKRo | Short | 🔍 **Learn XLOOKUP Formula in Microsoft Excel!** 📊 | ✅ set 2026-12-15 |
+| 80 | 3 | B15jmdaFAxY | 16:9 | Excel Basic Formulas for Beginners ¦ Easy Excel Tutorial ¦ L | ✅ set 2026-12-15 |
+| 81 | 3 | JJt2-vpyniA | Short | Microsoft Excel & Microsoft Office Tutorials. | ✅ set 2026-12-15 |
+| 82 | 3 | JfobiouvXKo | Short | **Microsoft Excel CTRL Shortcut Keys ¦ CTRL + A to Z Complet | ✅ set 2026-12-15 |
+| 83 | 3 | ccuKAzYrtdY | Short | SUMIF Formula in Excel for Beginners 🔥 ¦ Learn Excel Easily  | ✅ set 2026-12-15 |
+| 84 | 3 | tzyX-TsXhhs | 16:9 | How to Insert Rows & Columns in Excel ¦ Easy Excel Tutorial | ✅ set 2026-12-15 |
+| 85 | 3 | mfA58fghuXU | 16:9 | How to Create & Format Tables in Excel ¦ Excel for Beginners | ✅ set 2026-12-15 |
+| 86 | 3 | PiDrPFpKhYc | Short | Microsoft Excel Ctrl Shortcut Keys for Beginners ¦ Excel Tip | ✅ set 2026-12-15 |
+| 87 | 3 | LaHnOOW4Uxo | Short | Learn how to use the **POWER Function in Microsoft Excel** w | ✅ set 2026-12-15 |
+| 88 | 3 | evMRi6iqK24 | Short | RUNNING TOTAL IN EXCEL ¦ Automatic Running Total Formula ¦ E | ✅ set 2026-12-15 |
+| 89 | 3 | 0uQW7SFDvJU | 16:9 | Excel Cell Formatting Tutorial ¦ Font, Border, Color & Align | ✅ set 2026-12-15 |
+| 90 | 3 | scQUQ48v6YQ | Short | 📊 ALT + Excel Shortcut Keys ¦ Excel Tips & Tricks for Beginn | ✅ set 2026-12-15 |
+| 91 | 3 | P_TtyClDrcU | Short | PRO DASHBOARD 📊 ¦ ExcelNova | ✅ set 2026-12-15 |
+| 92 | 3 | YikLq1Klf3I | 16:9 | 📊 Excel Shortcut Keys ¦ Excel Keyboard Shortcuts for Beginne | ⛔ video no longer on YouTube (deleted) — skipped |
+| 93 | 3 | OIvX7gEXrgQ | Short | 💰 **Struggling with Calculating Bonuses in Excel?** 😓📊 | ✅ set 2026-12-15 |
+| 94 | 3 | 78C5jr-2RSE | Short | 📊 20 Important Excel Formulas Everyone Should Know! 🚀 | ✅ set 2026-12-15 |
+| 95 | 3 | PzZ0wfRFRL8 | Short | AUTO BONUS IN EXCEL 💰 ¦ ExcelNova ¦ Easy Excel Formula & Aut | ✅ set 2026-12-15 |
+| 96 | 3 | jFrPocQARrM | Short | 🚀 **Master Excel Shortcuts and Boost Your Productivity!** 📊 | ✅ set 2026-12-15 |
+| 97 | 3 | lA9LpMqv6EA | 16:9 | Excel Shortcut Keys ¦ 20+ Excel Keyboard Shortcuts You Must  | ⛔ video no longer on YouTube (deleted) — skipped |
+| 98 | 3 | LIxUIRvQglI | 16:9 | Excel Shortcut Keys for Beginners ¦ Learn Excel Faster ¦ Exc | ⛔ video no longer on YouTube (deleted) — skipped |
+| 99 | 3 | OA9PGDJfv7g | 16:9 | 📊 How to Sort & Filter Data in Excel ¦ Complete Beginner Tut | ✅ set 2026-12-15 |
+| 100 | 3 | hUBcPiTW0yg | Short | 1How to Move Columns in Excel Quickly ¦ Excel Column Move Sh | ✅ set 2026-12-15 |
+| 101 | 3 | ZsJBfYw6c6o | Short | # 10 Excel Shortcuts You Must Know! 🚀 ¦ ExcelNova | ✅ set 2026-12-15 |
+| 102 | 3 | 7ptzmu6XScs | 16:9 | 📊 *30 Excel Formulas You Should Know!* 💻✨ | ⛔ video no longer on YouTube (deleted) — skipped |
+| 103 | 3 | mVeZHLvhvxQ | 16:9 | 🚀 **Microsoft Word Shortcut Keys for Beginners ¦ 10 Shortcut | ⛔ video no longer on YouTube (deleted) — skipped |
+| 104 | 3 | _dnJaoRa0ug | 16:9 | 50 Most Useful Excel Formulas for Beginners 📊 ¦ Microsoft Ex | ⛔ video no longer on YouTube (deleted) — skipped |
+| 105 | 3 | 8rBMAceXmvI | 16:9 | 📊 30 Important CTRL Shortcut Keys in Excel ¦ Excel Tips & Tr | ⛔ video no longer on YouTube (deleted) — skipped |
 
 
 ## Shorts covers (manual)
 The API cannot change the Shorts-feed cover (oar2). The owner changes the 90 Shorts covers by hand using `README.md` / `change_covers.html` in this folder.
+
+
+## 2026-12-15
+- Last 20 thumbnails set via API (all 98 videos still on YouTube now have the new thumbnail).
+- 7 long videos are no longer on YouTube (videos.list returns nothing, thumbnails.set says not found): YikLq1Klf3I, lA9LpMqv6EA, LIxUIRvQglI, 7ptzmu6XScs, _dnJaoRa0ug, 8rBMAceXmvI, mVeZHLvhvxQ.
+- Shorts cover (oar2) check for the 13 hand-changed Shorts: still the old cover for all 13 (mean diff 94–166). No more manual cover work.
