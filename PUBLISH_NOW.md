@@ -1,12 +1,12 @@
 # Publish now — upload status
 
-Nothing waiting. All 6 ExcelNova Shorts from 2026-12-15 are published (1 via Buffer at 06:26, 5 via Zapier at ~13:10 Riyadh). Do not upload them by hand.
+2026-12-16: all 6 new Shorts are made and waiting. YouTube's daily upload limit (both Zapier and Buffer) blocked uploads at 06:40 Riyadh — yesterday's last 5 uploads were at ~13:10 Riyadh. Claude retries automatically at 13:20 Riyadh. **Do not upload these by hand.**
 
-| Video | Playlist | YouTube |
+| Video | Playlist | Status |
 |---|---|---|
-| Calculate Percentage Increase in Excel 📈 Easy % Change Formula #shorts | Excel | https://youtube.com/shorts/kqweRHSgEiA |
-| Calculate Overtime Hours in Excel ⏰ Attendance Sheet Formula #shorts | Excel | https://youtube.com/shorts/atn0XRRhE3w |
-| Calculate Age from Date of Birth in Excel 🎂 DATEDIF Formula #shorts | Excel | https://youtube.com/shorts/5l8pVtjuvsg |
-| Pass or Fail in Excel ✅ IF AND Formula Made Easy #shorts | Excel | https://youtube.com/shorts/J85dhwihy2M |
-| Remove Duplicates in Google Sheets 🧹 UNIQUE Formula Trick #shorts | Office | https://youtube.com/shorts/ZODmLB6ih6k |
-| How to Screenshot Part of Your Screen on Windows ✂️ Win + Shift + S #shorts | Computer Tips & Tricks | https://youtube.com/shorts/DQNXad7HPqc |
+| Count Working Days Between Two Dates in Excel 📅 NETWORKDAYS #shorts | Excel | ⏳ pending upload — `shorts/2026-12-16-excel-working-days-networkdays/` |
+| Wi-Fi Connected but No Internet? Try These 5 Fixes 🌐 #shorts | Computer Tips & Tricks | ⏳ pending upload — `shorts/2026-12-16-fix-wifi-no-internet/` |
+| Calculate Discount Price in Excel 🏷️ Easy Percentage Formula #shorts | Excel | ⏳ pending upload — `shorts/2026-12-16-excel-discount-price/` |
+| VLOOKUP in Excel 🔍 Find Price by Product Code (Easy) #shorts | Excel | ⏳ pending upload — `shorts/2026-12-16-excel-vlookup-price-by-code/` |
+| Count Present Days in Excel ✅ Attendance Sheet COUNTIF Formula #shorts | Excel | ⏳ pending upload — `shorts/2026-12-16-excel-attendance-countif/` |
+| Remove Background from a Picture in PowerPoint 🖼️ No App Needed #shorts | PowerPoint | ⏳ pending upload — `shorts/2026-12-16-powerpoint-remove-background/` |
