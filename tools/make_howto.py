@@ -168,6 +168,16 @@ def glow(img, y, s, font_size, color, alpha):
     ld.text(((W - w) / 2, y), s, font=font, fill=color + (int(255 * alpha),))
     bl = layer.filter(ImageFilter.GaussianBlur(14)); img.alpha_composite(bl); img.alpha_composite(layer)
 
+def hook_bar(img, y):
+    """Thumbnail hook (white line1 + yellow line2, thick dark stroke) — so any frame works as the Shorts cover."""
+    if not C.get("hook_bar", True): return
+    T = C["thumb"]; d = ImageDraw.Draw(img)
+    fs = 100
+    while max(d.textlength(T["line1"], font=F(X, fs)), d.textlength(T["line2"], font=F(X, fs))) > 1000 and fs > 40: fs -= 4
+    for k, (s, col) in enumerate(((T["line1"], (255, 255, 255)), (T["line2"], YEL))):
+        w = d.textlength(s, font=F(X, fs))
+        d.text(((W - w) / 2, y + k * (fs + 12)), s, font=F(X, fs), fill=col, stroke_width=9, stroke_fill=(10, 10, 20))
+
 _gcache = {}
 def gimg(**k):
     key = json.dumps(k, sort_keys=True)
@@ -215,9 +225,11 @@ for n in range(N):
             sf_ = fit(d, sub, B, 54, 1000); sw = d.textlength(sub, font=sf_)
             col = tuple(int(15 + (c - 15) * b) for c in YEL)
             d.text(((W - sw) / 2, GY + GH + 50), sub, font=sf_, fill=col)
+        hook_bar(img, 1515)  # YouTube picks the Shorts-shelf cover from the MIDDLE of the video -> every frame carries the hook
+        d = ImageDraw.Draw(img)
         for k in range(5):
             x0 = W / 2 - 2 * 60 + k * 60
-            d.ellipse([x0 - 12, 1700 - 12, x0 + 12, 1700 + 12], fill=GREEN if k <= i else (40, 55, 80))
+            d.ellipse([x0 - 12, 1790 - 12, x0 + 12, 1790 + 12], fill=GREEN if k <= i else (40, 55, 80))
     else:
         lt = t - STARTS[6]; img = BG.copy(); a = ease(lt / 0.5)
         glow(img, 560, C["outro"][0], 104, WHITE, a); glow(img, 690, C["outro"][1], 96, GREEN, a)

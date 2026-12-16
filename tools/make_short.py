@@ -136,6 +136,12 @@ for n in range(N):
         d = ImageDraw.Draw(img)
         c = ease((lt - 1.1) / 0.6) * out
         ctext(d, 1170, sub, F(R, 52), mix(DIM, c))
+        # hook title (thumbnail line1/line2): YouTube picks the Shorts-shelf cover from the middle of the video
+        if C.get("hook_bar", True) and "thumb" in C:
+            _T = C["thumb"]; _fs = 96
+            while max(d.textlength(_T["line1"], font=F(X, _fs)), d.textlength(_T["line2"], font=F(X, _fs))) > 1000 and _fs > 40: _fs -= 4
+            for _k, (_s, _c) in enumerate(((_T["line1"], (255, 255, 255)), (_T["line2"], (255, 221, 0)))):
+                d.text(((W - d.textlength(_s, font=F(X, _fs))) / 2, 1640 + _k * (_fs + 12)), _s, font=F(X, _fs), fill=_c, stroke_width=9, stroke_fill=(10, 10, 20))
         # progress dots
         for k in range(5):
             x0 = W / 2 - 2 * 60 + k * 60
