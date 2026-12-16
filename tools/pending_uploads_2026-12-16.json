@@ -1,47 +1,71 @@
 {
- "done": [],
- "pending": [
+ "done": [
   {
    "slug": "excel-working-days-networkdays",
    "title": "Count Working Days Between Two Dates in Excel 📅 NETWORKDAYS #shorts",
    "playlist": "PLM9782FyPzxw",
    "folder": "shorts/2026-12-16-excel-working-days-networkdays",
-   "status": "pending upload"
+   "status": "published",
+   "id": "sTd-ibRfILc",
+   "via": "Zapier",
+   "playlist_added": true,
+   "thumbnail": "vertical verified"
   },
   {
    "slug": "fix-wifi-no-internet",
    "title": "Wi-Fi Connected but No Internet? Try These 5 Fixes 🌐 #shorts",
    "playlist": "PLLixvGopgLnE",
    "folder": "shorts/2026-12-16-fix-wifi-no-internet",
-   "status": "pending upload"
+   "status": "published",
+   "id": "YjUg1hKpcss",
+   "via": "Zapier",
+   "playlist_added": true,
+   "thumbnail": "vertical verified"
   },
   {
    "slug": "excel-discount-price",
    "title": "Calculate Discount Price in Excel 🏷️ Easy Percentage Formula #shorts",
    "playlist": "PLM9782FyPzxw",
    "folder": "shorts/2026-12-16-excel-discount-price",
-   "status": "pending upload"
+   "status": "published",
+   "id": "0W9PPgH0Fyk",
+   "via": "Zapier",
+   "playlist_added": true,
+   "thumbnail": "vertical verified"
   },
   {
    "slug": "excel-vlookup-price-by-code",
    "title": "VLOOKUP in Excel 🔍 Find Price by Product Code (Easy) #shorts",
    "playlist": "PLM9782FyPzxw",
    "folder": "shorts/2026-12-16-excel-vlookup-price-by-code",
-   "status": "pending upload"
+   "status": "published",
+   "id": "2MCfRDbsf_E",
+   "via": "Zapier",
+   "playlist_added": true,
+   "thumbnail": "vertical verified"
   },
   {
    "slug": "excel-attendance-countif",
    "title": "Count Present Days in Excel ✅ Attendance Sheet COUNTIF Formula #shorts",
    "playlist": "PLM9782FyPzxw",
    "folder": "shorts/2026-12-16-excel-attendance-countif",
-   "status": "pending upload"
+   "status": "published",
+   "id": "O7SBhctjZA4",
+   "via": "Zapier",
+   "playlist_added": true,
+   "thumbnail": "vertical verified"
   },
   {
    "slug": "powerpoint-remove-background",
    "title": "Remove Background from a Picture in PowerPoint 🖼️ No App Needed #shorts",
    "playlist": "PLWacXjacei-A",
    "folder": "shorts/2026-12-16-powerpoint-remove-background",
-   "status": "pending upload"
+   "status": "published",
+   "id": "EFvO5e2jqVQ",
+   "via": "Buffer",
+   "playlist_added": true,
+   "thumbnail": "vertical verified"
   }
- ]
+ ],
+ "pending": []
 }
