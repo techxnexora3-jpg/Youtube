@@ -1,0 +1,98 @@
+{
+ "kind": "list",
+ "slug": "fix-wifi-no-internet",
+ "pl": [
+  "Computer Tips & Tricks",
+  "PLLixvGopgLnE"
+ ],
+ "title": "Wi-Fi Connected but No Internet? Try These 5 Fixes 🌐 #shorts",
+ "accent": [
+  0,
+  200,
+  255
+ ],
+ "accent2": [
+  255,
+  80,
+  80
+ ],
+ "thumb_first": true,
+ "intro": [
+  "NO INTERNET?",
+  "5 QUICK",
+  "fixes"
+ ],
+ "tips": [
+  [
+   "Router",
+   "Restart Router",
+   "Unplug it for 30 seconds"
+  ],
+  [
+   "Forget",
+   "Reconnect Wi-Fi",
+   "Forget the network, join again"
+  ],
+  [
+   "Troubleshoot",
+   "Troubleshooter",
+   "Run the network troubleshooter"
+  ],
+  [
+   "ipconfig /flushdns",
+   "Flush DNS",
+   "Type it in Command Prompt"
+  ],
+  [
+   "Network Reset",
+   "Network Reset",
+   "Settings → Network → Advanced"
+  ]
+ ],
+ "lines": [
+  "Wi-Fi connected but no internet? Try these five fixes!",
+  "One. Unplug your router for thirty seconds.",
+  "Two. Forget the Wi-Fi network and join again.",
+  "Three. Run the network troubleshooter.",
+  "Four. In Command Prompt type: ipconfig slash flushdns.",
+  "Five. Use Network reset in advanced network settings.",
+  "Which fix worked for you? Comment below, and subscribe to Excel Nova!"
+ ],
+ "outro": [
+  "Which fix",
+  "worked for you?"
+ ],
+ "thumb": {
+  "line1": "NO INTERNET?",
+  "line2": "FIX IT NOW",
+  "badge": "5 FIXES",
+  "v_keys": [
+   "ipconfig /flushdns"
+  ]
+ },
+ "desc": [
+  "Wi-Fi connected but no internet on Windows 10 or Windows 11? Try these 5 quick fixes.",
+  "",
+  "1️⃣ Restart the router: unplug it for 30 seconds",
+  "2️⃣ Forget the Wi-Fi network and connect again",
+  "3️⃣ Run the network troubleshooter (Settings → System → Troubleshoot)",
+  "4️⃣ Flush DNS: open Command Prompt and type ipconfig /flushdns",
+  "5️⃣ Network reset: Settings → Network & internet → Advanced network settings → Network reset"
+ ],
+ "hashtags": "#shorts #wifi #nointernet #pcfix #windows11 #windowstips #excelnova",
+ "tags": [
+  "wifi connected but no internet",
+  "no internet access fix",
+  "wifi not working windows",
+  "flush dns",
+  "network reset windows 11",
+  "pc fix",
+  "excelnova"
+ ],
+ "work_dir": ".",
+ "vo_dir": ".",
+ "out": "fix-wifi-no-internet.mp4",
+ "thumb_v_out": "fix-wifi-no-internet_thumbnail.jpg",
+ "description": "Wi-Fi connected but no internet on Windows 10 or Windows 11? Try these 5 quick fixes.\n\n1️⃣ Restart the router: unplug it for 30 seconds\n2️⃣ Forget the Wi-Fi network and connect again\n3️⃣ Run the network troubleshooter (Settings → System → Troubleshoot)\n4️⃣ Flush DNS: open Command Prompt and type ipconfig /flushdns\n5️⃣ Network reset: Settings → Network & internet → Advanced network settings → Network reset\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Computer Tips & Tricks: https://www.youtube.com/playlist?list=PLLixvGopgLnE\n\n#shorts #wifi #nointernet #pcfix #windows11 #windowstips #excelnova",
+ "playlist": "PLLixvGopgLnE"
+}

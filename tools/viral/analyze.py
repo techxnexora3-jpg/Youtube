@@ -54,7 +54,8 @@ def load_titles():
         t[i] = (v["snippet"]["title"], {"X": "Excel", "W": "Word", "O": "Office", "P": "Computer Tips & Tricks"}.get(g, "Excel"))
     ex = "data/analytics/titles_extra.json"
     if os.path.exists(ex):
-        t.update({k: tuple(v) for k, v in json.load(open(ex)).items()})
+        ids = {"PLM9782FyPzxw": "Excel", "PLR8wZHwACII4": "Word", "PLWacXjacei-A": "PowerPoint", "PLcC74oyr1w_I": "Office", "PLLixvGopgLnE": "Computer Tips & Tricks"}
+        t.update({k: (v[0], ids.get(v[1], v[1])) for k, v in json.load(open(ex)).items()})  # playlist may be stored as ID or name
     return t
 
 def latest(pattern):
