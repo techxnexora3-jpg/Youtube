@@ -11,4 +11,4 @@ Nothing waiting. All 6 ExcelNova Shorts for 2026-12-17 are published at ~13:31 R
 | USB Device Not Recognized? Try These 5 Fixes 🔌 #shorts | Computer Tips & Tricks | https://youtube.com/shorts/H7_A-UocWjo |
 | Laptop Keyboard Not Working? Try These 5 Fixes ⌨️ #shorts | Computer Tips & Tricks | https://youtube.com/shorts/NaXAdrLZaOY |
 
-Old Wi-Fi video YjUg1hKpcss stays online (owner has not asked to delete it).
+Old Wi-Fi video YjUg1hKpcss was deleted on the owner's request; the new one is NEZwNifM9I0.
