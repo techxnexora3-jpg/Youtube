@@ -1,12 +1,14 @@
 # Publish now — upload status
 
-Nothing waiting. All 6 ExcelNova Shorts from 2026-12-16 are published at ~13:22 Riyadh (5 via Zapier, the PowerPoint one via Buffer). Do not upload them by hand.
+2026-12-17: 6 Shorts are ready and **pending upload**. YouTube's daily upload limit blocked Zapier and Buffer at 06:20 Riyadh; Claude retries automatically at **13:30 Riyadh**. Do not upload them by hand.
 
-| Video | Playlist | YouTube |
-|---|---|---|
-| Count Working Days Between Two Dates in Excel 📅 NETWORKDAYS #shorts | Excel | https://youtube.com/shorts/sTd-ibRfILc |
-| Wi-Fi Connected but No Internet? Try These 5 Fixes 🌐 #shorts | Computer Tips & Tricks | https://youtube.com/shorts/YjUg1hKpcss |
-| Calculate Discount Price in Excel 🏷️ Easy Percentage Formula #shorts | Excel | https://youtube.com/shorts/0W9PPgH0Fyk |
-| VLOOKUP in Excel 🔍 Find Price by Product Code (Easy) #shorts | Excel | https://youtube.com/shorts/2MCfRDbsf_E |
-| Count Present Days in Excel ✅ Attendance Sheet COUNTIF Formula #shorts | Excel | https://youtube.com/shorts/O7SBhctjZA4 |
-| Remove Background from a Picture in PowerPoint 🖼️ No App Needed #shorts | PowerPoint | https://youtube.com/shorts/EFvO5e2jqVQ |
+| # | Video | Playlist | Folder |
+|---|---|---|---|
+| 1 | Wi-Fi Connected but No Internet? Try These 5 Fixes 🌐 #shorts (v2: thumbnail title on every frame) | Computer Tips & Tricks | shorts/2026-12-16-fix-wifi-no-internet (fix-wifi-no-internet_v2.mp4) |
+| 2 | Convert Minutes to Hours in Excel ⏱️ Easy Time Formula #shorts | Excel | shorts/2026-12-17-excel-minutes-to-hours |
+| 3 | Bluetooth Not Working on Windows? Try These 5 Fixes 🎧 #shorts | Computer Tips & Tricks | shorts/2026-12-17-fix-bluetooth-not-working |
+| 4 | Capitalize Names in Excel & Google Sheets 🔠 PROPER Formula #shorts | Office | shorts/2026-12-17-excel-capitalize-names-proper |
+| 5 | USB Device Not Recognized? Try These 5 Fixes 🔌 #shorts | Computer Tips & Tricks | shorts/2026-12-17-fix-usb-not-recognized |
+| 6 | Laptop Keyboard Not Working? Try These 5 Fixes ⌨️ #shorts | Computer Tips & Tricks | shorts/2026-12-17-fix-laptop-keyboard-not-working |
+
+Old Wi-Fi video YjUg1hKpcss stays online until the owner says to delete it.

@@ -140,6 +140,12 @@ Add a video: YouTube API `POST playlistItems?part=snippet` with `{"snippet":{"pl
 | 2026-12-16 | VLOOKUP in Excel 🔍 Find Price by Product Code (Easy) #shorts | ✅ Public 2026-12-16 — https://youtube.com/shorts/2MCfRDbsf_E (in playlist, vertical thumbnail verified) | Excel | — |
 | 2026-12-16 | Count Present Days in Excel ✅ Attendance Sheet COUNTIF Formula #shorts | ✅ Public 2026-12-16 — https://youtube.com/shorts/O7SBhctjZA4 (in playlist, vertical thumbnail verified) | Excel | — |
 | 2026-12-16 | Remove Background from a Picture in PowerPoint 🖼️ No App Needed #shorts | ✅ Public 2026-12-16 via Buffer — https://youtube.com/shorts/EFvO5e2jqVQ (in playlist, vertical thumbnail verified) | PowerPoint | — |
+| 2026-12-17 | Wi-Fi Connected but No Internet? Try These 5 Fixes 🌐 #shorts (v2 re-upload) | ⏳ pending upload (YouTube daily limit; retry 13:30 Riyadh) | Computer Tips & Tricks | — |
+| 2026-12-17 | Convert Minutes to Hours in Excel ⏱️ Easy Time Formula #shorts | ⏳ pending upload (YouTube daily limit; retry 13:30 Riyadh) | Excel | — |
+| 2026-12-17 | Bluetooth Not Working on Windows? Try These 5 Fixes 🎧 #shorts | ⏳ pending upload (YouTube daily limit; retry 13:30 Riyadh) | Computer Tips & Tricks | — |
+| 2026-12-17 | Capitalize Names in Excel & Google Sheets 🔠 PROPER Formula #shorts | ⏳ pending upload (YouTube daily limit; retry 13:30 Riyadh) | Office | — |
+| 2026-12-17 | USB Device Not Recognized? Try These 5 Fixes 🔌 #shorts | ⏳ pending upload (YouTube daily limit; retry 13:30 Riyadh) | Computer Tips & Tricks | — |
+| 2026-12-17 | Laptop Keyboard Not Working? Try These 5 Fixes ⌨️ #shorts | ⏳ pending upload (YouTube daily limit; retry 13:30 Riyadh) | Computer Tips & Tricks | — |
 
 ## Tools
 See `tools/README.md` — config-driven voice, video and thumbnail generators.
