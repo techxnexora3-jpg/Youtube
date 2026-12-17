@@ -1,6 +1,17 @@
-{"note": "Upload these first in the next upload window (rule 31). Delete old_id only after the owner says yes.",
- "pending": [{"slug": "fix-wifi-no-internet", "folder": "shorts/2026-12-16-fix-wifi-no-internet",
+{
+ "note": "Upload these first in the next upload window (rule 31). Delete old_id only after the owner says yes.",
+ "pending": [
+  {
+   "slug": "fix-wifi-no-internet",
+   "folder": "shorts/2026-12-16-fix-wifi-no-internet",
    "video": "shorts/2026-12-16-fix-wifi-no-internet/fix-wifi-no-internet_v2.mp4",
    "thumbnail": "shorts/2026-12-16-fix-wifi-no-internet/fix-wifi-no-internet_thumbnail.jpg",
-   "details": "shorts/2026-12-16-fix-wifi-no-internet/details.md", "playlist": "PLLixvGopgLnE",
-   "old_id": "YjUg1hKpcss", "status": "pending", "delete_old": "waiting for owner"}]}
+   "details": "shorts/2026-12-16-fix-wifi-no-internet/details.md",
+   "playlist": "PLLixvGopgLnE",
+   "old_id": "YjUg1hKpcss",
+   "status": "published",
+   "delete_old": "waiting for owner",
+   "new_id": "NEZwNifM9I0"
+  }
+ ]
+}
