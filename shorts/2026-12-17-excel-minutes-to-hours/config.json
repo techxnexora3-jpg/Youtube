@@ -1,0 +1,149 @@
+{
+ "kind": "howto",
+ "slug": "excel-minutes-to-hours",
+ "pl": [
+  "Microsoft Excel tutorials",
+  "PLM9782FyPzxw"
+ ],
+ "title": "Convert Minutes to Hours in Excel ⏱️ Easy Time Formula #shorts",
+ "accent": [
+  0,
+  200,
+  255
+ ],
+ "accent2": [
+  255,
+  200,
+  0
+ ],
+ "sheet": {
+  "cols": [
+   {
+    "h": "Task",
+    "w": 230
+   },
+   {
+    "h": "Minutes",
+    "w": 230
+   },
+   {
+    "h": "Hours",
+    "w": 260
+   }
+  ],
+  "rows": [
+   [
+    "Call 1",
+    "90",
+    ""
+   ],
+   [
+    "Meeting",
+    "135",
+    ""
+   ],
+   [
+    "Project",
+    "200",
+    ""
+   ],
+   [
+    "Break",
+    "45",
+    ""
+   ],
+   [
+    "Training",
+    "310",
+    ""
+   ]
+  ],
+  "result_col": 2,
+  "cell": "C2",
+  "formula": "=TEXT(B2/1440,\"[h]:mm\")",
+  "results": [
+   "1:30",
+   "2:15",
+   "3:20",
+   "0:45",
+   "5:10"
+  ]
+ },
+ "steps": [
+  {
+   "cap": "The Problem",
+   "sub": "Turn minutes into hours : minutes"
+  },
+  {
+   "cap": "Click C2 & Type",
+   "formula": "=TEXT(B2/1440,\"[h]:mm\")",
+   "type": true,
+   "sel": 0,
+   "sub": "1440 = minutes in one day"
+  },
+  {
+   "cap": "Press Enter",
+   "formula": "=TEXT(B2/1440,\"[h]:mm\")",
+   "filled": 1,
+   "sel": 0,
+   "sub": "90 minutes = 1:30 hours"
+  },
+  {
+   "cap": "Drag Down",
+   "formula": "=TEXT(B2/1440,\"[h]:mm\")",
+   "filled": "anim",
+   "sub": "All tasks converted at once"
+  },
+  {
+   "cap": "Decimal Hours",
+   "formula": "=TEXT(B2/1440,\"[h]:mm\")",
+   "filled": "all",
+   "sub": "=B2/60 gives 1.5 hours"
+  }
+ ],
+ "lines": [
+  "How to convert minutes to hours in Excel!",
+  "Here are minutes. Let's show them as hours and minutes.",
+  "In C2 type: equals TEXT, B2 divided by 1440, then h colon m m.",
+  "Press Enter. Ninety minutes is one hour thirty.",
+  "Drag it down to convert every task.",
+  "Need decimal hours? Just use B2 divided by 60.",
+  "Save this, and subscribe to Excel Nova for daily Excel tricks!"
+ ],
+ "thumb": {
+  "line1": "MINUTES",
+  "line2": "TO HOURS",
+  "badge": "EXCEL FORMULA"
+ },
+ "desc": [
+  "Convert minutes to hours in Excel with one formula: =TEXT(B2/1440,\"[h]:mm\").",
+  "Shows minutes as hours:minutes — great for timesheets, calls, overtime and projects.",
+  "",
+  "1️⃣ Minutes in column B",
+  "2️⃣ In C2 type =TEXT(B2/1440,\"[h]:mm\") (1440 = minutes in a day)",
+  "3️⃣ Press Enter (90 minutes = 1:30)",
+  "4️⃣ Drag the fill handle down",
+  "5️⃣ Decimal hours instead: =B2/60 (90 minutes = 1.5)"
+ ],
+ "hashtags": "#shorts #excel #exceltips #excelformula #timesheet #microsoftexcel #excelnova",
+ "tags": [
+  "convert minutes to hours excel",
+  "minutes to hours formula",
+  "excel time formula",
+  "excel text formula",
+  "timesheet excel",
+  "excel tips",
+  "microsoft excel",
+  "excelnova"
+ ],
+ "outro": [
+  "Save this",
+  "for later!"
+ ],
+ "work_dir": ".",
+ "vo_dir": ".",
+ "out": "excel-minutes-to-hours.mp4",
+ "thumb_v_out": "excel-minutes-to-hours_thumbnail.jpg",
+ "description": "Convert minutes to hours in Excel with one formula: =TEXT(B2/1440,\"[h]:mm\").\nShows minutes as hours:minutes — great for timesheets, calls, overtime and projects.\n\n1️⃣ Minutes in column B\n2️⃣ In C2 type =TEXT(B2/1440,\"[h]:mm\") (1440 = minutes in a day)\n3️⃣ Press Enter (90 minutes = 1:30)\n4️⃣ Drag the fill handle down\n5️⃣ Decimal hours instead: =B2/60 (90 minutes = 1.5)\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Microsoft Excel tutorials: https://www.youtube.com/playlist?list=PLM9782FyPzxw\n\n#shorts #excel #exceltips #excelformula #timesheet #microsoftexcel #excelnova",
+ "playlist": "PLM9782FyPzxw"
+}

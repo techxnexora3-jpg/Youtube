@@ -1,0 +1,98 @@
+{
+ "kind": "list",
+ "slug": "fix-usb-not-recognized",
+ "pl": [
+  "Computer Tips & Tricks",
+  "PLLixvGopgLnE"
+ ],
+ "title": "USB Device Not Recognized? Try These 5 Fixes 🔌 #shorts",
+ "accent": [
+  255,
+  160,
+  0
+ ],
+ "accent2": [
+  255,
+  80,
+  80
+ ],
+ "thumb_first": true,
+ "intro": [
+  "USB NOT",
+  "DETECTED?",
+  "5 fixes"
+ ],
+ "tips": [
+  [
+   "Another Port",
+   "Try Another Port",
+   "Plug straight into the PC"
+  ],
+  [
+   "Restart",
+   "Restart the PC",
+   "Clears most glitches"
+  ],
+  [
+   "Scan",
+   "Scan for Hardware",
+   "Device Manager → Action"
+  ],
+  [
+   "Uninstall",
+   "Reinstall the Device",
+   "Uninstall, then plug it back in"
+  ],
+  [
+   "USB Suspend",
+   "Turn Off USB Suspend",
+   "Power Options → USB settings"
+  ]
+ ],
+ "lines": [
+  "USB device not recognized? Try these five fixes!",
+  "One. Plug it into another port, straight into the PC.",
+  "Two. Restart your computer.",
+  "Three. In Device Manager, click Action, Scan for hardware changes.",
+  "Four. Uninstall the device, then plug it back in.",
+  "Five. Turn off USB selective suspend in Power Options.",
+  "Which fix worked for you? Comment below, and subscribe to Excel Nova!"
+ ],
+ "outro": [
+  "Which fix",
+  "worked for you?"
+ ],
+ "thumb": {
+  "line1": "USB NOT",
+  "line2": "DETECTED?",
+  "badge": "5 FIXES",
+  "v_keys": [
+   "Scan for hardware changes"
+  ]
+ },
+ "desc": [
+  "USB device not recognized on Windows 10 or Windows 11? Try these 5 quick fixes.",
+  "",
+  "1️⃣ Try another USB port — plug straight into the PC, not a hub",
+  "2️⃣ Restart the computer",
+  "3️⃣ Device Manager → Action → Scan for hardware changes",
+  "4️⃣ Device Manager → right-click the device → Uninstall device, then unplug and plug it back in",
+  "5️⃣ Control Panel → Power Options → Change plan settings → Change advanced power settings → USB settings → USB selective suspend → Disabled"
+ ],
+ "hashtags": "#shorts #usb #windows11 #pcfix #windowstips #techtips #excelnova",
+ "tags": [
+  "usb device not recognized",
+  "usb not detected windows 11",
+  "usb not working windows 10",
+  "fix usb port",
+  "usb selective suspend",
+  "pc fix",
+  "excelnova"
+ ],
+ "work_dir": ".",
+ "vo_dir": ".",
+ "out": "fix-usb-not-recognized.mp4",
+ "thumb_v_out": "fix-usb-not-recognized_thumbnail.jpg",
+ "description": "USB device not recognized on Windows 10 or Windows 11? Try these 5 quick fixes.\n\n1️⃣ Try another USB port — plug straight into the PC, not a hub\n2️⃣ Restart the computer\n3️⃣ Device Manager → Action → Scan for hardware changes\n4️⃣ Device Manager → right-click the device → Uninstall device, then unplug and plug it back in\n5️⃣ Control Panel → Power Options → Change plan settings → Change advanced power settings → USB settings → USB selective suspend → Disabled\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Computer Tips & Tricks: https://www.youtube.com/playlist?list=PLLixvGopgLnE\n\n#shorts #usb #windows11 #pcfix #windowstips #techtips #excelnova",
+ "playlist": "PLLixvGopgLnE"
+}

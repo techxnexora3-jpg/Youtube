@@ -1,0 +1,98 @@
+{
+ "kind": "list",
+ "slug": "fix-laptop-keyboard-not-working",
+ "pl": [
+  "Computer Tips & Tricks",
+  "PLLixvGopgLnE"
+ ],
+ "title": "Laptop Keyboard Not Working? Try These 5 Fixes ⌨️ #shorts",
+ "accent": [
+  170,
+  90,
+  255
+ ],
+ "accent2": [
+  255,
+  80,
+  80
+ ],
+ "thumb_first": true,
+ "intro": [
+  "KEYBOARD",
+  "NOT WORKING?",
+  "5 fixes"
+ ],
+ "tips": [
+  [
+   "Restart",
+   "Restart the Laptop",
+   "Clears stuck keys and glitches"
+  ],
+  [
+   "Filter Keys",
+   "Turn Off Filter Keys",
+   "Settings → Accessibility → Keyboard"
+  ],
+  [
+   "On-Screen Keyboard",
+   "On-Screen Keyboard",
+   "Type with the mouse meanwhile"
+  ],
+  [
+   "Device Manager",
+   "Reinstall Driver",
+   "Keyboards → Uninstall → Restart"
+  ],
+  [
+   "USB Keyboard",
+   "Test a USB Keyboard",
+   "Works? The laptop keys need repair"
+  ]
+ ],
+ "lines": [
+  "Laptop keyboard not working? Try these five fixes!",
+  "One. Restart the laptop.",
+  "Two. Turn off Filter Keys in Accessibility settings.",
+  "Three. Turn on the on-screen keyboard to type with your mouse.",
+  "Four. In Device Manager, uninstall the keyboard and restart.",
+  "Five. Test a USB keyboard. If it works, the keys need repair.",
+  "Which fix worked for you? Comment below, and subscribe to Excel Nova!"
+ ],
+ "outro": [
+  "Which fix",
+  "worked for you?"
+ ],
+ "thumb": {
+  "line1": "KEYBOARD",
+  "line2": "NOT WORKING?",
+  "badge": "5 FIXES",
+  "v_keys": [
+   "Filter Keys OFF"
+  ]
+ },
+ "desc": [
+  "Laptop keyboard not working on Windows 10 or Windows 11? Try these 5 quick fixes.",
+  "",
+  "1️⃣ Restart the laptop",
+  "2️⃣ Turn off Filter Keys: Settings → Accessibility → Keyboard",
+  "3️⃣ Turn on the On-screen keyboard (same page) to type with the mouse meanwhile",
+  "4️⃣ Device Manager → Keyboards → right-click your keyboard → Uninstall device → restart",
+  "5️⃣ Plug in a USB keyboard — if it works, the laptop keyboard itself needs repair"
+ ],
+ "hashtags": "#shorts #keyboard #laptop #windows11 #pcfix #windowstips #excelnova",
+ "tags": [
+  "laptop keyboard not working",
+  "keyboard not working windows 11",
+  "filter keys",
+  "on screen keyboard",
+  "fix laptop keyboard",
+  "pc fix",
+  "excelnova"
+ ],
+ "work_dir": ".",
+ "vo_dir": ".",
+ "out": "fix-laptop-keyboard-not-working.mp4",
+ "thumb_v_out": "fix-laptop-keyboard-not-working_thumbnail.jpg",
+ "description": "Laptop keyboard not working on Windows 10 or Windows 11? Try these 5 quick fixes.\n\n1️⃣ Restart the laptop\n2️⃣ Turn off Filter Keys: Settings → Accessibility → Keyboard\n3️⃣ Turn on the On-screen keyboard (same page) to type with the mouse meanwhile\n4️⃣ Device Manager → Keyboards → right-click your keyboard → Uninstall device → restart\n5️⃣ Plug in a USB keyboard — if it works, the laptop keyboard itself needs repair\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Computer Tips & Tricks: https://www.youtube.com/playlist?list=PLLixvGopgLnE\n\n#shorts #keyboard #laptop #windows11 #pcfix #windowstips #excelnova",
+ "playlist": "PLLixvGopgLnE"
+}
