@@ -1,0 +1,9 @@
+{
+ "title": "10 Excel Formulas Every Office Worker Needs 📊 Beginner to Pro Tutorial",
+ "description": "10 Excel formulas every office worker needs — percentage increase, discount price, age from date of birth, working days, overtime, minutes to hours, pass or fail, attendance COUNTIF, VLOOKUP and PROPER.\nEach formula is shown step by step on a real sheet: type it, press Enter, drag it down. Beginner friendly.\n\n⏱️ Chapters\n0:00 Intro\n0:08 1. Percentage Increase — =(C2-B2)/B2\n0:34 2. Discount Price — =B2*(1-C2)\n0:59 3. Age from Date of Birth — =DATEDIF(B2,TODAY(),\"Y\")\n1:22 4. Working Days (NETWORKDAYS) — =NETWORKDAYS(B2,C2)\n1:45 5. Overtime Hours — =MAX(0,(C2-B2)*24-8)\n2:12 6. Minutes to Hours — =TEXT(B2/1440,\"[h]:mm\")\n2:37 7. Pass or Fail (IF + AND)\n3:02 8. Count Present Days (COUNTIF) — =COUNTIF(B2:F2,\"P\")\n3:25 9. VLOOKUP: Find Price by Code — =VLOOKUP(D2,A2:C6,3,FALSE)\n3:53 10. Fix Messy Names (PROPER) — =PROPER(A2)\n4:15 Which one will you use?\n\n💬 Which formula do you use most? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Microsoft Excel tutorials: https://www.youtube.com/playlist?list=PLM9782FyPzxw\n\n#excel #exceltips #excelformulas #microsoftexcel #exceltutorial #officework #excelnova",
+ "tags": "excel formulas, excel formulas for office work, excel tutorial for beginners, excel tips and tricks, percentage formula excel, vlookup excel, countif excel, networkdays excel, datedif excel, microsoft excel, excelnova",
+ "playlist": "PLM9782FyPzxw",
+ "video": "10-excel-formulas-office-work.mp4",
+ "thumbnail": "10-excel-formulas-office-work_thumbnail.jpg",
+ "duration": 265.9
+}

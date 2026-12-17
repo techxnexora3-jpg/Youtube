@@ -1,0 +1,85 @@
+{
+ "slug": "10-excel-formulas-office-work",
+ "title": "10 Excel Formulas Every Office Worker Needs 📊 Beginner to Pro Tutorial",
+ "playlist": "PLM9782FyPzxw",
+ "playlist_name": "Microsoft Excel tutorials",
+ "work_dir": "/tmp/claude-0/s/138717735210/long1",
+ "out_dir": "longs/2026-12-17-10-excel-formulas-office-work",
+ "intro_line": "Here are ten Excel formulas every office worker needs. Percentage, discount, age, working days, overtime, and more. Let's start!",
+ "outro_line": "That's ten Excel formulas that save you hours every week. Which one will you use first? Tell me in the comments, and subscribe to Excel Nova!",
+ "thumb": {
+  "line1": "10 EXCEL",
+  "line2": "FORMULAS",
+  "badge": "FOR OFFICE WORK"
+ },
+ "desc_top": [
+  "10 Excel formulas every office worker needs — percentage increase, discount price, age from date of birth, working days, overtime, minutes to hours, pass or fail, attendance COUNTIF, VLOOKUP and PROPER.",
+  "Each formula is shown step by step on a real sheet: type it, press Enter, drag it down. Beginner friendly."
+ ],
+ "hashtags": "#excel #exceltips #excelformulas #microsoftexcel #exceltutorial #officework #excelnova",
+ "tags": [
+  "excel formulas",
+  "excel formulas for office work",
+  "excel tutorial for beginners",
+  "excel tips and tricks",
+  "percentage formula excel",
+  "vlookup excel",
+  "countif excel",
+  "networkdays excel",
+  "datedif excel",
+  "microsoft excel",
+  "excelnova"
+ ],
+ "chapters": [
+  {
+   "src": "shorts/2026-12-15-excel-percentage-increase",
+   "name": "Percentage Increase",
+   "lead": "Number One."
+  },
+  {
+   "src": "shorts/2026-12-16-excel-discount-price",
+   "name": "Discount Price",
+   "lead": "Number Two."
+  },
+  {
+   "src": "shorts/2026-12-15-excel-age-from-date-of-birth",
+   "name": "Age from Date of Birth",
+   "lead": "Number Three."
+  },
+  {
+   "src": "shorts/2026-12-16-excel-working-days-networkdays",
+   "name": "Working Days (NETWORKDAYS)",
+   "lead": "Number Four."
+  },
+  {
+   "src": "shorts/2026-12-15-excel-overtime-hours",
+   "name": "Overtime Hours",
+   "lead": "Number Five."
+  },
+  {
+   "src": "shorts/2026-12-17-excel-minutes-to-hours",
+   "name": "Minutes to Hours",
+   "lead": "Number Six."
+  },
+  {
+   "src": "shorts/2026-12-15-excel-pass-fail-if-and",
+   "name": "Pass or Fail (IF + AND)",
+   "lead": "Number Seven."
+  },
+  {
+   "src": "shorts/2026-12-16-excel-attendance-countif",
+   "name": "Count Present Days (COUNTIF)",
+   "lead": "Number Eight."
+  },
+  {
+   "src": "shorts/2026-12-16-excel-vlookup-price-by-code",
+   "name": "VLOOKUP: Find Price by Code",
+   "lead": "Number Nine."
+  },
+  {
+   "src": "shorts/2026-12-17-excel-capitalize-names-proper",
+   "name": "Fix Messy Names (PROPER)",
+   "lead": "Number Ten."
+  }
+ ]
+}

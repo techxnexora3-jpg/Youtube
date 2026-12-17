@@ -148,6 +148,8 @@ if THUMB_ONLY: print("thumb done"); sys.exit(0)
 import soundfile as sf
 VO = C["vo_dir"]; OUT = C["work_dir"]
 _d = [sf.info(f"{VO}/seg{i}.wav").duration for i in range(7)]
+if C.get("dur"):  # long-video chapters: "fit" = just long enough for the voice (no 30 s padding)
+    DUR = int(math.ceil(sum(_d) + 7 * 0.3 + 1.2)) if C["dur"] == "fit" else int(C["dur"])
 _pad = (DUR - sum(_d)) / 7
 SEGS = [x + _pad for x in _d]; STARTS = [sum(SEGS[:i]) for i in range(7)]; INTRO = SEGS[0]
 N = FPS * DUR
