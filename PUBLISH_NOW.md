@@ -12,3 +12,5 @@ Nothing waiting. All 6 ExcelNova Shorts for 2026-12-17 are published at ~13:31 R
 | Laptop Keyboard Not Working? Try These 5 Fixes ⌨️ #shorts | Computer Tips & Tricks | https://youtube.com/shorts/NaXAdrLZaOY |
 
 Old Wi-Fi video YjUg1hKpcss was deleted on the owner's request; the new one is NEZwNifM9I0.
+
+**Waiting:** LONG video `longs/2026-12-17-10-excel-formulas-office-work` (4:26) — YouTube daily limit; uploads first in tomorrow's run (~13:30 Riyadh).

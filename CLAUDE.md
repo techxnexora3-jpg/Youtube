@@ -146,6 +146,7 @@ Add a video: YouTube API `POST playlistItems?part=snippet` with `{"snippet":{"pl
 | 2026-12-17 | Capitalize Names in Excel & Google Sheets 🔠 PROPER Formula #shorts | ✅ Public 2026-12-17 — https://youtube.com/shorts/0GRCOWst6Nw (in playlist, vertical thumbnail verified) | Office | — |
 | 2026-12-17 | USB Device Not Recognized? Try These 5 Fixes 🔌 #shorts | ✅ Public 2026-12-17 — https://youtube.com/shorts/H7_A-UocWjo (in playlist, vertical thumbnail verified) | Computer Tips & Tricks | — |
 | 2026-12-17 | Laptop Keyboard Not Working? Try These 5 Fixes ⌨️ #shorts | ✅ Public 2026-12-17 via Buffer — https://youtube.com/shorts/NaXAdrLZaOY (in playlist, vertical thumbnail verified) | Computer Tips & Tricks | — |
+| 2026-12-17 | 10 Excel Formulas Every Office Worker Needs 📊 Beginner to Pro Tutorial (LONG 4:26) | ⏳ pending upload (YouTube daily limit) — upload first on 2026-12-18 | Excel | — |
 
 ## Tools
 See `tools/README.md` — config-driven voice, video and thumbnail generators.
