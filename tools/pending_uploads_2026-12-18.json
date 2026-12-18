@@ -1,51 +1,74 @@
 {
- "note": "Upload in this order (long video first).",
- "pending": [
+ "done": [
   {
    "slug": "10-excel-formulas-office-work",
    "kind": "long",
    "title": "10 Excel Formulas Every Office Worker Needs 📊 Beginner to Pro Tutorial",
    "playlist": "PLM9782FyPzxw",
    "folder": "longs/2026-12-17-10-excel-formulas-office-work",
-   "status": "pending upload",
-   "note": "description/tags in upload.json; 16:9 thumbnail"
+   "status": "published",
+   "note": "description/tags in upload.json; 16:9 thumbnail",
+   "id": "Z4pHwCqPLiE",
+   "via": "Zapier",
+   "playlist_added": true,
+   "thumbnail": "set"
   },
   {
    "slug": "windows-shortcuts-not-using",
    "title": "5 Windows Shortcuts You're NOT Using 🔥 Win + V, Win + Shift + S #shorts",
    "playlist": "PLLixvGopgLnE",
    "folder": "shorts/2026-12-17-windows-shortcuts-not-using",
-   "status": "pending upload",
-   "note": "ExcelNova remake of the NEXORATECHX hit litElF68U0M, owner asked 2026-12-17"
+   "status": "published",
+   "note": "ExcelNova remake of the NEXORATECHX hit litElF68U0M, owner asked 2026-12-17",
+   "id": "-L4d6rc30HA",
+   "via": "Zapier",
+   "playlist_added": true,
+   "thumbnail": "vertical verified"
   },
   {
    "slug": "fix-laptop-battery-draining",
    "title": "Laptop Battery Draining Fast? Try These 5 Fixes 🔋 #shorts",
    "playlist": "PLLixvGopgLnE",
    "folder": "shorts/2026-12-18-fix-laptop-battery-draining",
-   "status": "pending upload"
+   "status": "published",
+   "id": "avEQgJYaots",
+   "via": "Zapier",
+   "playlist_added": true,
+   "thumbnail": "vertical verified"
   },
   {
    "slug": "excel-due-date-add-days",
    "title": "Calculate Due Date in Excel 📅 Add Days to a Date (Easy) #shorts",
    "playlist": "PLM9782FyPzxw",
    "folder": "shorts/2026-12-18-excel-due-date-add-days",
-   "status": "pending upload"
+   "status": "published",
+   "id": "WZwJM_bg96Q",
+   "via": "Zapier",
+   "playlist_added": true,
+   "thumbnail": "vertical verified"
   },
   {
    "slug": "fix-printer-not-printing",
    "title": "Printer Not Printing? Try These 5 Fixes 🖨️ #shorts",
    "playlist": "PLLixvGopgLnE",
    "folder": "shorts/2026-12-18-fix-printer-not-printing",
-   "status": "pending upload"
+   "status": "published",
+   "id": "UOcVelazhUA",
+   "via": "Zapier",
+   "playlist_added": true,
+   "thumbnail": "vertical verified"
   },
   {
    "slug": "word-table-of-contents",
    "title": "Table of Contents in Word 📑 Automatic in 5 Steps #shorts",
    "playlist": "PLR8wZHwACII4",
    "folder": "shorts/2026-12-18-word-table-of-contents",
-   "status": "pending upload"
+   "status": "published",
+   "id": "t7HtN7Qzh4c",
+   "via": "Buffer",
+   "playlist_added": true,
+   "thumbnail": "vertical verified"
   }
  ],
- "done": []
+ "pending": []
 }

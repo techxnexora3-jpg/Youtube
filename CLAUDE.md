@@ -146,12 +146,12 @@ Add a video: YouTube API `POST playlistItems?part=snippet` with `{"snippet":{"pl
 | 2026-12-17 | Capitalize Names in Excel & Google Sheets 🔠 PROPER Formula #shorts | ✅ Public 2026-12-17 — https://youtube.com/shorts/0GRCOWst6Nw (in playlist, vertical thumbnail verified) | Office | — |
 | 2026-12-17 | USB Device Not Recognized? Try These 5 Fixes 🔌 #shorts | ✅ Public 2026-12-17 — https://youtube.com/shorts/H7_A-UocWjo (in playlist, vertical thumbnail verified) | Computer Tips & Tricks | — |
 | 2026-12-17 | Laptop Keyboard Not Working? Try These 5 Fixes ⌨️ #shorts | ✅ Public 2026-12-17 via Buffer — https://youtube.com/shorts/NaXAdrLZaOY (in playlist, vertical thumbnail verified) | Computer Tips & Tricks | — |
-| 2026-12-17 | 10 Excel Formulas Every Office Worker Needs 📊 Beginner to Pro Tutorial (LONG 4:26) | ⏳ pending upload (YouTube daily limit) — upload first on 2026-12-18 | Excel | — |
-| 2026-12-17 | 5 Windows Shortcuts You're NOT Using 🔥 Win + V, Win + Shift + S #shorts (ExcelNova remake of litElF68U0M) | ⏳ pending upload — 2nd in the 2026-12-18 run | Computer Tips & Tricks | — |
-| 2026-12-18 | Laptop Battery Draining Fast? Try These 5 Fixes 🔋 #shorts | ⏳ pending upload | Computer Tips & Tricks | — |
-| 2026-12-18 | Calculate Due Date in Excel 📅 Add Days to a Date (Easy) #shorts | ⏳ pending upload | Excel | — |
-| 2026-12-18 | Printer Not Printing? Try These 5 Fixes 🖨️ #shorts | ⏳ pending upload | Computer Tips & Tricks | — |
-| 2026-12-18 | Table of Contents in Word 📑 Automatic in 5 Steps #shorts | ⏳ pending upload | Word | — |
+| 2026-12-17 | 10 Excel Formulas Every Office Worker Needs 📊 Beginner to Pro Tutorial (LONG 4:26) | ✅ Public 2026-12-18 — https://youtube.com/watch?v=Z4pHwCqPLiE (in playlist, thumbnail set) | Excel | — |
+| 2026-12-17 | 5 Windows Shortcuts You're NOT Using 🔥 Win + V, Win + Shift + S #shorts (ExcelNova remake of litElF68U0M) | ✅ Public 2026-12-18 — https://youtube.com/shorts/-L4d6rc30HA (in playlist, thumbnail set) | Computer Tips & Tricks | — |
+| 2026-12-18 | Laptop Battery Draining Fast? Try These 5 Fixes 🔋 #shorts | ✅ Public 2026-12-18 — https://youtube.com/shorts/avEQgJYaots (in playlist, thumbnail set) | Computer Tips & Tricks | — |
+| 2026-12-18 | Calculate Due Date in Excel 📅 Add Days to a Date (Easy) #shorts | ✅ Public 2026-12-18 — https://youtube.com/shorts/WZwJM_bg96Q (in playlist, thumbnail set) | Excel | — |
+| 2026-12-18 | Printer Not Printing? Try These 5 Fixes 🖨️ #shorts | ✅ Public 2026-12-18 — https://youtube.com/shorts/UOcVelazhUA (in playlist, thumbnail set) | Computer Tips & Tricks | — |
+| 2026-12-18 | Table of Contents in Word 📑 Automatic in 5 Steps #shorts | ✅ Public 2026-12-18 via Buffer — https://youtube.com/shorts/t7HtN7Qzh4c (in playlist, thumbnail set) | Word | — |
 
 ## Tools
 See `tools/README.md` — config-driven voice, video and thumbnail generators.
