@@ -1,17 +1,14 @@
 # Publish now — upload status
 
-Nothing waiting. All 6 ExcelNova Shorts for 2026-12-17 are published at ~13:31 Riyadh (5 via Zapier, the keyboard one via Buffer), each in its playlist with the vertical thumbnail verified. Do not upload them by hand.
+2026-12-18: 6 videos ready and **pending upload** (1 long + 5 Shorts). The YouTube daily limit blocked the 06:17 Riyadh try; Claude uploads automatically at **13:35 Riyadh**. Do not upload them by hand.
 
-| Video | Playlist | YouTube |
-|---|---|---|
-| Wi-Fi Connected but No Internet? Try These 5 Fixes 🌐 #shorts | Computer Tips & Tricks | https://youtube.com/shorts/NEZwNifM9I0 |
-| Convert Minutes to Hours in Excel ⏱️ Easy Time Formula #shorts | Excel | https://youtube.com/shorts/LT-cCIIAC-c |
-| Bluetooth Not Working on Windows? Try These 5 Fixes 🎧 #shorts | Computer Tips & Tricks | https://youtube.com/shorts/2yOTK-EOuqE |
-| Capitalize Names in Excel & Google Sheets 🔠 PROPER Formula #shorts | Office | https://youtube.com/shorts/0GRCOWst6Nw |
-| USB Device Not Recognized? Try These 5 Fixes 🔌 #shorts | Computer Tips & Tricks | https://youtube.com/shorts/H7_A-UocWjo |
-| Laptop Keyboard Not Working? Try These 5 Fixes ⌨️ #shorts | Computer Tips & Tricks | https://youtube.com/shorts/NaXAdrLZaOY |
+| # | Video | Playlist | Folder |
+|---|---|---|---|
+| 1 | 10 Excel Formulas Every Office Worker Needs 📊 Beginner to Pro Tutorial | Excel | longs/2026-12-17-10-excel-formulas-office-work |
+| 2 | 5 Windows Shortcuts You're NOT Using 🔥 Win + V, Win + Shift + S #shorts | Computer Tips & Tricks | shorts/2026-12-17-windows-shortcuts-not-using |
+| 3 | Laptop Battery Draining Fast? Try These 5 Fixes 🔋 #shorts | Computer Tips & Tricks | shorts/2026-12-18-fix-laptop-battery-draining |
+| 4 | Calculate Due Date in Excel 📅 Add Days to a Date (Easy) #shorts | Excel | shorts/2026-12-18-excel-due-date-add-days |
+| 5 | Printer Not Printing? Try These 5 Fixes 🖨️ #shorts | Computer Tips & Tricks | shorts/2026-12-18-fix-printer-not-printing |
+| 6 | Table of Contents in Word 📑 Automatic in 5 Steps #shorts | Word | shorts/2026-12-18-word-table-of-contents |
 
-Old Wi-Fi video YjUg1hKpcss was deleted on the owner's request; the new one is NEZwNifM9I0.
-
-**Waiting:** LONG video `longs/2026-12-17-10-excel-formulas-office-work` (4:26) — YouTube daily limit; uploads first in tomorrow's run (~13:30 Riyadh).
-**Waiting:** `shorts/2026-12-17-windows-shortcuts-not-using` (ExcelNova remake of the NEXORATECHX hit) — uploads 2nd in tomorrow's run. See tools/pending_uploads_2026-12-18.json.
+2026-12-17's 6 Shorts are all published (see CLAUDE.md log).
