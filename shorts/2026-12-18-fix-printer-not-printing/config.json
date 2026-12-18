@@ -1,0 +1,98 @@
+{
+ "kind": "list",
+ "slug": "fix-printer-not-printing",
+ "pl": [
+  "Computer Tips & Tricks",
+  "PLLixvGopgLnE"
+ ],
+ "title": "Printer Not Printing? Try These 5 Fixes 🖨️ #shorts",
+ "accent": [
+  255,
+  120,
+  60
+ ],
+ "accent2": [
+  255,
+  80,
+  80
+ ],
+ "thumb_first": true,
+ "intro": [
+  "PRINTER",
+  "NOT PRINTING?",
+  "5 fixes"
+ ],
+ "tips": [
+  [
+   "Restart",
+   "Restart Both",
+   "Turn the printer and PC off and on"
+  ],
+  [
+   "Default",
+   "Check Default Printer",
+   "Settings → Printers & scanners"
+  ],
+  [
+   "Cancel all",
+   "Clear the Print Queue",
+   "Open print queue → Cancel all"
+  ],
+  [
+   "services.msc",
+   "Restart Print Spooler",
+   "Print Spooler → Restart"
+  ],
+  [
+   "Add device",
+   "Reinstall the Printer",
+   "Remove it, then Add device"
+  ]
+ ],
+ "lines": [
+  "Printer not printing? Try these five fixes!",
+  "One. Restart the printer and the computer.",
+  "Two. Make sure the right printer is set as default.",
+  "Three. Open the print queue and cancel all stuck jobs.",
+  "Four. Open services dot msc and restart Print Spooler.",
+  "Five. Remove the printer, then add it again.",
+  "Which fix worked for you? Comment below, and subscribe to Excel Nova!"
+ ],
+ "outro": [
+  "Which fix",
+  "worked for you?"
+ ],
+ "thumb": {
+  "line1": "PRINTER",
+  "line2": "NOT PRINTING?",
+  "badge": "5 FIXES",
+  "v_keys": [
+   "Print Spooler"
+  ]
+ },
+ "desc": [
+  "Printer not printing on Windows 11 or Windows 10? Try these 5 quick fixes.",
+  "",
+  "1️⃣ Turn the printer and the PC off and on again",
+  "2️⃣ Check the default printer: Settings → Bluetooth & devices → Printers & scanners",
+  "3️⃣ Clear stuck jobs: open the printer → Open print queue → Cancel all",
+  "4️⃣ Win + R → services.msc → Print Spooler → Restart",
+  "5️⃣ Reinstall: Printers & scanners → your printer → Remove, then Add device"
+ ],
+ "hashtags": "#shorts #printer #windows11 #pcfix #windowstips #techtips #excelnova",
+ "tags": [
+  "printer not printing",
+  "printer not working windows 11",
+  "print spooler restart",
+  "clear print queue",
+  "printer offline fix",
+  "pc fix",
+  "excelnova"
+ ],
+ "work_dir": ".",
+ "vo_dir": ".",
+ "out": "fix-printer-not-printing.mp4",
+ "thumb_v_out": "fix-printer-not-printing_thumbnail.jpg",
+ "description": "Printer not printing on Windows 11 or Windows 10? Try these 5 quick fixes.\n\n1️⃣ Turn the printer and the PC off and on again\n2️⃣ Check the default printer: Settings → Bluetooth & devices → Printers & scanners\n3️⃣ Clear stuck jobs: open the printer → Open print queue → Cancel all\n4️⃣ Win + R → services.msc → Print Spooler → Restart\n5️⃣ Reinstall: Printers & scanners → your printer → Remove, then Add device\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Computer Tips & Tricks: https://www.youtube.com/playlist?list=PLLixvGopgLnE\n\n#shorts #printer #windows11 #pcfix #windowstips #techtips #excelnova",
+ "playlist": "PLLixvGopgLnE"
+}

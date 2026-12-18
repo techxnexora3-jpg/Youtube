@@ -1,0 +1,98 @@
+{
+ "kind": "list",
+ "slug": "word-table-of-contents",
+ "pl": [
+  "Microsoft Word tutorials",
+  "PLR8wZHwACII4"
+ ],
+ "title": "Table of Contents in Word 📑 Automatic in 5 Steps #shorts",
+ "accent": [
+  40,
+  120,
+  255
+ ],
+ "accent2": [
+  255,
+  200,
+  0
+ ],
+ "thumb_first": true,
+ "intro": [
+  "TABLE OF",
+  "CONTENTS",
+  "in Word"
+ ],
+ "tips": [
+  [
+   "Heading 1",
+   "Use Heading Styles",
+   "Home → Styles → Heading 1, 2"
+  ],
+  [
+   "Click",
+   "Place the Cursor",
+   "Where the contents should go"
+  ],
+  [
+   "References",
+   "Table of Contents",
+   "References → Automatic Table"
+  ],
+  [
+   "Update Table",
+   "Update It Anytime",
+   "References → Update Table"
+  ],
+  [
+   "Ctrl + Click",
+   "Jump to Any Page",
+   "Ctrl + Click a heading"
+  ]
+ ],
+ "lines": [
+  "Make an automatic table of contents in Word!",
+  "One. Give your titles Heading 1 and Heading 2 styles.",
+  "Two. Click where the contents should go.",
+  "Three. Go to References, Table of Contents, Automatic.",
+  "Four. Changed the document? Click Update Table.",
+  "Five. Control click any heading to jump to that page.",
+  "Try it in your next document, and subscribe to Excel Nova!"
+ ],
+ "outro": [
+  "Try it in",
+  "your next document!"
+ ],
+ "thumb": {
+  "line1": "TABLE OF",
+  "line2": "CONTENTS",
+  "badge": "WORD TRICK",
+  "v_keys": [
+   "Update Table"
+  ]
+ },
+ "desc": [
+  "Make an automatic table of contents in Microsoft Word in 5 easy steps — page numbers update by themselves.",
+  "",
+  "1️⃣ Give your titles Heading 1 / Heading 2 styles (Home → Styles)",
+  "2️⃣ Click where the table of contents should go",
+  "3️⃣ References → Table of Contents → Automatic Table 1",
+  "4️⃣ After changes: References → Update Table",
+  "5️⃣ Ctrl + Click a heading in the table to jump to that page"
+ ],
+ "hashtags": "#shorts #word #msword #wordtips #tableofcontents #officetips #excelnova",
+ "tags": [
+  "table of contents word",
+  "automatic table of contents",
+  "word heading styles",
+  "ms word tips",
+  "microsoft word tutorial",
+  "update table word",
+  "excelnova"
+ ],
+ "work_dir": ".",
+ "vo_dir": ".",
+ "out": "word-table-of-contents.mp4",
+ "thumb_v_out": "word-table-of-contents_thumbnail.jpg",
+ "description": "Make an automatic table of contents in Microsoft Word in 5 easy steps — page numbers update by themselves.\n\n1️⃣ Give your titles Heading 1 / Heading 2 styles (Home → Styles)\n2️⃣ Click where the table of contents should go\n3️⃣ References → Table of Contents → Automatic Table 1\n4️⃣ After changes: References → Update Table\n5️⃣ Ctrl + Click a heading in the table to jump to that page\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Microsoft Word tutorials: https://www.youtube.com/playlist?list=PLR8wZHwACII4\n\n#shorts #word #msword #wordtips #tableofcontents #officetips #excelnova",
+ "playlist": "PLR8wZHwACII4"
+}

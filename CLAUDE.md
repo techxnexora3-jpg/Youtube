@@ -148,6 +148,10 @@ Add a video: YouTube API `POST playlistItems?part=snippet` with `{"snippet":{"pl
 | 2026-12-17 | Laptop Keyboard Not Working? Try These 5 Fixes ⌨️ #shorts | ✅ Public 2026-12-17 via Buffer — https://youtube.com/shorts/NaXAdrLZaOY (in playlist, vertical thumbnail verified) | Computer Tips & Tricks | — |
 | 2026-12-17 | 10 Excel Formulas Every Office Worker Needs 📊 Beginner to Pro Tutorial (LONG 4:26) | ⏳ pending upload (YouTube daily limit) — upload first on 2026-12-18 | Excel | — |
 | 2026-12-17 | 5 Windows Shortcuts You're NOT Using 🔥 Win + V, Win + Shift + S #shorts (ExcelNova remake of litElF68U0M) | ⏳ pending upload — 2nd in the 2026-12-18 run | Computer Tips & Tricks | — |
+| 2026-12-18 | Laptop Battery Draining Fast? Try These 5 Fixes 🔋 #shorts | ⏳ pending upload | Computer Tips & Tricks | — |
+| 2026-12-18 | Calculate Due Date in Excel 📅 Add Days to a Date (Easy) #shorts | ⏳ pending upload | Excel | — |
+| 2026-12-18 | Printer Not Printing? Try These 5 Fixes 🖨️ #shorts | ⏳ pending upload | Computer Tips & Tricks | — |
+| 2026-12-18 | Table of Contents in Word 📑 Automatic in 5 Steps #shorts | ⏳ pending upload | Word | — |
 
 ## Tools
 See `tools/README.md` — config-driven voice, video and thumbnail generators.

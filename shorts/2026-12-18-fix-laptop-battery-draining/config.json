@@ -1,0 +1,98 @@
+{
+ "kind": "list",
+ "slug": "fix-laptop-battery-draining",
+ "pl": [
+  "Computer Tips & Tricks",
+  "PLLixvGopgLnE"
+ ],
+ "title": "Laptop Battery Draining Fast? Try These 5 Fixes 🔋 #shorts",
+ "accent": [
+  33,
+  214,
+  120
+ ],
+ "accent2": [
+  255,
+  80,
+  80
+ ],
+ "thumb_first": true,
+ "intro": [
+  "BATTERY",
+  "DRAINING FAST?",
+  "5 fixes"
+ ],
+ "tips": [
+  [
+   "Battery Saver",
+   "Turn On Battery Saver",
+   "Settings → System → Power & battery"
+  ],
+  [
+   "Brightness",
+   "Lower the Brightness",
+   "The screen uses the most power"
+  ],
+  [
+   "Battery usage",
+   "Find Power-Hungry Apps",
+   "Power & battery → Battery usage"
+  ],
+  [
+   "Ctrl + Shift + Esc",
+   "Disable Startup Apps",
+   "Task Manager → Startup apps"
+  ],
+  [
+   "Power Mode",
+   "Best Power Efficiency",
+   "Power & battery → Power mode"
+  ]
+ ],
+ "lines": [
+  "Laptop battery draining fast? Try these five fixes!",
+  "One. Turn on battery saver in Power and battery settings.",
+  "Two. Lower your screen brightness.",
+  "Three. Check battery usage to find power hungry apps.",
+  "Four. In Task Manager, disable apps you don't need at startup.",
+  "Five. Set power mode to best power efficiency.",
+  "Which fix worked for you? Comment below, and subscribe to Excel Nova!"
+ ],
+ "outro": [
+  "Which fix",
+  "worked for you?"
+ ],
+ "thumb": {
+  "line1": "BATTERY",
+  "line2": "DRAINING FAST?",
+  "badge": "5 FIXES",
+  "v_keys": [
+   "Battery Saver ON"
+  ]
+ },
+ "desc": [
+  "Laptop battery draining fast on Windows 11 or Windows 10? Try these 5 quick fixes.",
+  "",
+  "1️⃣ Turn on Battery saver (Energy saver): Settings → System → Power & battery",
+  "2️⃣ Lower the screen brightness — the screen uses the most power",
+  "3️⃣ Find power-hungry apps: Settings → System → Power & battery → Battery usage",
+  "4️⃣ Ctrl + Shift + Esc → Task Manager → Startup apps → Disable apps you don't need",
+  "5️⃣ Settings → System → Power & battery → Power mode → Best power efficiency"
+ ],
+ "hashtags": "#shorts #laptop #battery #windows11 #pcfix #windowstips #excelnova",
+ "tags": [
+  "laptop battery draining fast",
+  "battery saver windows 11",
+  "improve laptop battery life",
+  "windows 11 battery tips",
+  "power mode windows 11",
+  "pc fix",
+  "excelnova"
+ ],
+ "work_dir": ".",
+ "vo_dir": ".",
+ "out": "fix-laptop-battery-draining.mp4",
+ "thumb_v_out": "fix-laptop-battery-draining_thumbnail.jpg",
+ "description": "Laptop battery draining fast on Windows 11 or Windows 10? Try these 5 quick fixes.\n\n1️⃣ Turn on Battery saver (Energy saver): Settings → System → Power & battery\n2️⃣ Lower the screen brightness — the screen uses the most power\n3️⃣ Find power-hungry apps: Settings → System → Power & battery → Battery usage\n4️⃣ Ctrl + Shift + Esc → Task Manager → Startup apps → Disable apps you don't need\n5️⃣ Settings → System → Power & battery → Power mode → Best power efficiency\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Computer Tips & Tricks: https://www.youtube.com/playlist?list=PLLixvGopgLnE\n\n#shorts #laptop #battery #windows11 #pcfix #windowstips #excelnova",
+ "playlist": "PLLixvGopgLnE"
+}
