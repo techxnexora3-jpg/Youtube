@@ -1,0 +1,98 @@
+{
+ "kind": "list",
+ "slug": "fix-laptop-overheating",
+ "pl": [
+  "Computer Tips & Tricks",
+  "PLLixvGopgLnE"
+ ],
+ "title": "Laptop Overheating? Try These 5 Fixes 🔥 #shorts",
+ "accent": [
+  255,
+  90,
+  40
+ ],
+ "accent2": [
+  255,
+  200,
+  0
+ ],
+ "thumb_first": true,
+ "intro": [
+  "LAPTOP",
+  "OVERHEATING?",
+  "5 fixes"
+ ],
+ "tips": [
+  [
+   "Hard surface",
+   "Use a Hard, Flat Surface",
+   "Not a bed, pillow or lap"
+  ],
+  [
+   "Clean vents",
+   "Clean the Air Vents",
+   "Dust blocks the fan"
+  ],
+  [
+   "Ctrl + Shift + Esc",
+   "Close Heavy Apps",
+   "Task Manager → sort by CPU"
+  ],
+  [
+   "Power Mode",
+   "Best Power Efficiency",
+   "Settings → Power & battery"
+  ],
+  [
+   "Cooling pad",
+   "Use a Cooling Pad",
+   "Extra air under the laptop"
+  ]
+ ],
+ "lines": [
+  "Laptop overheating? Try these five fixes!",
+  "One. Use it on a hard, flat surface, not a bed or pillow.",
+  "Two. Clean the air vents. Dust blocks the fan.",
+  "Three. Open Task Manager and close apps using too much CPU.",
+  "Four. Set power mode to best power efficiency.",
+  "Five. Use a cooling pad for extra air.",
+  "Which fix worked for you? Comment below, and subscribe to Excel Nova!"
+ ],
+ "outro": [
+  "Which fix",
+  "worked for you?"
+ ],
+ "thumb": {
+  "line1": "LAPTOP",
+  "line2": "OVERHEATING?",
+  "badge": "5 FIXES",
+  "v_keys": [
+   "Clean Vents"
+  ]
+ },
+ "desc": [
+  "Laptop overheating or getting too hot on Windows 11 or Windows 10? Try these 5 quick fixes.",
+  "",
+  "1️⃣ Use the laptop on a hard, flat surface — never on a bed, pillow or blanket",
+  "2️⃣ Clean the air vents (turn it off first) — dust blocks the fan",
+  "3️⃣ Ctrl + Shift + Esc → Task Manager → sort by CPU → End task on heavy apps you don't need",
+  "4️⃣ Settings → System → Power & battery → Power mode → Best power efficiency",
+  "5️⃣ Use a laptop cooling pad"
+ ],
+ "hashtags": "#shorts #laptop #overheating #windows11 #pcfix #techtips #excelnova",
+ "tags": [
+  "laptop overheating",
+  "laptop getting hot",
+  "how to cool down laptop",
+  "laptop fan noise",
+  "high cpu usage fix",
+  "pc fix",
+  "excelnova"
+ ],
+ "work_dir": ".",
+ "vo_dir": "./vo",
+ "out": "fix-laptop-overheating.mp4",
+ "thumb_v_out": "fix-laptop-overheating_thumbnail.jpg",
+ "description": "Laptop overheating or getting too hot on Windows 11 or Windows 10? Try these 5 quick fixes.\n\n1️⃣ Use the laptop on a hard, flat surface — never on a bed, pillow or blanket\n2️⃣ Clean the air vents (turn it off first) — dust blocks the fan\n3️⃣ Ctrl + Shift + Esc → Task Manager → sort by CPU → End task on heavy apps you don't need\n4️⃣ Settings → System → Power & battery → Power mode → Best power efficiency\n5️⃣ Use a laptop cooling pad\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Computer Tips & Tricks: https://www.youtube.com/playlist?list=PLLixvGopgLnE\n\n#shorts #laptop #overheating #windows11 #pcfix #techtips #excelnova",
+ "playlist": "PLLixvGopgLnE"
+}

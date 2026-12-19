@@ -1,0 +1,98 @@
+{
+ "kind": "list",
+ "slug": "fix-camera-not-working",
+ "pl": [
+  "Computer Tips & Tricks",
+  "PLLixvGopgLnE"
+ ],
+ "title": "Laptop Camera Not Working? Try These 5 Fixes 📷 #shorts",
+ "accent": [
+  0,
+  210,
+  200
+ ],
+ "accent2": [
+  255,
+  200,
+  0
+ ],
+ "thumb_first": true,
+ "intro": [
+  "CAMERA",
+  "NOT WORKING?",
+  "5 fixes"
+ ],
+ "tips": [
+  [
+   "Shutter",
+   "Open the Privacy Shutter",
+   "Or press the camera key"
+  ],
+  [
+   "Privacy",
+   "Allow Camera Access",
+   "Privacy & security → Camera"
+  ],
+  [
+   "One app",
+   "Close Other Apps",
+   "Only one app can use it"
+  ],
+  [
+   "Update driver",
+   "Update the Driver",
+   "Device Manager → Cameras"
+  ],
+  [
+   "Restart",
+   "Restart the Laptop",
+   "Fixes a stuck camera"
+  ]
+ ],
+ "lines": [
+  "Laptop camera not working? Try these five fixes!",
+  "One. Open the privacy shutter, or press the camera key.",
+  "Two. In privacy settings, allow camera access.",
+  "Three. Close other apps. Only one app can use the camera.",
+  "Four. Update the driver in Device Manager, under cameras.",
+  "Five. Restart your laptop.",
+  "Which fix worked for you? Comment below, and subscribe to Excel Nova!"
+ ],
+ "outro": [
+  "Which fix",
+  "worked for you?"
+ ],
+ "thumb": {
+  "line1": "CAMERA",
+  "line2": "NOT WORKING?",
+  "badge": "5 FIXES",
+  "v_keys": [
+   "Camera Access ON"
+  ]
+ },
+ "desc": [
+  "Laptop camera or webcam not working on Windows 11 or Windows 10? Try these 5 quick fixes.",
+  "",
+  "1️⃣ Slide open the camera privacy shutter, or press the camera key (some laptops)",
+  "2️⃣ Settings → Privacy & security → Camera → turn on Camera access",
+  "3️⃣ Close other apps — only one app can use the camera at a time",
+  "4️⃣ Device Manager → Cameras → right-click → Update driver",
+  "5️⃣ Restart the laptop"
+ ],
+ "hashtags": "#shorts #webcam #camera #windows11 #pcfix #windowstips #excelnova",
+ "tags": [
+  "laptop camera not working",
+  "webcam not working windows 11",
+  "camera access windows",
+  "fix webcam",
+  "camera privacy settings",
+  "pc fix",
+  "excelnova"
+ ],
+ "work_dir": ".",
+ "vo_dir": "./vo",
+ "out": "fix-camera-not-working.mp4",
+ "thumb_v_out": "fix-camera-not-working_thumbnail.jpg",
+ "description": "Laptop camera or webcam not working on Windows 11 or Windows 10? Try these 5 quick fixes.\n\n1️⃣ Slide open the camera privacy shutter, or press the camera key (some laptops)\n2️⃣ Settings → Privacy & security → Camera → turn on Camera access\n3️⃣ Close other apps — only one app can use the camera at a time\n4️⃣ Device Manager → Cameras → right-click → Update driver\n5️⃣ Restart the laptop\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Computer Tips & Tricks: https://www.youtube.com/playlist?list=PLLixvGopgLnE\n\n#shorts #webcam #camera #windows11 #pcfix #windowstips #excelnova",
+ "playlist": "PLLixvGopgLnE"
+}

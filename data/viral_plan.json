@@ -1,5 +1,5 @@
 {
- "generated_from": "2026-11-20..2026-12-17",
+ "generated_from": "2026-11-21..2026-12-18",
  "videos_per_day": 6,
  "slots_per_playlist": {
   "Excel": 1,
@@ -11,189 +11,195 @@
  },
  "rotation_order": [
   "PowerPoint",
-  "Office",
-  "Word"
+  "Word",
+  "Office"
  ],
  "best_format": "single how-to",
  "format_stats": {
   "single how-to": {
-   "n": 37,
-   "views": 7793,
-   "score": 190.27999999999997,
-   "avg_views": 210.6,
-   "adj_views": 203.5,
-   "avg_score": 5.12
+   "n": 41,
+   "views": 8198,
+   "score": 212.14999999999998,
+   "avg_views": 200.0,
+   "adj_views": 195.9,
+   "avg_score": 5.17
   },
   "list": {
-   "n": 24,
-   "views": 2619,
-   "score": 114.58000000000001,
-   "avg_views": 109.1,
-   "adj_views": 124.5,
-   "avg_score": 4.83
+   "n": 21,
+   "views": 2651,
+   "score": 107.63,
+   "avg_views": 126.2,
+   "adj_views": 139.7,
+   "avg_score": 5.13
   }
  },
  "hot_clusters": [
-  "date & time formulas",
-  "data tools (dropdown, duplicates, filter, sort)",
   "percentage & math formulas",
-  "IF / logic formulas",
-  "lookup formulas"
+  "data tools (dropdown, duplicates, filter, sort)",
+  "date & time formulas",
+  "lookup formulas",
+  "salary / attendance / business sheets"
  ],
  "cluster_stats": {
-  "date & time formulas": {
+  "percentage & math formulas": {
    "n": 9,
-   "views": 2312,
-   "score": 53.49,
-   "avg_views": 256.9,
-   "adj_views": 216.3,
-   "avg_score": 5.5
+   "views": 1707,
+   "score": 53.599999999999994,
+   "avg_views": 189.7,
+   "adj_views": 182.8,
+   "avg_score": 5.58
   },
   "data tools (dropdown, duplicates, filter, sort)": {
    "n": 3,
-   "views": 490,
-   "score": 19.2,
-   "avg_views": 163.3,
-   "adj_views": 168.7,
-   "avg_score": 5.38
+   "views": 517,
+   "score": 19.41,
+   "avg_views": 172.3,
+   "adj_views": 174.3,
+   "avg_score": 5.52
+  },
+  "date & time formulas": {
+   "n": 9,
+   "views": 2122,
+   "score": 52.08000000000001,
+   "avg_views": 235.8,
+   "adj_views": 207.2,
+   "avg_score": 5.49
+  },
+  "lookup formulas": {
+   "n": 3,
+   "views": 741,
+   "score": 17.8,
+   "avg_views": 247.0,
+   "adj_views": 194.6,
+   "avg_score": 5.37
+  },
+  "salary / attendance / business sheets": {
+   "n": 6,
+   "views": 1789,
+   "score": 32.03,
+   "avg_views": 298.2,
+   "adj_views": 227.8,
+   "avg_score": 5.24
   },
   "other": {
-   "n": 9,
-   "views": 1829,
-   "score": 49.11000000000001,
-   "avg_views": 203.2,
-   "adj_views": 187.9,
-   "avg_score": 5.24
-  },
-  "percentage & math formulas": {
-   "n": 8,
-   "views": 1493,
-   "score": 43.839999999999996,
-   "avg_views": 186.6,
-   "adj_views": 178.7,
-   "avg_score": 5.24
+   "n": 10,
+   "views": 1934,
+   "score": 52.00000000000001,
+   "avg_views": 193.4,
+   "adj_views": 185.2,
+   "avg_score": 5.18
   },
   "IF / logic formulas": {
    "n": 3,
-   "views": 528,
-   "score": 17.71,
-   "avg_views": 176.0,
-   "adj_views": 172.1,
-   "avg_score": 5.24
-  },
-  "lookup formulas": {
-   "n": 2,
-   "views": 598,
-   "score": 11.99,
-   "avg_views": 299.0,
-   "adj_views": 196.4,
-   "avg_score": 5.2
-  },
-  "salary / attendance / business sheets": {
-   "n": 5,
-   "views": 1560,
-   "score": 25.05,
-   "avg_views": 312.0,
-   "adj_views": 225.0,
-   "avg_score": 5.0
-  },
-  "courses / lectures": {
-   "n": 2,
-   "views": 47,
-   "score": 6.99,
-   "avg_views": 23.5,
-   "adj_views": 141.3,
-   "avg_score": 4.7
+   "views": 432,
+   "score": 15.05,
+   "avg_views": 144.0,
+   "adj_views": 166.5,
+   "avg_score": 5.12
   },
   "charts & visuals": {
    "n": 1,
    "views": 6,
    "score": 2.04,
    "avg_views": 6.0,
-   "adj_views": 152.4,
-   "avg_score": 4.67
+   "adj_views": 156.2,
+   "avg_score": 4.81
+  },
+  "courses / lectures": {
+   "n": 2,
+   "views": 42,
+   "score": 5.75,
+   "avg_views": 21.0,
+   "adj_views": 144.2,
+   "avg_score": 4.7
   },
   "shortcut lists": {
-   "n": 19,
-   "views": 1549,
-   "score": 75.44000000000001,
-   "avg_views": 81.5,
-   "adj_views": 107.9,
-   "avg_score": 4.27
+   "n": 16,
+   "views": 1559,
+   "score": 70.02,
+   "avg_views": 97.4,
+   "adj_views": 123.3,
+   "avg_score": 4.64
   }
  },
  "playlist_stats": {
-  "PowerPoint": {
-   "n": 1,
-   "views": 141,
-   "score": 7.61,
-   "avg_views": 141.0,
-   "adj_views": 167.4,
-   "avg_score": 5.29
-  },
   "Office": {
    "n": 5,
-   "views": 399,
-   "score": 27.790000000000003,
-   "avg_views": 79.8,
-   "adj_views": 135.7,
-   "avg_score": 5.21
+   "views": 422,
+   "score": 27.880000000000003,
+   "avg_views": 84.4,
+   "adj_views": 140.1,
+   "avg_score": 5.32
   },
   "Excel": {
-   "n": 43,
-   "views": 7938,
-   "score": 215.86,
-   "avg_views": 184.6,
-   "adj_views": 182.4,
-   "avg_score": 5.02
+   "n": 44,
+   "views": 8247,
+   "score": 229.58,
+   "avg_views": 187.4,
+   "adj_views": 185.5,
+   "avg_score": 5.21
+  },
+  "PowerPoint": {
+   "n": 2,
+   "views": 156,
+   "score": 10.33,
+   "avg_views": 78.0,
+   "adj_views": 155.6,
+   "avg_score": 5.16
   },
   "Computer Tips & Tricks": {
    "n": 7,
-   "views": 1601,
-   "score": 34.47,
-   "avg_views": 228.7,
-   "adj_views": 197.8,
-   "avg_score": 4.96
+   "views": 1693,
+   "score": 34.7,
+   "avg_views": 241.9,
+   "adj_views": 206.2,
+   "avg_score": 5.06
   },
   "Word": {
-   "n": 5,
-   "views": 333,
-   "score": 19.13,
-   "avg_views": 66.6,
-   "adj_views": 130.7,
-   "avg_score": 4.55
+   "n": 4,
+   "views": 331,
+   "score": 17.29,
+   "avg_views": 82.8,
+   "adj_views": 144.2,
+   "avg_score": 4.88
   }
  },
  "make_more_like": [
   {
    "id": "BNckaMTyY18",
    "title": "Convert Hours to Minutes & Seconds in Excel ⏱️ Easy Excel Formula",
-   "views": 1202,
+   "views": 1203,
    "retention": 71.76
   },
   {
    "id": "4AHVywldUi0",
    "title": "Calculate Percentage in Excel 📊 Easy Percentage Formula",
-   "views": 640,
-   "retention": 146.42
+   "views": 611,
+   "retention": 149.74
   },
   {
    "id": "RroTPr0TOz4",
    "title": "Salary Sheet in Excel 💰 Automatic Salary Calculation (Payroll)",
-   "views": 935,
-   "retention": 46.4
+   "views": 936,
+   "retention": 46.25
   },
   {
    "id": "NHX7U3L5MXI",
    "title": "UNIQUE & COUNTIF in Excel 📊 Count Unique Values Easily",
-   "views": 329,
-   "retention": 95.77
+   "views": 330,
+   "retention": 95.65
   },
   {
    "id": "kqweRHSgEiA",
    "title": "Calculate Percentage Increase in Excel 📈 Easy % Change Formula #shorts",
-   "views": 136,
-   "retention": 97.02
+   "views": 149,
+   "retention": 93.4
+  },
+  {
+   "id": "O7SBhctjZA4",
+   "title": "Count Present Days in Excel ✅ Attendance Sheet COUNTIF Formula #shorts",
+   "views": 256,
+   "retention": 54.36
   },
   {
    "id": "65dWqD10yTA",
@@ -202,16 +208,10 @@
    "retention": 107.5
   },
   {
-   "id": "pJYT5ceA6aM",
-   "title": "IF Formula in Excel 📊 IF Function Explained for Beginners",
-   "views": 158,
-   "retention": 76.03
-  },
-  {
    "id": "0FDxtTA45V4",
    "title": "No Sound on Windows? Try These 5 Fixes 🔊 ¦ ExcelNova #shorts",
-   "views": 719,
-   "retention": 53
+   "views": 721,
+   "retention": 52.81
   }
  ],
  "rules": [

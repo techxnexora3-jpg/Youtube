@@ -1,0 +1,98 @@
+{
+ "kind": "list",
+ "slug": "powerpoint-morph-transition",
+ "pl": [
+  "Microsoft PowerPoint tutorials",
+  "PLWacXjacei-A"
+ ],
+ "title": "Morph Transition in PowerPoint ✨ Smooth Animation in 5 Steps #shorts",
+ "accent": [
+  255,
+  110,
+  60
+ ],
+ "accent2": [
+  255,
+  200,
+  0
+ ],
+ "thumb_first": true,
+ "intro": [
+  "MORPH",
+  "TRANSITION",
+  "in PowerPoint"
+ ],
+ "tips": [
+  [
+   "Ctrl + D",
+   "Duplicate the Slide",
+   "Same objects on both slides"
+  ],
+  [
+   "Move & Resize",
+   "Change Slide Two",
+   "Move, resize or recolor objects"
+  ],
+  [
+   "Transitions",
+   "Choose Morph",
+   "Slide two → Transitions → Morph"
+  ],
+  [
+   "Effect Options",
+   "Pick the Effect",
+   "Objects, Words or Characters"
+  ],
+  [
+   "F5",
+   "Play the Show",
+   "Watch it move smoothly"
+  ]
+ ],
+ "lines": [
+  "Make smooth animation in PowerPoint with Morph!",
+  "One. Press control D to duplicate your slide.",
+  "Two. On the new slide, move or resize the objects.",
+  "Three. Select slide two, go to Transitions, and choose Morph.",
+  "Four. In Effect Options, pick objects, words or characters.",
+  "Five. Press F5 and watch it move smoothly.",
+  "Try it in your next presentation, and subscribe to Excel Nova!"
+ ],
+ "outro": [
+  "Try it in",
+  "your next slides!"
+ ],
+ "thumb": {
+  "line1": "MORPH",
+  "line2": "TRANSITION",
+  "badge": "POWERPOINT",
+  "v_keys": [
+   "Morph"
+  ]
+ },
+ "desc": [
+  "Make smooth animations in PowerPoint with the Morph transition — no animation panel needed (PowerPoint 2019, 2021 and Microsoft 365).",
+  "",
+  "1️⃣ Select the slide and press Ctrl + D to duplicate it",
+  "2️⃣ On the second slide, move, resize or recolor the objects",
+  "3️⃣ Select the second slide → Transitions → Morph",
+  "4️⃣ Effect Options → Objects, Words or Characters",
+  "5️⃣ Press F5 to play the slide show"
+ ],
+ "hashtags": "#shorts #powerpoint #morph #powerpointtips #presentation #officetips #excelnova",
+ "tags": [
+  "morph transition powerpoint",
+  "powerpoint morph",
+  "powerpoint animation",
+  "powerpoint tips",
+  "smooth animation powerpoint",
+  "microsoft powerpoint tutorial",
+  "excelnova"
+ ],
+ "work_dir": ".",
+ "vo_dir": "./vo",
+ "out": "powerpoint-morph-transition.mp4",
+ "thumb_v_out": "powerpoint-morph-transition_thumbnail.jpg",
+ "description": "Make smooth animations in PowerPoint with the Morph transition — no animation panel needed (PowerPoint 2019, 2021 and Microsoft 365).\n\n1️⃣ Select the slide and press Ctrl + D to duplicate it\n2️⃣ On the second slide, move, resize or recolor the objects\n3️⃣ Select the second slide → Transitions → Morph\n4️⃣ Effect Options → Objects, Words or Characters\n5️⃣ Press F5 to play the slide show\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Microsoft PowerPoint tutorials: https://www.youtube.com/playlist?list=PLWacXjacei-A\n\n#shorts #powerpoint #morph #powerpointtips #presentation #officetips #excelnova",
+ "playlist": "PLWacXjacei-A"
+}

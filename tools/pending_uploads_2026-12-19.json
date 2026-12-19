@@ -1,0 +1,108 @@
+{
+ "done": [],
+ "pending": [
+  {
+   "slug": "excel-total-hours-worked",
+   "title": "Calculate Hours Worked in Excel ⏰ Time In Time Out Formula #shorts",
+   "playlist": "PLM9782FyPzxw",
+   "folder": "shorts/2026-12-19-excel-total-hours-worked",
+   "status": "pending upload",
+   "description": "Calculate hours worked in Excel from Time In and Time Out: =(C2-B2)*24.\nPerfect for attendance sheets, timesheets and salary calculations.\n\n1️⃣ Time In in column B, Time Out in column C\n2️⃣ In D2 type =(C2-B2)*24\n3️⃣ Press Enter (9:00 AM to 5:30 PM = 8.5 hours)\n4️⃣ Drag the fill handle down (format column D as Number, not Time)\n5️⃣ Night shift past midnight: =MOD(C2-B2,1)*24\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Microsoft Excel tutorials: https://www.youtube.com/playlist?list=PLM9782FyPzxw\n\n#shorts #excel #exceltips #timesheet #attendancesheet #microsoftexcel #excelnova",
+   "tags": [
+    "hours worked excel",
+    "calculate hours in excel",
+    "time in time out excel",
+    "excel timesheet formula",
+    "attendance sheet excel",
+    "excel time formula",
+    "microsoft excel",
+    "excelnova"
+   ]
+  },
+  {
+   "slug": "fix-touchpad-not-working",
+   "title": "Laptop Touchpad Not Working? Try These 5 Fixes 🖱️ #shorts",
+   "playlist": "PLLixvGopgLnE",
+   "folder": "shorts/2026-12-19-fix-touchpad-not-working",
+   "status": "pending upload",
+   "description": "Laptop touchpad not working on Windows 11 or Windows 10? Try these 5 quick fixes.\n\n1️⃣ Press the touchpad key (Fn + the F-key with the touchpad icon — it differs by laptop)\n2️⃣ Settings → Bluetooth & devices → Touchpad → turn Touchpad On\n3️⃣ In Touchpad settings, tick Leave touchpad on when a mouse is connected\n4️⃣ Device Manager → Mice and other pointing devices → right-click → Update driver\n5️⃣ Restart the laptop\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Computer Tips & Tricks: https://www.youtube.com/playlist?list=PLLixvGopgLnE\n\n#shorts #touchpad #laptop #windows11 #pcfix #windowstips #excelnova",
+   "tags": [
+    "touchpad not working",
+    "laptop touchpad not working",
+    "touchpad fix windows 11",
+    "enable touchpad windows 11",
+    "touchpad driver",
+    "pc fix",
+    "excelnova"
+   ]
+  },
+  {
+   "slug": "powerpoint-morph-transition",
+   "title": "Morph Transition in PowerPoint ✨ Smooth Animation in 5 Steps #shorts",
+   "playlist": "PLWacXjacei-A",
+   "folder": "shorts/2026-12-19-powerpoint-morph-transition",
+   "status": "pending upload",
+   "description": "Make smooth animations in PowerPoint with the Morph transition — no animation panel needed (PowerPoint 2019, 2021 and Microsoft 365).\n\n1️⃣ Select the slide and press Ctrl + D to duplicate it\n2️⃣ On the second slide, move, resize or recolor the objects\n3️⃣ Select the second slide → Transitions → Morph\n4️⃣ Effect Options → Objects, Words or Characters\n5️⃣ Press F5 to play the slide show\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Microsoft PowerPoint tutorials: https://www.youtube.com/playlist?list=PLWacXjacei-A\n\n#shorts #powerpoint #morph #powerpointtips #presentation #officetips #excelnova",
+   "tags": [
+    "morph transition powerpoint",
+    "powerpoint morph",
+    "powerpoint animation",
+    "powerpoint tips",
+    "smooth animation powerpoint",
+    "microsoft powerpoint tutorial",
+    "excelnova"
+   ]
+  },
+  {
+   "slug": "fix-laptop-overheating",
+   "title": "Laptop Overheating? Try These 5 Fixes 🔥 #shorts",
+   "playlist": "PLLixvGopgLnE",
+   "folder": "shorts/2026-12-19-fix-laptop-overheating",
+   "status": "pending upload",
+   "description": "Laptop overheating or getting too hot on Windows 11 or Windows 10? Try these 5 quick fixes.\n\n1️⃣ Use the laptop on a hard, flat surface — never on a bed, pillow or blanket\n2️⃣ Clean the air vents (turn it off first) — dust blocks the fan\n3️⃣ Ctrl + Shift + Esc → Task Manager → sort by CPU → End task on heavy apps you don't need\n4️⃣ Settings → System → Power & battery → Power mode → Best power efficiency\n5️⃣ Use a laptop cooling pad\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Computer Tips & Tricks: https://www.youtube.com/playlist?list=PLLixvGopgLnE\n\n#shorts #laptop #overheating #windows11 #pcfix #techtips #excelnova",
+   "tags": [
+    "laptop overheating",
+    "laptop getting hot",
+    "how to cool down laptop",
+    "laptop fan noise",
+    "high cpu usage fix",
+    "pc fix",
+    "excelnova"
+   ]
+  },
+  {
+   "slug": "fix-microphone-not-working",
+   "title": "Microphone Not Working on Windows? Try These 5 Fixes 🎤 #shorts",
+   "playlist": "PLLixvGopgLnE",
+   "folder": "shorts/2026-12-19-fix-microphone-not-working",
+   "status": "pending upload",
+   "description": "Microphone not working on Windows 11 or Windows 10? Try these 5 quick fixes.\n\n1️⃣ Settings → Privacy & security → Microphone → turn on Microphone access\n2️⃣ Settings → System → Sound → Input → choose the right microphone\n3️⃣ Click your microphone → raise the Input volume\n4️⃣ Check the headset mute button, then unplug and plug it in again\n5️⃣ Device Manager → Audio inputs and outputs → right-click → Update driver\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Computer Tips & Tricks: https://www.youtube.com/playlist?list=PLLixvGopgLnE\n\n#shorts #microphone #windows11 #pcfix #windowstips #techtips #excelnova",
+   "tags": [
+    "microphone not working",
+    "mic not working windows 11",
+    "microphone access windows",
+    "headset mic not working",
+    "fix microphone windows 10",
+    "pc fix",
+    "excelnova"
+   ]
+  },
+  {
+   "slug": "fix-camera-not-working",
+   "title": "Laptop Camera Not Working? Try These 5 Fixes 📷 #shorts",
+   "playlist": "PLLixvGopgLnE",
+   "folder": "shorts/2026-12-19-fix-camera-not-working",
+   "status": "pending upload",
+   "description": "Laptop camera or webcam not working on Windows 11 or Windows 10? Try these 5 quick fixes.\n\n1️⃣ Slide open the camera privacy shutter, or press the camera key (some laptops)\n2️⃣ Settings → Privacy & security → Camera → turn on Camera access\n3️⃣ Close other apps — only one app can use the camera at a time\n4️⃣ Device Manager → Cameras → right-click → Update driver\n5️⃣ Restart the laptop\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Computer Tips & Tricks: https://www.youtube.com/playlist?list=PLLixvGopgLnE\n\n#shorts #webcam #camera #windows11 #pcfix #windowstips #excelnova",
+   "tags": [
+    "laptop camera not working",
+    "webcam not working windows 11",
+    "camera access windows",
+    "fix webcam",
+    "camera privacy settings",
+    "pc fix",
+    "excelnova"
+   ]
+  }
+ ]
+}

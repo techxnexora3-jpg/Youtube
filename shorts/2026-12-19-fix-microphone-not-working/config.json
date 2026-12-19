@@ -1,0 +1,98 @@
+{
+ "kind": "list",
+ "slug": "fix-microphone-not-working",
+ "pl": [
+  "Computer Tips & Tricks",
+  "PLLixvGopgLnE"
+ ],
+ "title": "Microphone Not Working on Windows? Try These 5 Fixes 🎤 #shorts",
+ "accent": [
+  170,
+  90,
+  255
+ ],
+ "accent2": [
+  255,
+  200,
+  0
+ ],
+ "thumb_first": true,
+ "intro": [
+  "MIC",
+  "NOT WORKING?",
+  "5 fixes"
+ ],
+ "tips": [
+  [
+   "Privacy",
+   "Allow Microphone Access",
+   "Privacy & security → Microphone"
+  ],
+  [
+   "Input",
+   "Pick the Right Mic",
+   "Settings → System → Sound → Input"
+  ],
+  [
+   "Volume",
+   "Raise Input Volume",
+   "Sound → your mic → Input volume"
+  ],
+  [
+   "Mute switch",
+   "Check Mute & Cable",
+   "Headset mute button, plug it in again"
+  ],
+  [
+   "Update driver",
+   "Update the Driver",
+   "Device Manager → Audio inputs"
+  ]
+ ],
+ "lines": [
+  "Microphone not working on Windows? Try these five fixes!",
+  "One. In privacy settings, allow apps to use the microphone.",
+  "Two. In sound settings, pick the right input device.",
+  "Three. Turn up the input volume.",
+  "Four. Check the headset mute button and plug it in again.",
+  "Five. Update the driver in Device Manager.",
+  "Which fix worked for you? Comment below, and subscribe to Excel Nova!"
+ ],
+ "outro": [
+  "Which fix",
+  "worked for you?"
+ ],
+ "thumb": {
+  "line1": "MIC",
+  "line2": "NOT WORKING?",
+  "badge": "5 FIXES",
+  "v_keys": [
+   "Mic Access ON"
+  ]
+ },
+ "desc": [
+  "Microphone not working on Windows 11 or Windows 10? Try these 5 quick fixes.",
+  "",
+  "1️⃣ Settings → Privacy & security → Microphone → turn on Microphone access",
+  "2️⃣ Settings → System → Sound → Input → choose the right microphone",
+  "3️⃣ Click your microphone → raise the Input volume",
+  "4️⃣ Check the headset mute button, then unplug and plug it in again",
+  "5️⃣ Device Manager → Audio inputs and outputs → right-click → Update driver"
+ ],
+ "hashtags": "#shorts #microphone #windows11 #pcfix #windowstips #techtips #excelnova",
+ "tags": [
+  "microphone not working",
+  "mic not working windows 11",
+  "microphone access windows",
+  "headset mic not working",
+  "fix microphone windows 10",
+  "pc fix",
+  "excelnova"
+ ],
+ "work_dir": ".",
+ "vo_dir": "./vo",
+ "out": "fix-microphone-not-working.mp4",
+ "thumb_v_out": "fix-microphone-not-working_thumbnail.jpg",
+ "description": "Microphone not working on Windows 11 or Windows 10? Try these 5 quick fixes.\n\n1️⃣ Settings → Privacy & security → Microphone → turn on Microphone access\n2️⃣ Settings → System → Sound → Input → choose the right microphone\n3️⃣ Click your microphone → raise the Input volume\n4️⃣ Check the headset mute button, then unplug and plug it in again\n5️⃣ Device Manager → Audio inputs and outputs → right-click → Update driver\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Computer Tips & Tricks: https://www.youtube.com/playlist?list=PLLixvGopgLnE\n\n#shorts #microphone #windows11 #pcfix #windowstips #techtips #excelnova",
+ "playlist": "PLLixvGopgLnE"
+}
