@@ -1,12 +1,12 @@
 # Publish now — upload status
 
-Nothing waiting. All 6 videos for 2026-12-18 are published at ~13:36 Riyadh (the long video + 4 Shorts via Zapier, the Word Short via Buffer), each in its playlist with its thumbnail set. Do not upload them by hand.
+6 Shorts for 2026-12-19 are ready and waiting. At 06:23 Riyadh the YouTube daily limit stopped both gateways (Zapier: "throttled without retry"; Buffer: "daily posting limit"), because yesterday's batch went out at ~13:36 Riyadh. Claude retries automatically at **13:46 Riyadh** (Zapier first, then Buffer). Do not upload them by hand.
 
-| Video | Playlist | YouTube |
-|---|---|---|
-| 10 Excel Formulas Every Office Worker Needs 📊 Beginner to Pro Tutorial | Excel | https://youtube.com/watch?v=Z4pHwCqPLiE |
-| 5 Windows Shortcuts You're NOT Using 🔥 Win + V, Win + Shift + S #shorts | Computer Tips & Tricks | https://youtube.com/shorts/-L4d6rc30HA |
-| Laptop Battery Draining Fast? Try These 5 Fixes 🔋 #shorts | Computer Tips & Tricks | https://youtube.com/shorts/avEQgJYaots |
-| Calculate Due Date in Excel 📅 Add Days to a Date (Easy) #shorts | Excel | https://youtube.com/shorts/WZwJM_bg96Q |
-| Printer Not Printing? Try These 5 Fixes 🖨️ #shorts | Computer Tips & Tricks | https://youtube.com/shorts/UOcVelazhUA |
-| Table of Contents in Word 📑 Automatic in 5 Steps #shorts | Word | https://youtube.com/shorts/t7HtN7Qzh4c |
+| # | Video | Playlist | Folder |
+|---|---|---|---|
+| 1 | Calculate Hours Worked in Excel ⏰ Time In Time Out Formula #shorts | Excel | shorts/2026-12-19-excel-total-hours-worked/ |
+| 2 | Laptop Touchpad Not Working? Try These 5 Fixes 🖱️ #shorts | Computer Tips & Tricks | shorts/2026-12-19-fix-touchpad-not-working/ |
+| 3 | Morph Transition in PowerPoint ✨ Smooth Animation in 5 Steps #shorts | PowerPoint | shorts/2026-12-19-powerpoint-morph-transition/ |
+| 4 | Laptop Overheating? Try These 5 Fixes 🔥 #shorts | Computer Tips & Tricks | shorts/2026-12-19-fix-laptop-overheating/ |
+| 5 | Microphone Not Working on Windows? Try These 5 Fixes 🎤 #shorts | Computer Tips & Tricks | shorts/2026-12-19-fix-microphone-not-working/ |
+| 6 | Laptop Camera Not Working? Try These 5 Fixes 📷 #shorts | Computer Tips & Tricks | shorts/2026-12-19-fix-camera-not-working/ |

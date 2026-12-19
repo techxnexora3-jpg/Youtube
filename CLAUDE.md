@@ -152,6 +152,12 @@ Add a video: YouTube API `POST playlistItems?part=snippet` with `{"snippet":{"pl
 | 2026-12-18 | Calculate Due Date in Excel 📅 Add Days to a Date (Easy) #shorts | ✅ Public 2026-12-18 — https://youtube.com/shorts/WZwJM_bg96Q (in playlist, thumbnail set) | Excel | — |
 | 2026-12-18 | Printer Not Printing? Try These 5 Fixes 🖨️ #shorts | ✅ Public 2026-12-18 — https://youtube.com/shorts/UOcVelazhUA (in playlist, thumbnail set) | Computer Tips & Tricks | — |
 | 2026-12-18 | Table of Contents in Word 📑 Automatic in 5 Steps #shorts | ✅ Public 2026-12-18 via Buffer — https://youtube.com/shorts/t7HtN7Qzh4c (in playlist, thumbnail set) | Word | — |
+| 2026-12-19 | Calculate Hours Worked in Excel ⏰ Time In Time Out Formula #shorts | ⏳ pending upload (retry 13:46 Riyadh) | Excel | — |
+| 2026-12-19 | Laptop Touchpad Not Working? Try These 5 Fixes 🖱️ #shorts | ⏳ pending upload (retry 13:46 Riyadh) | Computer Tips & Tricks | — |
+| 2026-12-19 | Morph Transition in PowerPoint ✨ Smooth Animation in 5 Steps #shorts | ⏳ pending upload (retry 13:46 Riyadh) | PowerPoint | — |
+| 2026-12-19 | Laptop Overheating? Try These 5 Fixes 🔥 #shorts | ⏳ pending upload (retry 13:46 Riyadh) | Computer Tips & Tricks | — |
+| 2026-12-19 | Microphone Not Working on Windows? Try These 5 Fixes 🎤 #shorts | ⏳ pending upload (retry 13:46 Riyadh) | Computer Tips & Tricks | — |
+| 2026-12-19 | Laptop Camera Not Working? Try These 5 Fixes 📷 #shorts | ⏳ pending upload (retry 13:46 Riyadh) | Computer Tips & Tricks | — |
 
 ## Tools
 See `tools/README.md` — config-driven voice, video and thumbnail generators.
