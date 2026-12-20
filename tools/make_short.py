@@ -19,7 +19,7 @@ import os as _os
 _WMP = _os.path.join(_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))), "brand", "logo", "excelnova_logo_watermark.png")  # owner logo 2026-12-20 (was brand/neon/excelnova_corner_watermark.png)
 WM = None
 if _os.path.exists(_WMP):
-    WM = Image.open(_WMP).convert("RGBA"); WM = WM.resize((230, round(230 * WM.size[1] / WM.size[0])), Image.LANCZOS)
+    WM = Image.open(_WMP).convert("RGBA"); WM = WM.resize((280, round(280 * WM.size[1] / WM.size[0])), Image.LANCZOS)
 CYAN = tuple(C["accent"]); MAG = tuple(C["accent2"]); WHITE = (245, 248, 255); DIM = (150, 165, 200)
 
 tips = [tuple(x) for x in C["tips"]]
@@ -105,7 +105,7 @@ for n in range(N):
         d.ellipse([px - r, yy - r, px + r, yy + r], fill=CYAN + (90,))
     # top brand bar
     if WM is not None:
-        img.alpha_composite(WM, (28, 28)); d = ImageDraw.Draw(img)
+        img.alpha_composite(WM, (22, 22)); d = ImageDraw.Draw(img)
     else:
         d.text((60, 70), "EXCEL", font=F(X, 46), fill=WHITE)
         d.text((60 + d.textlength("EXCEL", font=F(X, 46)), 70), "NOVA", font=F(X, 46), fill=(33, 214, 120))

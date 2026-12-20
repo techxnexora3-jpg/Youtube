@@ -19,7 +19,7 @@ WHITE = (245, 248, 255); DIM = (160, 175, 210); GREEN = (33, 214, 120); YEL = (2
 WM = Image.open(os.path.join(ROOT, "brand/neon/excelnova_corner_watermark.png")).convert("RGBA")
 WM = WM.resize((360, round(360 * WM.size[1] / WM.size[0])), Image.LANCZOS)  # thumbnail badge
 LOGO = Image.open(os.path.join(ROOT, "brand/logo/excelnova_logo_watermark.png")).convert("RGBA")  # owner logo 2026-12-20: on every video frame
-LOGO = LOGO.resize((150, 150), Image.LANCZOS)
+LOGO = LOGO.resize((175, 175), Image.LANCZOS)
 N = len(L["chapters"])
 
 def sh(cmd): subprocess.run(cmd, check=True)
@@ -34,7 +34,7 @@ def bg():
     for y in range(H): d.line([(0, y), (W, y)], fill=(int(8 + 10 * y / H), int(14 + 12 * y / H), int(28 + 24 * y / H)))
     for x in range(0, W, 80): d.line([(x, 0), (x, H)], fill=(20, 32, 50))
     for y in range(0, H, 80): d.line([(0, y), (W, y)], fill=(20, 32, 50))
-    img = img.convert("RGBA"); img.alpha_composite(LOGO, (40, 25)); return img
+    img = img.convert("RGBA"); img.alpha_composite(LOGO, (38, 12)); return img
 
 def fit(d, s, font, size, maxw):
     while size > 20 and d.textlength(s, font=F(font, size)) > maxw: size -= 2

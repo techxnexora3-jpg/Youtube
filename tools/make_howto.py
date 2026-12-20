@@ -26,7 +26,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 WMP = os.path.join(ROOT, "brand", "logo", "excelnova_logo_watermark.png")  # owner logo 2026-12-20 (was brand/neon/excelnova_corner_watermark.png)
 WM = None
 if os.path.exists(WMP):
-    WM = Image.open(WMP).convert("RGBA"); WM = WM.resize((230, round(230 * WM.size[1] / WM.size[0])), Image.LANCZOS)
+    WM = Image.open(WMP).convert("RGBA"); WM = WM.resize((280, round(280 * WM.size[1] / WM.size[0])), Image.LANCZOS)
 
 S = C["sheet"]; COLS = S["cols"]; ROWS = S["rows"]; RC = S["result_col"]; RES = S["results"]
 RESF = S.get("results_fmt", RES); CMAP = {k: tuple(v) for k, v in S.get("color_map", {}).items()}
@@ -159,7 +159,7 @@ arr[..., 0] = 8 + 12 * g_; arr[..., 1] = 14 + 14 * g_; arr[..., 2] = 26 + 26 * g
 BG = Image.fromarray(arr.astype(np.uint8)).convert("RGBA"); bd = ImageDraw.Draw(BG)
 for x in range(0, W, 90): bd.line([(x, 0), (x, H)], fill=(22, 34, 52), width=1)
 for y in range(0, H, 90): bd.line([(0, y), (W, y)], fill=(22, 34, 52), width=1)
-if WM is not None: BG.alpha_composite(WM, (28, 28))
+if WM is not None: BG.alpha_composite(WM, (22, 22))
 THUMB_RGBA = THUMB.convert("RGBA")
 STEPS = C["steps"]; CELL = S["cell"]
 GX = (W - GW) // 2; GY = 600
