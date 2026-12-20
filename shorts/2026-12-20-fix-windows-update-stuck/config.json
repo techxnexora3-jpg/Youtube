@@ -1,0 +1,98 @@
+{
+ "kind": "list",
+ "slug": "fix-windows-update-stuck",
+ "pl": [
+  "Computer Tips & Tricks",
+  "PLLixvGopgLnE"
+ ],
+ "title": "Windows Update Stuck? Try These 5 Fixes 🔄 #shorts",
+ "accent": [
+  0,
+  120,
+  255
+ ],
+ "accent2": [
+  255,
+  200,
+  0
+ ],
+ "thumb_first": true,
+ "intro": [
+  "WINDOWS UPDATE",
+  "STUCK?",
+  "5 fixes"
+ ],
+ "tips": [
+  [
+   "Restart",
+   "Wait, Then Restart",
+   "Give it time, then restart"
+  ],
+  [
+   "Troubleshoot",
+   "Run the Troubleshooter",
+   "Troubleshoot → Windows Update"
+  ],
+  [
+   "Free space",
+   "Free Up Disk Space",
+   "Storage → Temporary files"
+  ],
+  [
+   "Unplug USB",
+   "Unplug Extra Devices",
+   "USB drives, printers, phones"
+  ],
+  [
+   "Pause updates",
+   "Pause, Then Resume",
+   "Settings → Windows Update"
+  ]
+ ],
+ "lines": [
+  "Windows update stuck? Try these five fixes!",
+  "One. Wait a while, then restart your PC.",
+  "Two. Run the Windows Update troubleshooter.",
+  "Three. Free up disk space by deleting temporary files.",
+  "Four. Unplug USB drives and other extra devices.",
+  "Five. Pause updates, then resume them.",
+  "Which fix worked for you? Comment below, and subscribe to Excel Nova!"
+ ],
+ "outro": [
+  "Which fix",
+  "worked for you?"
+ ],
+ "thumb": {
+  "line1": "WINDOWS UPDATE",
+  "line2": "STUCK?",
+  "badge": "5 FIXES",
+  "v_keys": [
+   "Troubleshoot"
+  ]
+ },
+ "desc": [
+  "Windows Update stuck or not installing on Windows 11 or Windows 10? Try these 5 quick fixes.",
+  "",
+  "1️⃣ Wait a while (big updates can take time), then restart the PC",
+  "2️⃣ Settings → System → Troubleshoot → Other troubleshooters → Windows Update → Run",
+  "3️⃣ Free up space: Settings → System → Storage → Temporary files → Remove files",
+  "4️⃣ Unplug USB drives, printers and other extra devices",
+  "5️⃣ Settings → Windows Update → Pause updates, then Resume updates"
+ ],
+ "hashtags": "#shorts #windowsupdate #windows11 #pcfix #windowstips #techtips #excelnova",
+ "tags": [
+  "windows update stuck",
+  "windows update not working",
+  "windows update troubleshooter",
+  "windows 11 update stuck",
+  "fix windows update",
+  "pc fix",
+  "excelnova"
+ ],
+ "work_dir": ".",
+ "vo_dir": "./vo",
+ "out": "fix-windows-update-stuck.mp4",
+ "thumb_v_out": "fix-windows-update-stuck_thumbnail.jpg",
+ "description": "Windows Update stuck or not installing on Windows 11 or Windows 10? Try these 5 quick fixes.\n\n1️⃣ Wait a while (big updates can take time), then restart the PC\n2️⃣ Settings → System → Troubleshoot → Other troubleshooters → Windows Update → Run\n3️⃣ Free up space: Settings → System → Storage → Temporary files → Remove files\n4️⃣ Unplug USB drives, printers and other extra devices\n5️⃣ Settings → Windows Update → Pause updates, then Resume updates\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Computer Tips & Tricks: https://www.youtube.com/playlist?list=PLLixvGopgLnE\n\n#shorts #windowsupdate #windows11 #pcfix #windowstips #techtips #excelnova",
+ "playlist": "PLLixvGopgLnE"
+}

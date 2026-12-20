@@ -1,0 +1,158 @@
+{
+ "kind": "howto",
+ "slug": "excel-expiry-date-edate",
+ "pl": [
+  "Microsoft Excel tutorials",
+  "PLM9782FyPzxw"
+ ],
+ "title": "Calculate Expiry Date in Excel ⏳ Add Months with EDATE #shorts",
+ "accent": [
+  255,
+  70,
+  110
+ ],
+ "accent2": [
+  255,
+  200,
+  0
+ ],
+ "sheet": {
+  "cols": [
+   {
+    "h": "Item",
+    "w": 230
+   },
+   {
+    "h": "Start",
+    "w": 250
+   },
+   {
+    "h": "Months",
+    "w": 170
+   },
+   {
+    "h": "Expiry",
+    "w": 250
+   }
+  ],
+  "rows": [
+   [
+    "Membership",
+    "10-Jan-2026",
+    "12",
+    ""
+   ],
+   [
+    "Warranty",
+    "31-Mar-2026",
+    "6",
+    ""
+   ],
+   [
+    "Trial",
+    "20-May-2026",
+    "3",
+    ""
+   ],
+   [
+    "Contract",
+    "15-Aug-2026",
+    "24",
+    ""
+   ],
+   [
+    "Plan",
+    "30-Nov-2026",
+    "3",
+    ""
+   ]
+  ],
+  "result_col": 3,
+  "cell": "D2",
+  "formula": "=EDATE(B2,C2)",
+  "results": [
+   "10-Jan-2027",
+   "30-Sep-2026",
+   "20-Aug-2026",
+   "15-Aug-2028",
+   "28-Feb-2027"
+  ]
+ },
+ "steps": [
+  {
+   "cap": "The Problem",
+   "sub": "When does each one expire?"
+  },
+  {
+   "cap": "Click D2 & Type",
+   "formula": "=EDATE(B2,C2)",
+   "type": true,
+   "sel": 0,
+   "sub": "EDATE adds whole months"
+  },
+  {
+   "cap": "Press Enter",
+   "formula": "=EDATE(B2,C2)",
+   "filled": 1,
+   "sel": 0,
+   "sub": "10-Jan-2026 + 12 months = 10-Jan-2027"
+  },
+  {
+   "cap": "Drag Down",
+   "formula": "=EDATE(B2,C2)",
+   "filled": "anim",
+   "sub": "Format column D as Date"
+  },
+  {
+   "cap": "Month End Safe",
+   "formula": "=EDATE(B2,C2)",
+   "filled": "all",
+   "sub": "30-Nov + 3 months = 28-Feb, not 30-Feb"
+  }
+ ],
+ "lines": [
+  "How to calculate an expiry date in Excel!",
+  "Here are start dates and months. When does each one expire?",
+  "In D2 type: equals EDATE, B2, comma, C2.",
+  "Press Enter. January tenth plus twelve months is January tenth next year!",
+  "Drag it down and format the column as a date.",
+  "EDATE even handles month ends, like February.",
+  "Save this, and subscribe to Excel Nova for daily Excel tricks!"
+ ],
+ "thumb": {
+  "line1": "EXPIRY DATE",
+  "line2": "IN 1 FORMULA",
+  "badge": "EXCEL TRICK"
+ },
+ "desc": [
+  "Calculate an expiry date in Excel by adding months to a date with EDATE: =EDATE(B2,C2).",
+  "Perfect for warranties, memberships, contracts, subscriptions and trials.",
+  "",
+  "1️⃣ Start date in column B, number of months in column C",
+  "2️⃣ In D2 type =EDATE(B2,C2)",
+  "3️⃣ Press Enter (10-Jan-2026 + 12 months = 10-Jan-2027)",
+  "4️⃣ Drag the fill handle down and format column D as a Date",
+  "5️⃣ Month ends are handled: 30-Nov-2026 + 3 months = 28-Feb-2027"
+ ],
+ "hashtags": "#shorts #excel #exceltips #edate #exceldates #microsoftexcel #excelnova",
+ "tags": [
+  "expiry date excel",
+  "edate excel",
+  "add months to date excel",
+  "excel date formula",
+  "warranty expiry excel",
+  "excel tips",
+  "microsoft excel",
+  "excelnova"
+ ],
+ "outro": [
+  "Save this",
+  "for later!"
+ ],
+ "work_dir": ".",
+ "vo_dir": "./vo",
+ "out": "excel-expiry-date-edate.mp4",
+ "thumb_v_out": "excel-expiry-date-edate_thumbnail.jpg",
+ "description": "Calculate an expiry date in Excel by adding months to a date with EDATE: =EDATE(B2,C2).\nPerfect for warranties, memberships, contracts, subscriptions and trials.\n\n1️⃣ Start date in column B, number of months in column C\n2️⃣ In D2 type =EDATE(B2,C2)\n3️⃣ Press Enter (10-Jan-2026 + 12 months = 10-Jan-2027)\n4️⃣ Drag the fill handle down and format column D as a Date\n5️⃣ Month ends are handled: 30-Nov-2026 + 3 months = 28-Feb-2027\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Microsoft Excel tutorials: https://www.youtube.com/playlist?list=PLM9782FyPzxw\n\n#shorts #excel #exceltips #edate #exceldates #microsoftexcel #excelnova",
+ "playlist": "PLM9782FyPzxw"
+}
