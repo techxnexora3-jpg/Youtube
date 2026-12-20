@@ -158,6 +158,12 @@ Add a video: YouTube API `POST playlistItems?part=snippet` with `{"snippet":{"pl
 | 2026-12-19 | Laptop Overheating? Try These 5 Fixes 🔥 #shorts | ✅ Public 2026-12-19 — https://youtube.com/shorts/eMAFeDS05gA (in playlist, vertical thumbnail verified) | Computer Tips & Tricks | — |
 | 2026-12-19 | Microphone Not Working on Windows? Try These 5 Fixes 🎤 #shorts | ✅ Public 2026-12-19 — https://youtube.com/shorts/-vOehNESZTo (in playlist, vertical thumbnail verified) | Computer Tips & Tricks | — |
 | 2026-12-19 | Laptop Camera Not Working? Try These 5 Fixes 📷 #shorts | ✅ Public 2026-12-19 via Buffer — https://youtube.com/shorts/VhMzeusJe-s (in playlist, vertical thumbnail verified) | Computer Tips & Tricks | — |
+| 2026-12-20 | 9 Excel Date & Time Formulas You Need 📅 Beginner to Pro Tutorial (LONG) | ⏳ pending upload (retry 13:57 Riyadh) | Excel | — |
+| 2026-12-20 | Get Day Name from Date in Excel 📅 TEXT Formula (Monday, Tuesday) #shorts | ⏳ pending upload (retry 13:57 Riyadh) | Excel | — |
+| 2026-12-20 | Windows Update Stuck? Try These 5 Fixes 🔄 #shorts | ⏳ pending upload (retry 13:57 Riyadh) | Computer Tips & Tricks | — |
+| 2026-12-20 | Days Between Two Dates in Excel 📆 Easy Formula (No Function Needed) #shorts | ⏳ pending upload (retry 13:57 Riyadh) | Excel | — |
+| 2026-12-20 | Drop-Down List in Google Sheets ⬇️ Easy in 5 Steps #shorts | ⏳ pending upload (retry 13:57 Riyadh) | Office | — |
+| 2026-12-20 | Calculate Expiry Date in Excel ⏳ Add Months with EDATE #shorts | ⏳ pending upload (retry 13:57 Riyadh) | Excel | — |
 
 ## Tools
 See `tools/README.md` — config-driven voice, video and thumbnail generators.

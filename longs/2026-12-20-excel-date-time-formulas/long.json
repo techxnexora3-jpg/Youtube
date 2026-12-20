@@ -1,0 +1,80 @@
+{
+ "slug": "excel-date-time-formulas",
+ "title": "9 Excel Date & Time Formulas You Need 📅 Beginner to Pro Tutorial",
+ "playlist": "PLM9782FyPzxw",
+ "playlist_name": "Microsoft Excel tutorials",
+ "work_dir": "/tmp/claude-0/s/138717735210/long2",
+ "out_dir": "longs/2026-12-20-excel-date-time-formulas",
+ "intro_line": "Here are nine Excel date and time formulas you need. Days between dates, age, due dates, expiry dates, working days, hours worked, and more. Let's start!",
+ "outro_line": "That's nine Excel date and time formulas that save you hours. Which one will you use first? Tell me in the comments, and subscribe to Excel Nova!",
+ "thumb": {
+  "line1": "9 DATE & TIME",
+  "line2": "FORMULAS",
+  "badge": "EXCEL TUTORIAL"
+ },
+ "desc_top": [
+  "9 Excel date and time formulas you need — days between two dates, age from date of birth, due date, expiry date with EDATE, day name with TEXT, working days with NETWORKDAYS, hours worked, overtime and minutes to hours.",
+  "Each formula is shown step by step on a real sheet: type it, press Enter, drag it down. Beginner friendly."
+ ],
+ "hashtags": "#excel #exceltips #exceldates #excelformulas #microsoftexcel #exceltutorial #excelnova",
+ "tags": [
+  "excel date formulas",
+  "excel time formulas",
+  "excel date and time",
+  "days between two dates excel",
+  "datedif excel",
+  "edate excel",
+  "networkdays excel",
+  "hours worked excel",
+  "excel tutorial for beginners",
+  "microsoft excel",
+  "excelnova"
+ ],
+ "chapters": [
+  {
+   "src": "shorts/2026-12-20-excel-days-between-two-dates",
+   "name": "Days Between Two Dates",
+   "lead": "Number One."
+  },
+  {
+   "src": "shorts/2026-12-15-excel-age-from-date-of-birth",
+   "name": "Age from Date of Birth",
+   "lead": "Number Two."
+  },
+  {
+   "src": "shorts/2026-12-18-excel-due-date-add-days",
+   "name": "Due Date (Add Days)",
+   "lead": "Number Three."
+  },
+  {
+   "src": "shorts/2026-12-20-excel-expiry-date-edate",
+   "name": "Expiry Date (Add Months)",
+   "lead": "Number Four."
+  },
+  {
+   "src": "shorts/2026-12-20-excel-day-name-from-date",
+   "name": "Day Name from Date",
+   "lead": "Number Five."
+  },
+  {
+   "src": "shorts/2026-12-16-excel-working-days-networkdays",
+   "name": "Working Days",
+   "lead": "Number Six."
+  },
+  {
+   "src": "shorts/2026-12-19-excel-total-hours-worked",
+   "name": "Hours Worked",
+   "lead": "Number Seven."
+  },
+  {
+   "src": "shorts/2026-12-15-excel-overtime-hours",
+   "name": "Overtime Hours",
+   "lead": "Number Eight."
+  },
+  {
+   "src": "shorts/2026-12-17-excel-minutes-to-hours",
+   "name": "Minutes to Hours",
+   "lead": "Number Nine."
+  }
+ ]
+}

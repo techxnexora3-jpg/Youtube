@@ -1,12 +1,12 @@
 # Publish now — upload status
 
-Nothing waiting. All 6 Shorts for 2026-12-19 are published at ~13:48 Riyadh (5 via Zapier, the camera Short via Buffer), each in its playlist with its vertical thumbnail verified. Do not upload them by hand.
+Sunday 2026-12-20: the weekly long video + 5 Shorts are ready. Yesterday's batch went out at ~13:47 Riyadh, so the YouTube daily limit blocks uploads until then. Claude uploads automatically at **13:57 Riyadh** (long video first; Zapier first, then Buffer). Do not upload them by hand.
 
-| Video | Playlist | YouTube |
-|---|---|---|
-| Calculate Hours Worked in Excel ⏰ Time In Time Out Formula #shorts | Excel | https://youtube.com/shorts/cQrj2dB9GrI |
-| Laptop Touchpad Not Working? Try These 5 Fixes 🖱️ #shorts | Computer Tips & Tricks | https://youtube.com/shorts/z0LNYsg5j58 |
-| Morph Transition in PowerPoint ✨ Smooth Animation in 5 Steps #shorts | PowerPoint | https://youtube.com/shorts/qp4EIa8Q8Vs |
-| Laptop Overheating? Try These 5 Fixes 🔥 #shorts | Computer Tips & Tricks | https://youtube.com/shorts/eMAFeDS05gA |
-| Microphone Not Working on Windows? Try These 5 Fixes 🎤 #shorts | Computer Tips & Tricks | https://youtube.com/shorts/-vOehNESZTo |
-| Laptop Camera Not Working? Try These 5 Fixes 📷 #shorts | Computer Tips & Tricks | https://youtube.com/shorts/VhMzeusJe-s |
+| # | Video | Playlist | Folder |
+|---|---|---|---|
+| 1 | 9 Excel Date & Time Formulas You Need 📅 Beginner to Pro Tutorial | Excel | longs/2026-12-20-excel-date-time-formulas/ |
+| 2 | Get Day Name from Date in Excel 📅 TEXT Formula (Monday, Tuesday) #shorts | Excel | shorts/2026-12-20-excel-day-name-from-date/ |
+| 3 | Windows Update Stuck? Try These 5 Fixes 🔄 #shorts | Computer Tips & Tricks | shorts/2026-12-20-fix-windows-update-stuck/ |
+| 4 | Days Between Two Dates in Excel 📆 Easy Formula (No Function Needed) #shorts | Excel | shorts/2026-12-20-excel-days-between-two-dates/ |
+| 5 | Drop-Down List in Google Sheets ⬇️ Easy in 5 Steps #shorts | Office | shorts/2026-12-20-google-sheets-dropdown-list/ |
+| 6 | Calculate Expiry Date in Excel ⏳ Add Months with EDATE #shorts | Excel | shorts/2026-12-20-excel-expiry-date-edate/ |
