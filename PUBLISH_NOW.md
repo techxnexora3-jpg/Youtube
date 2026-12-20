@@ -1,12 +1,12 @@
 # Publish now — upload status
 
-Sunday 2026-12-20: the weekly long video + 5 Shorts are ready. Yesterday's batch went out at ~13:47 Riyadh, so the YouTube daily limit blocks uploads until then. Claude uploads automatically at **13:57 Riyadh** (long video first; Zapier first, then Buffer). Do not upload them by hand.
+Nothing waiting. Sunday 2026-12-20: the weekly long video + 5 Shorts are published at ~13:58 Riyadh (long video + 4 Shorts via Zapier, the EDATE Short via Buffer), each in its playlist with its thumbnail set. Do not upload them by hand.
 
-| # | Video | Playlist | Folder |
-|---|---|---|---|
-| 1 | 9 Excel Date & Time Formulas You Need 📅 Beginner to Pro Tutorial | Excel | longs/2026-12-20-excel-date-time-formulas/ |
-| 2 | Get Day Name from Date in Excel 📅 TEXT Formula (Monday, Tuesday) #shorts | Excel | shorts/2026-12-20-excel-day-name-from-date/ |
-| 3 | Windows Update Stuck? Try These 5 Fixes 🔄 #shorts | Computer Tips & Tricks | shorts/2026-12-20-fix-windows-update-stuck/ |
-| 4 | Days Between Two Dates in Excel 📆 Easy Formula (No Function Needed) #shorts | Excel | shorts/2026-12-20-excel-days-between-two-dates/ |
-| 5 | Drop-Down List in Google Sheets ⬇️ Easy in 5 Steps #shorts | Office | shorts/2026-12-20-google-sheets-dropdown-list/ |
-| 6 | Calculate Expiry Date in Excel ⏳ Add Months with EDATE #shorts | Excel | shorts/2026-12-20-excel-expiry-date-edate/ |
+| Video | Playlist | YouTube |
+|---|---|---|
+| 9 Excel Date & Time Formulas You Need 📅 Beginner to Pro Tutorial | Excel | https://youtube.com/watch?v=3wpkWFWVY20 |
+| Get Day Name from Date in Excel 📅 TEXT Formula (Monday, Tuesday) #shorts | Excel | https://youtube.com/shorts/q-Zg6j7Q1MA |
+| Windows Update Stuck? Try These 5 Fixes 🔄 #shorts | Computer Tips & Tricks | https://youtube.com/shorts/Q8TsKuM-lho |
+| Days Between Two Dates in Excel 📆 Easy Formula (No Function Needed) #shorts | Excel | https://youtube.com/shorts/EDXmajVkexY |
+| Drop-Down List in Google Sheets ⬇️ Easy in 5 Steps #shorts | Office | https://youtube.com/shorts/Gu4_9lr1Wy0 |
+| Calculate Expiry Date in Excel ⏳ Add Months with EDATE #shorts | Excel | https://youtube.com/shorts/frZ6Tgjlfwk |

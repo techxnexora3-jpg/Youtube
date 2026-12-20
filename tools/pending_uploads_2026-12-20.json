@@ -1,20 +1,23 @@
 {
- "done": [],
- "pending": [
+ "done": [
   {
    "slug": "excel-date-time-formulas",
    "kind": "long",
-   "title": "(long video — see longs/2026-12-20-excel-date-time-formulas)",
+   "title": "9 Excel Date & Time Formulas You Need 📅 Beginner to Pro Tutorial",
    "playlist": "PLM9782FyPzxw",
    "folder": "longs/2026-12-20-excel-date-time-formulas",
-   "status": "pending upload"
+   "status": "published",
+   "id": "3wpkWFWVY20",
+   "via": "Zapier",
+   "playlist_added": true,
+   "thumbnail": "set"
   },
   {
    "slug": "excel-day-name-from-date",
    "title": "Get Day Name from Date in Excel 📅 TEXT Formula (Monday, Tuesday) #shorts",
    "playlist": "PLM9782FyPzxw",
    "folder": "shorts/2026-12-20-excel-day-name-from-date",
-   "status": "pending upload",
+   "status": "published",
    "description": "Get the day name from a date in Excel with the TEXT formula: =TEXT(B2,\"dddd\").\nGreat for attendance sheets, schedules, orders and reports.\n\n1️⃣ Dates in column B\n2️⃣ In C2 type =TEXT(B2,\"dddd\")\n3️⃣ Press Enter (15-Jan-2026 = Thursday)\n4️⃣ Drag the fill handle down\n5️⃣ Short day name (Mon, Tue): =TEXT(B2,\"ddd\")\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Microsoft Excel tutorials: https://www.youtube.com/playlist?list=PLM9782FyPzxw\n\n#shorts #excel #exceltips #exceldates #textformula #microsoftexcel #excelnova",
    "tags": [
     "day name from date excel",
@@ -25,14 +28,18 @@
     "excel tips",
     "microsoft excel",
     "excelnova"
-   ]
+   ],
+   "id": "q-Zg6j7Q1MA",
+   "via": "Zapier",
+   "playlist_added": true,
+   "thumbnail": "vertical verified"
   },
   {
    "slug": "fix-windows-update-stuck",
    "title": "Windows Update Stuck? Try These 5 Fixes 🔄 #shorts",
    "playlist": "PLLixvGopgLnE",
    "folder": "shorts/2026-12-20-fix-windows-update-stuck",
-   "status": "pending upload",
+   "status": "published",
    "description": "Windows Update stuck or not installing on Windows 11 or Windows 10? Try these 5 quick fixes.\n\n1️⃣ Wait a while (big updates can take time), then restart the PC\n2️⃣ Settings → System → Troubleshoot → Other troubleshooters → Windows Update → Run\n3️⃣ Free up space: Settings → System → Storage → Temporary files → Remove files\n4️⃣ Unplug USB drives, printers and other extra devices\n5️⃣ Settings → Windows Update → Pause updates, then Resume updates\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Computer Tips & Tricks: https://www.youtube.com/playlist?list=PLLixvGopgLnE\n\n#shorts #windowsupdate #windows11 #pcfix #windowstips #techtips #excelnova",
    "tags": [
     "windows update stuck",
@@ -42,14 +49,18 @@
     "fix windows update",
     "pc fix",
     "excelnova"
-   ]
+   ],
+   "id": "Q8TsKuM-lho",
+   "via": "Zapier",
+   "playlist_added": true,
+   "thumbnail": "vertical verified"
   },
   {
    "slug": "excel-days-between-two-dates",
    "title": "Days Between Two Dates in Excel 📆 Easy Formula (No Function Needed) #shorts",
    "playlist": "PLM9782FyPzxw",
    "folder": "shorts/2026-12-20-excel-days-between-two-dates",
-   "status": "pending upload",
+   "status": "published",
    "description": "Count the days between two dates in Excel: =C2-B2 (end date minus start date).\nWorks for projects, leave, rent, deadlines and age in days.\n\n1️⃣ Start date in column B, end date in column C\n2️⃣ In D2 type =C2-B2\n3️⃣ Press Enter (05-Jan-2026 to 20-Mar-2026 = 74 days)\n4️⃣ Drag the fill handle down (format column D as Number if you see a date)\n5️⃣ Include the start day: =C2-B2+1  |  Same result: =DAYS(C2,B2)\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Microsoft Excel tutorials: https://www.youtube.com/playlist?list=PLM9782FyPzxw\n\n#shorts #excel #exceltips #exceldates #excelformulas #microsoftexcel #excelnova",
    "tags": [
     "days between two dates excel",
@@ -60,14 +71,18 @@
     "excel tips",
     "microsoft excel",
     "excelnova"
-   ]
+   ],
+   "id": "EDXmajVkexY",
+   "via": "Zapier",
+   "playlist_added": true,
+   "thumbnail": "vertical verified"
   },
   {
    "slug": "google-sheets-dropdown-list",
    "title": "Drop-Down List in Google Sheets ⬇️ Easy in 5 Steps #shorts",
    "playlist": "PLcC74oyr1w_I",
    "folder": "shorts/2026-12-20-google-sheets-dropdown-list",
-   "status": "pending upload",
+   "status": "published",
    "description": "Make a drop-down list in Google Sheets in 5 easy steps — great for status, attendance and order sheets.\n\n1️⃣ Select the cells where the list should go\n2️⃣ Insert → Dropdown (or right-click → Dropdown)\n3️⃣ Type each option (e.g. Paid, Pending) — Add another item for more\n4️⃣ Pick a color for each option\n5️⃣ Click Done, then click a cell and choose from the list\n\nIn Excel: Data → Data Validation → Allow: List\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Microsoft Office tutorials: https://www.youtube.com/playlist?list=PLcC74oyr1w_I\n\n#shorts #googlesheets #dropdown #spreadsheet #officetips #productivity #excelnova",
    "tags": [
     "dropdown list google sheets",
@@ -76,14 +91,18 @@
     "google sheets tips",
     "spreadsheet tips",
     "excelnova"
-   ]
+   ],
+   "id": "Gu4_9lr1Wy0",
+   "via": "Zapier",
+   "playlist_added": true,
+   "thumbnail": "vertical verified"
   },
   {
    "slug": "excel-expiry-date-edate",
    "title": "Calculate Expiry Date in Excel ⏳ Add Months with EDATE #shorts",
    "playlist": "PLM9782FyPzxw",
    "folder": "shorts/2026-12-20-excel-expiry-date-edate",
-   "status": "pending upload",
+   "status": "published",
    "description": "Calculate an expiry date in Excel by adding months to a date with EDATE: =EDATE(B2,C2).\nPerfect for warranties, memberships, contracts, subscriptions and trials.\n\n1️⃣ Start date in column B, number of months in column C\n2️⃣ In D2 type =EDATE(B2,C2)\n3️⃣ Press Enter (10-Jan-2026 + 12 months = 10-Jan-2027)\n4️⃣ Drag the fill handle down and format column D as a Date\n5️⃣ Month ends are handled: 30-Nov-2026 + 3 months = 28-Feb-2027\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Microsoft Excel tutorials: https://www.youtube.com/playlist?list=PLM9782FyPzxw\n\n#shorts #excel #exceltips #edate #exceldates #microsoftexcel #excelnova",
    "tags": [
     "expiry date excel",
@@ -94,7 +113,13 @@
     "excel tips",
     "microsoft excel",
     "excelnova"
-   ]
+   ],
+   "id": "frZ6Tgjlfwk",
+   "via": "Buffer",
+   "playlist_added": true,
+   "thumbnail": "vertical verified",
+   "buffer_post": "6b27b4fb1ff2cb7b37075602"
   }
- ]
+ ],
+ "pending": []
 }
