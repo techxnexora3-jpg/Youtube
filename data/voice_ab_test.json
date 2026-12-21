@@ -1,0 +1,8 @@
+{
+ "test": "owner voice vs Kokoro am_michael 1.25",
+ "start": "2026-12-22",
+ "end": "2026-12-28",
+ "verdict_on": "2027-01-05",
+ "rule": "CLAUDE.md rule 34",
+ "videos": []
+}
