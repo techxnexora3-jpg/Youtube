@@ -1,0 +1,149 @@
+{
+ "kind": "howto",
+ "slug": "excel-bonus-if-formula",
+ "pl": [
+  "Microsoft Excel tutorials",
+  "PLM9782FyPzxw"
+ ],
+ "title": "Calculate Bonus in Excel 💰 IF Formula for Salary Sheet #shorts",
+ "accent": [
+  0,
+  200,
+  120
+ ],
+ "accent2": [
+  255,
+  200,
+  0
+ ],
+ "sheet": {
+  "cols": [
+   {
+    "h": "Name",
+    "w": 210
+   },
+   {
+    "h": "Salary",
+    "w": 250
+   },
+   {
+    "h": "Bonus",
+    "w": 250
+   }
+  ],
+  "rows": [
+   [
+    "Ali",
+    "60,000",
+    ""
+   ],
+   [
+    "Sara",
+    "45,000",
+    ""
+   ],
+   [
+    "Usman",
+    "80,000",
+    ""
+   ],
+   [
+    "Hina",
+    "30,000",
+    ""
+   ],
+   [
+    "Bilal",
+    "52,000",
+    ""
+   ]
+  ],
+  "result_col": 2,
+  "cell": "C2",
+  "formula": "=IF(B2>50000,B2*10%,B2*5%)",
+  "results": [
+   "6,000",
+   "2,250",
+   "8,000",
+   "1,500",
+   "5,200"
+  ]
+ },
+ "steps": [
+  {
+   "cap": "The Problem",
+   "sub": "Over 50,000 gets 10%, others get 5%"
+  },
+  {
+   "cap": "Click C2 & Type",
+   "formula": "=IF(B2>50000,B2*10%,B2*5%)",
+   "type": true,
+   "sel": 0,
+   "sub": "IF salary > 50,000 → 10%, else 5%"
+  },
+  {
+   "cap": "Press Enter",
+   "formula": "=IF(B2>50000,B2*10%,B2*5%)",
+   "filled": 1,
+   "sel": 0,
+   "sub": "Ali: 60,000 × 10% = 6,000"
+  },
+  {
+   "cap": "Drag Down",
+   "formula": "=IF(B2>50000,B2*10%,B2*5%)",
+   "filled": "anim",
+   "sub": "Every bonus at once"
+  },
+  {
+   "cap": "Total Pay",
+   "formula": "=IF(B2>50000,B2*10%,B2*5%)",
+   "filled": "all",
+   "sub": "Add it: =B2+C2"
+  }
+ ],
+ "lines": [
+  "How to calculate bonus in Excel with IF!",
+  "Salary over fifty thousand gets ten percent bonus. Others get five percent.",
+  "In C2 type: equals IF, B2 greater than fifty thousand, B2 times ten percent, B2 times five percent.",
+  "Press Enter. Sixty thousand gets six thousand!",
+  "Drag it down for everyone.",
+  "Then add salary plus bonus for total pay.",
+  "Save this, and subscribe to Excel Nova for daily Excel tricks!"
+ ],
+ "thumb": {
+  "line1": "BONUS",
+  "line2": "WITH IF FORMULA",
+  "badge": "EXCEL TRICK"
+ },
+ "desc": [
+  "Calculate a bonus in Excel with one IF formula: salary over 50,000 gets 10%, everyone else gets 5%.",
+  "Perfect for salary sheets, payroll, commission and incentives.",
+  "",
+  "1️⃣ Salaries in column B",
+  "2️⃣ In C2 type the IF formula shown in the video (IF B2 is greater than 50000 → B2*10%, else B2*5%)",
+  "3️⃣ Press Enter (60,000 → 10% = 6,000)",
+  "4️⃣ Drag the fill handle down (45,000 → 5% = 2,250)",
+  "5️⃣ Total pay: =B2+C2"
+ ],
+ "hashtags": "#shorts #excel #exceltips #salarysheet #ifformula #microsoftexcel #excelnova",
+ "tags": [
+  "bonus calculation excel",
+  "excel if formula",
+  "salary sheet excel",
+  "if formula with percentage",
+  "payroll excel",
+  "excel tips",
+  "microsoft excel",
+  "excelnova"
+ ],
+ "outro": [
+  "Save this",
+  "for later!"
+ ],
+ "work_dir": ".",
+ "vo_dir": "./vo",
+ "out": "excel-bonus-if-formula.mp4",
+ "thumb_v_out": "excel-bonus-if-formula_thumbnail.jpg",
+ "description": "Calculate a bonus in Excel with one IF formula: salary over 50,000 gets 10%, everyone else gets 5%.\nPerfect for salary sheets, payroll, commission and incentives.\n\n1️⃣ Salaries in column B\n2️⃣ In C2 type the IF formula shown in the video (IF B2 is greater than 50000 → B2*10%, else B2*5%)\n3️⃣ Press Enter (60,000 → 10% = 6,000)\n4️⃣ Drag the fill handle down (45,000 → 5% = 2,250)\n5️⃣ Total pay: =B2+C2\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Microsoft Excel tutorials: https://www.youtube.com/playlist?list=PLM9782FyPzxw\n\n#shorts #excel #exceltips #salarysheet #ifformula #microsoftexcel #excelnova",
+ "playlist": "PLM9782FyPzxw"
+}

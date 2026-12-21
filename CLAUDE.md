@@ -164,6 +164,12 @@ Add a video: YouTube API `POST playlistItems?part=snippet` with `{"snippet":{"pl
 | 2026-12-20 | Days Between Two Dates in Excel 📆 Easy Formula (No Function Needed) #shorts | ✅ Public 2026-12-20 — https://youtube.com/shorts/EDXmajVkexY (in playlist, vertical thumbnail verified) | Excel | — |
 | 2026-12-20 | Drop-Down List in Google Sheets ⬇️ Easy in 5 Steps #shorts | ✅ Public 2026-12-20 — https://youtube.com/shorts/Gu4_9lr1Wy0 (in playlist, vertical thumbnail verified) | Office | — |
 | 2026-12-20 | Calculate Expiry Date in Excel ⏳ Add Months with EDATE #shorts | ✅ Public 2026-12-20 via Buffer — https://youtube.com/shorts/frZ6Tgjlfwk (in playlist, vertical thumbnail verified) | Excel | — |
+| 2026-12-21 | Calculate Bonus in Excel 💰 IF Formula for Salary Sheet #shorts | ⏳ pending upload (retry 14:08 Riyadh) | Excel | — |
+| 2026-12-21 | Mouse Not Working on Windows? Try These 5 Fixes 🖱️ #shorts | ⏳ pending upload (retry 14:08 Riyadh) | Computer Tips & Tricks | — |
+| 2026-12-21 | Delete a Blank Page in Word 📄 5 Easy Ways #shorts | ⏳ pending upload (retry 14:08 Riyadh) | Word | — |
+| 2026-12-21 | Computer Running Slow? Try These 5 Fixes 🐢 #shorts | ⏳ pending upload (retry 14:08 Riyadh) | Computer Tips & Tricks | — |
+| 2026-12-21 | Wi-Fi Keeps Disconnecting? Try These 5 Fixes 📶 #shorts | ⏳ pending upload (retry 14:08 Riyadh) | Computer Tips & Tricks | — |
+| 2026-12-21 | Screen Flickering on Windows? Try These 5 Fixes 🖥️ #shorts | ⏳ pending upload (retry 14:08 Riyadh) | Computer Tips & Tricks | — |
 
 ## Tools
 See `tools/README.md` — config-driven voice, video and thumbnail generators.

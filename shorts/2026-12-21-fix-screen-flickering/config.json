@@ -1,0 +1,98 @@
+{
+ "kind": "list",
+ "slug": "fix-screen-flickering",
+ "pl": [
+  "Computer Tips & Tricks",
+  "PLLixvGopgLnE"
+ ],
+ "title": "Screen Flickering on Windows? Try These 5 Fixes 🖥️ #shorts",
+ "accent": [
+  170,
+  90,
+  255
+ ],
+ "accent2": [
+  255,
+  200,
+  0
+ ],
+ "thumb_first": true,
+ "intro": [
+  "SCREEN",
+  "FLICKERING?",
+  "5 fixes"
+ ],
+ "tips": [
+  [
+   "Cable",
+   "Check the Cable",
+   "Plug the monitor cable in firmly"
+  ],
+  [
+   "Refresh rate",
+   "Change Refresh Rate",
+   "Display → Advanced display"
+  ],
+  [
+   "Win + Ctrl + Shift + B",
+   "Restart Graphics Driver",
+   "Screen blinks once — that's normal"
+  ],
+  [
+   "Update driver",
+   "Update Display Driver",
+   "Device Manager → Display adapters"
+  ],
+  [
+   "Task Manager",
+   "Find the Bad App",
+   "Task Manager flickers too? It's the driver"
+  ]
+ ],
+ "lines": [
+  "Screen flickering on Windows? Try these five fixes!",
+  "One. Check that the monitor cable is plugged in firmly.",
+  "Two. Change the refresh rate in advanced display settings.",
+  "Three. Press Windows, control, shift, B to restart the graphics driver.",
+  "Four. Update the display driver in Device Manager.",
+  "Five. If Task Manager does not flicker, an app is the cause. Update or remove it.",
+  "Which fix worked for you? Comment below, and subscribe to Excel Nova!"
+ ],
+ "outro": [
+  "Which fix",
+  "worked for you?"
+ ],
+ "thumb": {
+  "line1": "SCREEN",
+  "line2": "FLICKERING?",
+  "badge": "5 FIXES",
+  "v_keys": [
+   "Win + Ctrl + Shift + B"
+  ]
+ },
+ "desc": [
+  "Screen flickering on Windows 11 or Windows 10? Try these 5 quick fixes.",
+  "",
+  "1️⃣ Check the monitor cable — unplug it and plug it in firmly",
+  "2️⃣ Settings → System → Display → Advanced display → Choose a refresh rate",
+  "3️⃣ Press Win + Ctrl + Shift + B to restart the graphics driver (the screen blinks once)",
+  "4️⃣ Device Manager → Display adapters → right-click → Update driver",
+  "5️⃣ Open Task Manager: if it flickers too, it's the display driver; if not, an app is the cause — update or uninstall it"
+ ],
+ "hashtags": "#shorts #screenflickering #windows11 #pcfix #windowstips #techtips #excelnova",
+ "tags": [
+  "screen flickering windows 11",
+  "laptop screen flickering",
+  "monitor flickering fix",
+  "refresh rate windows 11",
+  "display driver update",
+  "pc fix",
+  "excelnova"
+ ],
+ "work_dir": ".",
+ "vo_dir": "./vo",
+ "out": "fix-screen-flickering.mp4",
+ "thumb_v_out": "fix-screen-flickering_thumbnail.jpg",
+ "description": "Screen flickering on Windows 11 or Windows 10? Try these 5 quick fixes.\n\n1️⃣ Check the monitor cable — unplug it and plug it in firmly\n2️⃣ Settings → System → Display → Advanced display → Choose a refresh rate\n3️⃣ Press Win + Ctrl + Shift + B to restart the graphics driver (the screen blinks once)\n4️⃣ Device Manager → Display adapters → right-click → Update driver\n5️⃣ Open Task Manager: if it flickers too, it's the display driver; if not, an app is the cause — update or uninstall it\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Computer Tips & Tricks: https://www.youtube.com/playlist?list=PLLixvGopgLnE\n\n#shorts #screenflickering #windows11 #pcfix #windowstips #techtips #excelnova",
+ "playlist": "PLLixvGopgLnE"
+}

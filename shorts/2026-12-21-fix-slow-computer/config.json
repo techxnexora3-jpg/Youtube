@@ -1,0 +1,98 @@
+{
+ "kind": "list",
+ "slug": "fix-slow-computer",
+ "pl": [
+  "Computer Tips & Tricks",
+  "PLLixvGopgLnE"
+ ],
+ "title": "Computer Running Slow? Try These 5 Fixes 🐢 #shorts",
+ "accent": [
+  255,
+  150,
+  0
+ ],
+ "accent2": [
+  255,
+  220,
+  80
+ ],
+ "thumb_first": true,
+ "intro": [
+  "COMPUTER",
+  "RUNNING SLOW?",
+  "5 fixes"
+ ],
+ "tips": [
+  [
+   "Restart",
+   "Restart Your PC",
+   "Clears memory and stuck apps"
+  ],
+  [
+   "Ctrl + Shift + Esc",
+   "Disable Startup Apps",
+   "Task Manager → Startup apps"
+  ],
+  [
+   "Memory",
+   "Close Heavy Apps",
+   "Task Manager → sort by Memory"
+  ],
+  [
+   "Free space",
+   "Free Up Disk Space",
+   "Storage → Temporary files"
+  ],
+  [
+   "Power Mode",
+   "Best Performance",
+   "Settings → Power & battery"
+  ]
+ ],
+ "lines": [
+  "Computer running slow? Try these five fixes!",
+  "One. Restart your PC.",
+  "Two. In Task Manager, disable apps you don't need at startup.",
+  "Three. Close heavy apps that use too much memory.",
+  "Four. Free up disk space by deleting temporary files.",
+  "Five. Set power mode to best performance.",
+  "Which fix worked for you? Comment below, and subscribe to Excel Nova!"
+ ],
+ "outro": [
+  "Which fix",
+  "worked for you?"
+ ],
+ "thumb": {
+  "line1": "COMPUTER",
+  "line2": "RUNNING SLOW?",
+  "badge": "5 FIXES",
+  "v_keys": [
+   "Startup Apps"
+  ]
+ },
+ "desc": [
+  "Computer or laptop running slow on Windows 11 or Windows 10? Try these 5 quick fixes.",
+  "",
+  "1️⃣ Restart the PC (clears memory and stuck apps)",
+  "2️⃣ Ctrl + Shift + Esc → Task Manager → Startup apps → Disable apps you don't need",
+  "3️⃣ Task Manager → Processes → sort by Memory → End task on heavy apps you don't need",
+  "4️⃣ Settings → System → Storage → Temporary files → Remove files",
+  "5️⃣ Settings → System → Power & battery → Power mode → Best performance"
+ ],
+ "hashtags": "#shorts #slowpc #windows11 #pcfix #windowstips #techtips #excelnova",
+ "tags": [
+  "computer running slow",
+  "speed up windows 11",
+  "slow laptop fix",
+  "pc slow fix",
+  "disable startup apps",
+  "pc fix",
+  "excelnova"
+ ],
+ "work_dir": ".",
+ "vo_dir": "./vo",
+ "out": "fix-slow-computer.mp4",
+ "thumb_v_out": "fix-slow-computer_thumbnail.jpg",
+ "description": "Computer or laptop running slow on Windows 11 or Windows 10? Try these 5 quick fixes.\n\n1️⃣ Restart the PC (clears memory and stuck apps)\n2️⃣ Ctrl + Shift + Esc → Task Manager → Startup apps → Disable apps you don't need\n3️⃣ Task Manager → Processes → sort by Memory → End task on heavy apps you don't need\n4️⃣ Settings → System → Storage → Temporary files → Remove files\n5️⃣ Settings → System → Power & battery → Power mode → Best performance\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Computer Tips & Tricks: https://www.youtube.com/playlist?list=PLLixvGopgLnE\n\n#shorts #slowpc #windows11 #pcfix #windowstips #techtips #excelnova",
+ "playlist": "PLLixvGopgLnE"
+}

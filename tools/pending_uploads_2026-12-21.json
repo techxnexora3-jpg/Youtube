@@ -1,0 +1,108 @@
+{
+ "done": [],
+ "pending": [
+  {
+   "slug": "excel-bonus-if-formula",
+   "title": "Calculate Bonus in Excel 💰 IF Formula for Salary Sheet #shorts",
+   "playlist": "PLM9782FyPzxw",
+   "folder": "shorts/2026-12-21-excel-bonus-if-formula",
+   "status": "pending upload",
+   "description": "Calculate a bonus in Excel with one IF formula: salary over 50,000 gets 10%, everyone else gets 5%.\nPerfect for salary sheets, payroll, commission and incentives.\n\n1️⃣ Salaries in column B\n2️⃣ In C2 type the IF formula shown in the video (IF B2 is greater than 50000 → B2*10%, else B2*5%)\n3️⃣ Press Enter (60,000 → 10% = 6,000)\n4️⃣ Drag the fill handle down (45,000 → 5% = 2,250)\n5️⃣ Total pay: =B2+C2\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Microsoft Excel tutorials: https://www.youtube.com/playlist?list=PLM9782FyPzxw\n\n#shorts #excel #exceltips #salarysheet #ifformula #microsoftexcel #excelnova",
+   "tags": [
+    "bonus calculation excel",
+    "excel if formula",
+    "salary sheet excel",
+    "if formula with percentage",
+    "payroll excel",
+    "excel tips",
+    "microsoft excel",
+    "excelnova"
+   ]
+  },
+  {
+   "slug": "fix-mouse-not-working",
+   "title": "Mouse Not Working on Windows? Try These 5 Fixes 🖱️ #shorts",
+   "playlist": "PLLixvGopgLnE",
+   "folder": "shorts/2026-12-21-fix-mouse-not-working",
+   "status": "pending upload",
+   "description": "Mouse not working on Windows 11 or Windows 10? Try these 5 quick fixes for USB, wireless and Bluetooth mice.\n\n1️⃣ Unplug the mouse (or its receiver) and try another USB port\n2️⃣ Wireless mouse: charge it or change the battery, and check its On switch\n3️⃣ Bluetooth mouse: Settings → Bluetooth & devices → remove it → Add device\n4️⃣ Device Manager → Mice and other pointing devices → right-click → Update driver\n5️⃣ Restart the PC (no mouse? press Win, then use Tab and the arrow keys)\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Computer Tips & Tricks: https://www.youtube.com/playlist?list=PLLixvGopgLnE\n\n#shorts #mouse #windows11 #pcfix #windowstips #techtips #excelnova",
+   "tags": [
+    "mouse not working",
+    "wireless mouse not working",
+    "bluetooth mouse not working",
+    "usb mouse not working windows 11",
+    "mouse fix",
+    "pc fix",
+    "excelnova"
+   ]
+  },
+  {
+   "slug": "word-delete-blank-page",
+   "title": "Delete a Blank Page in Word 📄 5 Easy Ways #shorts",
+   "playlist": "PLR8wZHwACII4",
+   "folder": "shorts/2026-12-21-word-delete-blank-page",
+   "status": "pending upload",
+   "description": "Delete a blank page in Microsoft Word — 5 easy ways that always work.\n\n1️⃣ Ctrl + Shift + 8 (or Home → ¶) shows hidden marks\n2️⃣ Delete the empty paragraph marks with Backspace\n3️⃣ Click the Page Break line and press Delete\n4️⃣ Blank page after a table: select the last ¶ and set the font size to 1\n5️⃣ Click on the blank page → Ctrl + G → type \\page → Enter → Close → Delete\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Microsoft Word tutorials: https://www.youtube.com/playlist?list=PLR8wZHwACII4\n\n#shorts #word #msword #wordtips #blankpage #officetips #excelnova",
+   "tags": [
+    "delete blank page in word",
+    "remove blank page word",
+    "word blank page after table",
+    "ms word tips",
+    "microsoft word tutorial",
+    "delete page word",
+    "excelnova"
+   ]
+  },
+  {
+   "slug": "fix-slow-computer",
+   "title": "Computer Running Slow? Try These 5 Fixes 🐢 #shorts",
+   "playlist": "PLLixvGopgLnE",
+   "folder": "shorts/2026-12-21-fix-slow-computer",
+   "status": "pending upload",
+   "description": "Computer or laptop running slow on Windows 11 or Windows 10? Try these 5 quick fixes.\n\n1️⃣ Restart the PC (clears memory and stuck apps)\n2️⃣ Ctrl + Shift + Esc → Task Manager → Startup apps → Disable apps you don't need\n3️⃣ Task Manager → Processes → sort by Memory → End task on heavy apps you don't need\n4️⃣ Settings → System → Storage → Temporary files → Remove files\n5️⃣ Settings → System → Power & battery → Power mode → Best performance\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Computer Tips & Tricks: https://www.youtube.com/playlist?list=PLLixvGopgLnE\n\n#shorts #slowpc #windows11 #pcfix #windowstips #techtips #excelnova",
+   "tags": [
+    "computer running slow",
+    "speed up windows 11",
+    "slow laptop fix",
+    "pc slow fix",
+    "disable startup apps",
+    "pc fix",
+    "excelnova"
+   ]
+  },
+  {
+   "slug": "fix-wifi-keeps-disconnecting",
+   "title": "Wi-Fi Keeps Disconnecting? Try These 5 Fixes 📶 #shorts",
+   "playlist": "PLLixvGopgLnE",
+   "folder": "shorts/2026-12-21-fix-wifi-keeps-disconnecting",
+   "status": "pending upload",
+   "description": "Wi-Fi keeps disconnecting on Windows 11 or Windows 10? Try these 5 quick fixes.\n\n1️⃣ Settings → Network & internet → Wi-Fi → Manage known networks → Forget, then connect again\n2️⃣ Device Manager → Network adapters → your Wi-Fi adapter → Properties → Power Management → untick Allow the computer to turn off this device to save power\n3️⃣ Unplug the router for 30 seconds, then plug it back in\n4️⃣ Device Manager → Network adapters → right-click → Update driver\n5️⃣ Settings → Network & internet → Advanced network settings → Network reset\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Computer Tips & Tricks: https://www.youtube.com/playlist?list=PLLixvGopgLnE\n\n#shorts #wifi #windows11 #pcfix #windowstips #techtips #excelnova",
+   "tags": [
+    "wifi keeps disconnecting",
+    "wifi disconnecting windows 11",
+    "wifi drops",
+    "wifi problem laptop",
+    "network reset windows 11",
+    "pc fix",
+    "excelnova"
+   ]
+  },
+  {
+   "slug": "fix-screen-flickering",
+   "title": "Screen Flickering on Windows? Try These 5 Fixes 🖥️ #shorts",
+   "playlist": "PLLixvGopgLnE",
+   "folder": "shorts/2026-12-21-fix-screen-flickering",
+   "status": "pending upload",
+   "description": "Screen flickering on Windows 11 or Windows 10? Try these 5 quick fixes.\n\n1️⃣ Check the monitor cable — unplug it and plug it in firmly\n2️⃣ Settings → System → Display → Advanced display → Choose a refresh rate\n3️⃣ Press Win + Ctrl + Shift + B to restart the graphics driver (the screen blinks once)\n4️⃣ Device Manager → Display adapters → right-click → Update driver\n5️⃣ Open Task Manager: if it flickers too, it's the display driver; if not, an app is the cause — update or uninstall it\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Computer Tips & Tricks: https://www.youtube.com/playlist?list=PLLixvGopgLnE\n\n#shorts #screenflickering #windows11 #pcfix #windowstips #techtips #excelnova",
+   "tags": [
+    "screen flickering windows 11",
+    "laptop screen flickering",
+    "monitor flickering fix",
+    "refresh rate windows 11",
+    "display driver update",
+    "pc fix",
+    "excelnova"
+   ]
+  }
+ ]
+}
