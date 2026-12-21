@@ -1,1 +1,5 @@
 __pycache__/
+
+# owner voice recording: never commit (public repo, voice privacy)
+brand/voice/
+voice_test/
