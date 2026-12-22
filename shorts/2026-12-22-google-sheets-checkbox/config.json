@@ -1,0 +1,100 @@
+{
+ "kind": "list",
+ "slug": "google-sheets-checkbox",
+ "pl": [
+  "Microsoft Office tutorials",
+  "PLcC74oyr1w_I"
+ ],
+ "title": "Checkbox in Google Sheets ☑️ To-Do List & Count Ticks #shorts",
+ "accent": [
+  30,
+  180,
+  90
+ ],
+ "accent2": [
+  255,
+  200,
+  0
+ ],
+ "thumb_first": true,
+ "intro": [
+  "CHECKBOX",
+  "IN SHEETS",
+  "to-do list"
+ ],
+ "tips": [
+  [
+   "Select",
+   "Select the Cells",
+   "Where the boxes should go"
+  ],
+  [
+   "Insert",
+   "Insert → Checkbox",
+   "Boxes appear at once"
+  ],
+  [
+   "Space",
+   "Click or Press Space",
+   "Ticked = TRUE, empty = FALSE"
+  ],
+  [
+   "=COUNTIF(B2:B10,TRUE)",
+   "Count the Ticks",
+   "How many are done"
+  ],
+  [
+   "Format",
+   "Strike Done Tasks",
+   "Conditional formatting"
+  ]
+ ],
+ "lines": [
+  "Add checkboxes in Google Sheets!",
+  "One. Select the cells for your boxes.",
+  "Two. Go to Insert, then Checkbox.",
+  "Three. Click a box, or press space, to tick it.",
+  "Four. Count the ticks with COUNTIF, range, TRUE.",
+  "Five. Use conditional formatting to strike out done tasks.",
+  "Try it in your next sheet, and subscribe to Excel Nova!"
+ ],
+ "outro": [
+  "Try it in",
+  "your next sheet!"
+ ],
+ "thumb": {
+  "line1": "CHECKBOX",
+  "line2": "IN SHEETS",
+  "badge": "GOOGLE SHEETS",
+  "v_keys": [
+   "Insert → Checkbox"
+  ]
+ },
+ "desc": [
+  "Add checkboxes in Google Sheets to make a to-do list, attendance or task tracker — and count how many are ticked.",
+  "",
+  "1️⃣ Select the cells where the checkboxes should go",
+  "2️⃣ Insert → Checkbox",
+  "3️⃣ Click a box (or select it and press Space) to tick it — ticked = TRUE, empty = FALSE",
+  "4️⃣ Count ticked boxes: =COUNTIF(B2:B10,TRUE)",
+  "5️⃣ Strike out done tasks: Format → Conditional formatting → Custom formula is =$B2=TRUE → Strikethrough",
+  "",
+  "In Excel 365: Insert → Checkbox"
+ ],
+ "hashtags": "#shorts #googlesheets #checkbox #todolist #spreadsheet #productivity #excelnova",
+ "tags": [
+  "checkbox google sheets",
+  "google sheets to do list",
+  "insert checkbox google sheets",
+  "count checkboxes google sheets",
+  "google sheets tips",
+  "excelnova"
+ ],
+ "voice": "kokoro",
+ "work_dir": ".",
+ "vo_dir": "./vo",
+ "out": "google-sheets-checkbox.mp4",
+ "thumb_v_out": "google-sheets-checkbox_thumbnail.jpg",
+ "description": "Add checkboxes in Google Sheets to make a to-do list, attendance or task tracker — and count how many are ticked.\n\n1️⃣ Select the cells where the checkboxes should go\n2️⃣ Insert → Checkbox\n3️⃣ Click a box (or select it and press Space) to tick it — ticked = TRUE, empty = FALSE\n4️⃣ Count ticked boxes: =COUNTIF(B2:B10,TRUE)\n5️⃣ Strike out done tasks: Format → Conditional formatting → Custom formula is =$B2=TRUE → Strikethrough\n\nIn Excel 365: Insert → Checkbox\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Microsoft Office tutorials: https://www.youtube.com/playlist?list=PLcC74oyr1w_I\n\n#shorts #googlesheets #checkbox #todolist #spreadsheet #productivity #excelnova",
+ "playlist": "PLcC74oyr1w_I"
+}

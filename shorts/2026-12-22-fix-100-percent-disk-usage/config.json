@@ -1,0 +1,101 @@
+{
+ "kind": "list",
+ "slug": "fix-100-percent-disk-usage",
+ "pl": [
+  "Computer Tips & Tricks",
+  "PLLixvGopgLnE"
+ ],
+ "title": "100% Disk Usage on Windows? Try These 5 Fixes 💽 #shorts",
+ "accent": [
+  255,
+  160,
+  0
+ ],
+ "accent2": [
+  255,
+  80,
+  80
+ ],
+ "thumb_first": true,
+ "intro": [
+  "DISK",
+  "100% USAGE?",
+  "5 fixes"
+ ],
+ "tips": [
+  [
+   "Restart",
+   "Restart Your PC",
+   "Clears stuck tasks"
+  ],
+  [
+   "Ctrl + Shift + Esc",
+   "Disable Startup Apps",
+   "Task Manager → Startup apps"
+  ],
+  [
+   "SysMain",
+   "Stop SysMain",
+   "services.msc → SysMain → Disabled"
+  ],
+  [
+   "Quick scan",
+   "Scan for Viruses",
+   "Windows Security → Quick scan"
+  ],
+  [
+   "Check",
+   "Check the Drive",
+   "C: → Properties → Tools → Check"
+  ]
+ ],
+ "lines": [
+  "Disk at one hundred percent in Task Manager? Try these five fixes!",
+  "One. Restart your PC.",
+  "Two. In Task Manager, disable apps you don't need at startup.",
+  "Three. In services, stop SysMain and set it to disabled.",
+  "Four. Run a quick scan in Windows Security.",
+  "Five. Check your drive for errors in its properties.",
+  "Which fix worked for you? Comment below, and subscribe to Excel Nova!"
+ ],
+ "outro": [
+  "Which fix",
+  "worked for you?"
+ ],
+ "thumb": {
+  "line1": "DISK",
+  "line2": "100% USAGE?",
+  "badge": "5 FIXES",
+  "v_keys": [
+   "Stop SysMain"
+  ]
+ },
+ "desc": [
+  "Disk usage stuck at 100% in Task Manager on Windows 11 or Windows 10? Try these 5 quick fixes to make your PC fast again.",
+  "",
+  "1️⃣ Restart the PC (clears stuck tasks and updates)",
+  "2️⃣ Ctrl + Shift + Esc → Task Manager → Startup apps → Disable apps you don't need",
+  "3️⃣ Win + R → services.msc → SysMain → Stop → Startup type: Disabled",
+  "4️⃣ Windows Security → Virus & threat protection → Quick scan",
+  "5️⃣ This PC → right-click C: → Properties → Tools → Check (error checking)",
+  "",
+  "Still at 100% on an old hard drive (HDD)? Upgrading to an SSD is the biggest speed boost."
+ ],
+ "hashtags": "#shorts #diskusage #windows11 #pcfix #slowpc #techtips #excelnova",
+ "tags": [
+  "100 disk usage",
+  "disk usage 100 windows 11",
+  "task manager disk 100",
+  "sysmain disable",
+  "slow pc fix",
+  "pc fix",
+  "excelnova"
+ ],
+ "voice": "owner",
+ "work_dir": ".",
+ "vo_dir": "./vo",
+ "out": "fix-100-percent-disk-usage.mp4",
+ "thumb_v_out": "fix-100-percent-disk-usage_thumbnail.jpg",
+ "description": "Disk usage stuck at 100% in Task Manager on Windows 11 or Windows 10? Try these 5 quick fixes to make your PC fast again.\n\n1️⃣ Restart the PC (clears stuck tasks and updates)\n2️⃣ Ctrl + Shift + Esc → Task Manager → Startup apps → Disable apps you don't need\n3️⃣ Win + R → services.msc → SysMain → Stop → Startup type: Disabled\n4️⃣ Windows Security → Virus & threat protection → Quick scan\n5️⃣ This PC → right-click C: → Properties → Tools → Check (error checking)\n\nStill at 100% on an old hard drive (HDD)? Upgrading to an SSD is the biggest speed boost.\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Computer Tips & Tricks: https://www.youtube.com/playlist?list=PLLixvGopgLnE\n\n#shorts #diskusage #windows11 #pcfix #slowpc #techtips #excelnova",
+ "playlist": "PLLixvGopgLnE"
+}

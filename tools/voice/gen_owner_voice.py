@@ -47,4 +47,13 @@ for i, l in enumerate(lines):
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", best[1], "-af", af, "-ar", "24000", "-ac", "1", out], check=True)
     dur = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", out]))
     d.append(round(dur, 2)); print(f"line {i}: score {best[0]:.2f} take {take+1}", file=sys.stderr)
+# fit: Shorts are 30 s; keep the narration at most MAX_TOTAL s so make_short/make_howto have room for pauses
+MAX_TOTAL = float(os.environ.get("OWNER_VOICE_MAX", "27"))
+if sum(d) > MAX_TOTAL:
+    f = sum(d) / MAX_TOTAL
+    for i in range(len(d)):
+        p_ = os.path.join(out_dir, f"seg{i}.wav"); tmp = p_ + ".fit.wav"
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", p_, "-af", f"atempo={f:.4f}", tmp], check=True); os.replace(tmp, p_)
+        d[i] = round(float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", p_])), 2)
+    print(f"fitted x{f:.3f}", file=sys.stderr)
 print(json.dumps(d), round(sum(d), 2))

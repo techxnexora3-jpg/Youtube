@@ -1,0 +1,99 @@
+{
+ "kind": "list",
+ "slug": "fix-laptop-not-charging",
+ "pl": [
+  "Computer Tips & Tricks",
+  "PLLixvGopgLnE"
+ ],
+ "title": "Laptop Plugged In but Not Charging? Try These 5 Fixes 🔌 #shorts",
+ "accent": [
+  0,
+  200,
+  120
+ ],
+ "accent2": [
+  255,
+  80,
+  80
+ ],
+ "thumb_first": true,
+ "intro": [
+  "LAPTOP",
+  "NOT CHARGING?",
+  "5 fixes"
+ ],
+ "tips": [
+  [
+   "Cable & socket",
+   "Check the Charger",
+   "Both ends, another wall socket"
+  ],
+  [
+   "Power reset",
+   "Do a Power Reset",
+   "Unplug, hold power 30 seconds"
+  ],
+  [
+   "80% limit",
+   "Turn Off Charge Limit",
+   "Battery care in the maker's app"
+  ],
+  [
+   "Batteries",
+   "Reinstall Battery Driver",
+   "Device Manager → Batteries"
+  ],
+  [
+   "BIOS",
+   "Update BIOS & Chipset",
+   "From your laptop maker's site"
+  ]
+ ],
+ "lines": [
+  "Laptop plugged in but not charging? Try these five fixes!",
+  "One. Check the charger cable and try another wall socket.",
+  "Two. Shut down, unplug, and hold the power button for thirty seconds.",
+  "Three. Stuck at eighty percent? Turn off the charge limit in your laptop's app.",
+  "Four. In Device Manager, reinstall the battery driver.",
+  "Five. Update the BIOS from your laptop maker's website.",
+  "Which fix worked for you? Comment below, and subscribe to Excel Nova!"
+ ],
+ "outro": [
+  "Which fix",
+  "worked for you?"
+ ],
+ "thumb": {
+  "line1": "LAPTOP",
+  "line2": "NOT CHARGING?",
+  "badge": "5 FIXES",
+  "v_keys": [
+   "Power Reset"
+  ]
+ },
+ "desc": [
+  "Laptop plugged in but not charging on Windows 11 or Windows 10? Try these 5 quick fixes.",
+  "",
+  "1️⃣ Check both ends of the charger cable and try another wall socket",
+  "2️⃣ Power reset: shut down, unplug the charger, hold the power button for 30 seconds, then plug in again",
+  "3️⃣ Stuck at 80%? Turn off the battery care / charge limit in your laptop maker's app (Lenovo Vantage, MyASUS, Dell Power Manager…)",
+  "4️⃣ Device Manager → Batteries → Microsoft ACPI-Compliant Control Method Battery → Uninstall device → restart",
+  "5️⃣ Update the BIOS and chipset drivers from your laptop maker's website"
+ ],
+ "hashtags": "#shorts #laptop #notcharging #windows11 #pcfix #techtips #excelnova",
+ "tags": [
+  "laptop not charging",
+  "plugged in not charging",
+  "laptop battery not charging",
+  "laptop stuck at 80 percent",
+  "laptop charger fix",
+  "pc fix",
+  "excelnova"
+ ],
+ "voice": "owner",
+ "work_dir": ".",
+ "vo_dir": "./vo",
+ "out": "fix-laptop-not-charging.mp4",
+ "thumb_v_out": "fix-laptop-not-charging_thumbnail.jpg",
+ "description": "Laptop plugged in but not charging on Windows 11 or Windows 10? Try these 5 quick fixes.\n\n1️⃣ Check both ends of the charger cable and try another wall socket\n2️⃣ Power reset: shut down, unplug the charger, hold the power button for 30 seconds, then plug in again\n3️⃣ Stuck at 80%? Turn off the battery care / charge limit in your laptop maker's app (Lenovo Vantage, MyASUS, Dell Power Manager…)\n4️⃣ Device Manager → Batteries → Microsoft ACPI-Compliant Control Method Battery → Uninstall device → restart\n5️⃣ Update the BIOS and chipset drivers from your laptop maker's website\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Computer Tips & Tricks: https://www.youtube.com/playlist?list=PLLixvGopgLnE\n\n#shorts #laptop #notcharging #windows11 #pcfix #techtips #excelnova",
+ "playlist": "PLLixvGopgLnE"
+}

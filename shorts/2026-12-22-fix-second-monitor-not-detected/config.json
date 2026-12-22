@@ -1,0 +1,99 @@
+{
+ "kind": "list",
+ "slug": "fix-second-monitor-not-detected",
+ "pl": [
+  "Computer Tips & Tricks",
+  "PLLixvGopgLnE"
+ ],
+ "title": "Second Monitor Not Detected? Try These 5 Fixes 🖥️ #shorts",
+ "accent": [
+  0,
+  170,
+  255
+ ],
+ "accent2": [
+  255,
+  80,
+  80
+ ],
+ "thumb_first": true,
+ "intro": [
+  "MONITOR",
+  "NOT DETECTED?",
+  "5 fixes"
+ ],
+ "tips": [
+  [
+   "HDMI",
+   "Check the Cable",
+   "Both ends, try another port"
+  ],
+  [
+   "Win + P",
+   "Choose Extend",
+   "Or Duplicate"
+  ],
+  [
+   "Detect",
+   "Click Detect",
+   "Display → Multiple displays"
+  ],
+  [
+   "Win + Ctrl + Shift + B",
+   "Restart Graphics Driver",
+   "The screen blinks once"
+  ],
+  [
+   "Update driver",
+   "Update the Driver",
+   "Device Manager → Display adapters"
+  ]
+ ],
+ "lines": [
+  "Second monitor not detected? Try these five fixes!",
+  "One. Check the cable at both ends, and try another port.",
+  "Two. Press Windows P and choose extend.",
+  "Three. In display settings, open multiple displays and click detect.",
+  "Four. Press Windows, control, shift, B to restart the graphics driver.",
+  "Five. Update the display driver in Device Manager.",
+  "Which fix worked for you? Comment below, and subscribe to Excel Nova!"
+ ],
+ "outro": [
+  "Which fix",
+  "worked for you?"
+ ],
+ "thumb": {
+  "line1": "MONITOR",
+  "line2": "NOT DETECTED?",
+  "badge": "5 FIXES",
+  "v_keys": [
+   "Win + P"
+  ]
+ },
+ "desc": [
+  "Second monitor not detected on Windows 11 or Windows 10? Try these 5 quick fixes for HDMI and DisplayPort screens.",
+  "",
+  "1️⃣ Check the cable at both ends, turn the monitor on and pick the right input; try another port or cable",
+  "2️⃣ Press Win + P → Extend (or Duplicate)",
+  "3️⃣ Settings → System → Display → Multiple displays → Detect",
+  "4️⃣ Press Win + Ctrl + Shift + B to restart the graphics driver (the screen blinks once)",
+  "5️⃣ Device Manager → Display adapters → right-click → Update driver"
+ ],
+ "hashtags": "#shorts #dualmonitor #windows11 #pcfix #windowstips #techtips #excelnova",
+ "tags": [
+  "second monitor not detected",
+  "dual monitor setup",
+  "hdmi monitor not detected",
+  "extend display windows 11",
+  "monitor not working",
+  "pc fix",
+  "excelnova"
+ ],
+ "voice": "kokoro",
+ "work_dir": ".",
+ "vo_dir": "./vo",
+ "out": "fix-second-monitor-not-detected.mp4",
+ "thumb_v_out": "fix-second-monitor-not-detected_thumbnail.jpg",
+ "description": "Second monitor not detected on Windows 11 or Windows 10? Try these 5 quick fixes for HDMI and DisplayPort screens.\n\n1️⃣ Check the cable at both ends, turn the monitor on and pick the right input; try another port or cable\n2️⃣ Press Win + P → Extend (or Duplicate)\n3️⃣ Settings → System → Display → Multiple displays → Detect\n4️⃣ Press Win + Ctrl + Shift + B to restart the graphics driver (the screen blinks once)\n5️⃣ Device Manager → Display adapters → right-click → Update driver\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Computer Tips & Tricks: https://www.youtube.com/playlist?list=PLLixvGopgLnE\n\n#shorts #dualmonitor #windows11 #pcfix #windowstips #techtips #excelnova",
+ "playlist": "PLLixvGopgLnE"
+}
