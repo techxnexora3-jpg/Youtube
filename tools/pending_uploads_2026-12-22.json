@@ -1,12 +1,11 @@
 {
- "done": [],
- "pending": [
+ "done": [
   {
    "slug": "fix-laptop-not-charging",
    "title": "Laptop Plugged In but Not Charging? Try These 5 Fixes 🔌 #shorts",
    "playlist": "PLLixvGopgLnE",
    "folder": "shorts/2026-12-22-fix-laptop-not-charging",
-   "status": "pending upload",
+   "status": "published",
    "voice": "owner",
    "description": "Laptop plugged in but not charging on Windows 11 or Windows 10? Try these 5 quick fixes.\n\n1️⃣ Check both ends of the charger cable and try another wall socket\n2️⃣ Power reset: shut down, unplug the charger, hold the power button for 30 seconds, then plug in again\n3️⃣ Stuck at 80%? Turn off the battery care / charge limit in your laptop maker's app (Lenovo Vantage, MyASUS, Dell Power Manager…)\n4️⃣ Device Manager → Batteries → Microsoft ACPI-Compliant Control Method Battery → Uninstall device → restart\n5️⃣ Update the BIOS and chipset drivers from your laptop maker's website\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Computer Tips & Tricks: https://www.youtube.com/playlist?list=PLLixvGopgLnE\n\n#shorts #laptop #notcharging #windows11 #pcfix #techtips #excelnova",
    "tags": [
@@ -17,14 +16,16 @@
     "laptop charger fix",
     "pc fix",
     "excelnova"
-   ]
+   ],
+   "id": "Cd351te6VkQ",
+   "via": "zapier"
   },
   {
    "slug": "fix-second-monitor-not-detected",
    "title": "Second Monitor Not Detected? Try These 5 Fixes 🖥️ #shorts",
    "playlist": "PLLixvGopgLnE",
    "folder": "shorts/2026-12-22-fix-second-monitor-not-detected",
-   "status": "pending upload",
+   "status": "published",
    "voice": "kokoro",
    "description": "Second monitor not detected on Windows 11 or Windows 10? Try these 5 quick fixes for HDMI and DisplayPort screens.\n\n1️⃣ Check the cable at both ends, turn the monitor on and pick the right input; try another port or cable\n2️⃣ Press Win + P → Extend (or Duplicate)\n3️⃣ Settings → System → Display → Multiple displays → Detect\n4️⃣ Press Win + Ctrl + Shift + B to restart the graphics driver (the screen blinks once)\n5️⃣ Device Manager → Display adapters → right-click → Update driver\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Computer Tips & Tricks: https://www.youtube.com/playlist?list=PLLixvGopgLnE\n\n#shorts #dualmonitor #windows11 #pcfix #windowstips #techtips #excelnova",
    "tags": [
@@ -35,14 +36,16 @@
     "monitor not working",
     "pc fix",
     "excelnova"
-   ]
+   ],
+   "id": "o7k7bMQPkJQ",
+   "via": "zapier"
   },
   {
    "slug": "powerpoint-add-slide-numbers",
    "title": "Add Slide Numbers in PowerPoint 🔢 Easy in 5 Steps #shorts",
    "playlist": "PLWacXjacei-A",
    "folder": "shorts/2026-12-22-powerpoint-add-slide-numbers",
-   "status": "pending upload",
+   "status": "published",
    "voice": "owner",
    "description": "Add slide numbers to every slide in PowerPoint in 5 easy steps (PowerPoint 2016, 2019, 2021 and Microsoft 365).\n\n1️⃣ Open the Insert tab\n2️⃣ Click Header & Footer (Text group)\n3️⃣ On the Slide tab, tick Slide number\n4️⃣ Optional: tick Don't show on title slide\n5️⃣ Click Apply to All — every slide gets its number, and it updates when you move slides\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Microsoft PowerPoint tutorials: https://www.youtube.com/playlist?list=PLWacXjacei-A\n\n#shorts #powerpoint #slidenumbers #powerpointtips #presentation #officetips #excelnova",
    "tags": [
@@ -52,14 +55,16 @@
     "powerpoint tips",
     "microsoft powerpoint tutorial",
     "excelnova"
-   ]
+   ],
+   "id": "1PMFP69DlEo",
+   "via": "zapier"
   },
   {
    "slug": "google-sheets-checkbox",
    "title": "Checkbox in Google Sheets ☑️ To-Do List & Count Ticks #shorts",
    "playlist": "PLcC74oyr1w_I",
    "folder": "shorts/2026-12-22-google-sheets-checkbox",
-   "status": "pending upload",
+   "status": "published",
    "voice": "kokoro",
    "description": "Add checkboxes in Google Sheets to make a to-do list, attendance or task tracker — and count how many are ticked.\n\n1️⃣ Select the cells where the checkboxes should go\n2️⃣ Insert → Checkbox\n3️⃣ Click a box (or select it and press Space) to tick it — ticked = TRUE, empty = FALSE\n4️⃣ Count ticked boxes: =COUNTIF(B2:B10,TRUE)\n5️⃣ Strike out done tasks: Format → Conditional formatting → Custom formula is =$B2=TRUE → Strikethrough\n\nIn Excel 365: Insert → Checkbox\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Microsoft Office tutorials: https://www.youtube.com/playlist?list=PLcC74oyr1w_I\n\n#shorts #googlesheets #checkbox #todolist #spreadsheet #productivity #excelnova",
    "tags": [
@@ -69,14 +74,16 @@
     "count checkboxes google sheets",
     "google sheets tips",
     "excelnova"
-   ]
+   ],
+   "id": "bfc_Rztn3Ms",
+   "via": "zapier"
   },
   {
    "slug": "fix-100-percent-disk-usage",
    "title": "100% Disk Usage on Windows? Try These 5 Fixes 💽 #shorts",
    "playlist": "PLLixvGopgLnE",
    "folder": "shorts/2026-12-22-fix-100-percent-disk-usage",
-   "status": "pending upload",
+   "status": "published",
    "voice": "owner",
    "description": "Disk usage stuck at 100% in Task Manager on Windows 11 or Windows 10? Try these 5 quick fixes to make your PC fast again.\n\n1️⃣ Restart the PC (clears stuck tasks and updates)\n2️⃣ Ctrl + Shift + Esc → Task Manager → Startup apps → Disable apps you don't need\n3️⃣ Win + R → services.msc → SysMain → Stop → Startup type: Disabled\n4️⃣ Windows Security → Virus & threat protection → Quick scan\n5️⃣ This PC → right-click C: → Properties → Tools → Check (error checking)\n\nStill at 100% on an old hard drive (HDD)? Upgrading to an SSD is the biggest speed boost.\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Computer Tips & Tricks: https://www.youtube.com/playlist?list=PLLixvGopgLnE\n\n#shorts #diskusage #windows11 #pcfix #slowpc #techtips #excelnova",
    "tags": [
@@ -87,14 +94,16 @@
     "slow pc fix",
     "pc fix",
     "excelnova"
-   ]
+   ],
+   "id": "JwLx7e1o-k8",
+   "via": "zapier"
   },
   {
    "slug": "fix-windows-search-not-working",
    "title": "Windows Search Not Working? Try These 5 Fixes 🔍 #shorts",
    "playlist": "PLLixvGopgLnE",
    "folder": "shorts/2026-12-22-fix-windows-search-not-working",
-   "status": "pending upload",
+   "status": "published",
    "voice": "kokoro",
    "description": "Windows search bar not working or showing no results on Windows 11 or Windows 10? Try these 5 quick fixes.\n\n1️⃣ Restart the PC\n2️⃣ Ctrl + Shift + Esc → Task Manager → right-click Windows Explorer → Restart\n3️⃣ Settings → System → Troubleshoot → Other troubleshooters → Search and Indexing → Run\n4️⃣ Settings → Privacy & security → Searching Windows → Advanced indexing options → Advanced → Rebuild\n5️⃣ Settings → Windows Update → Check for updates\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Computer Tips & Tricks: https://www.youtube.com/playlist?list=PLLixvGopgLnE\n\n#shorts #windowssearch #windows11 #pcfix #windowstips #techtips #excelnova",
    "tags": [
@@ -105,7 +114,10 @@
     "windows 11 fix",
     "pc fix",
     "excelnova"
-   ]
+   ],
+   "id": "Z6F3CTIt2bw",
+   "via": "buffer"
   }
- ]
+ ],
+ "pending": []
 }

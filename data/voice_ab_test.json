@@ -4,5 +4,48 @@
  "end": "2026-12-28",
  "verdict_on": "2027-01-05",
  "rule": "CLAUDE.md rule 34",
- "videos": []
+ "videos": [
+  {
+   "date": "2026-12-22",
+   "id": "Cd351te6VkQ",
+   "slug": "fix-laptop-not-charging",
+   "playlist": "Computer Tips & Tricks",
+   "voice": "owner"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "o7k7bMQPkJQ",
+   "slug": "fix-second-monitor-not-detected",
+   "playlist": "Computer Tips & Tricks",
+   "voice": "kokoro"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "1PMFP69DlEo",
+   "slug": "powerpoint-add-slide-numbers",
+   "playlist": "PowerPoint",
+   "voice": "owner"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "bfc_Rztn3Ms",
+   "slug": "google-sheets-checkbox",
+   "playlist": "Office",
+   "voice": "kokoro"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "JwLx7e1o-k8",
+   "slug": "fix-100-percent-disk-usage",
+   "playlist": "Computer Tips & Tricks",
+   "voice": "owner"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "Z6F3CTIt2bw",
+   "slug": "fix-windows-search-not-working",
+   "playlist": "Computer Tips & Tricks",
+   "voice": "kokoro"
+  }
+ ]
 }
