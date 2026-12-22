@@ -170,6 +170,12 @@ Add a video: YouTube API `POST playlistItems?part=snippet` with `{"snippet":{"pl
 | 2026-12-21 | Computer Running Slow? Try These 5 Fixes 🐢 #shorts | ✅ Public 2026-12-21 — https://youtube.com/shorts/G56OYwKh8jM (in playlist, vertical thumbnail verified) | Computer Tips & Tricks | — |
 | 2026-12-21 | Wi-Fi Keeps Disconnecting? Try These 5 Fixes 📶 #shorts | ✅ Public 2026-12-21 — https://youtube.com/shorts/d9-h4XVvpYQ (in playlist, vertical thumbnail verified) | Computer Tips & Tricks | — |
 | 2026-12-21 | Screen Flickering on Windows? Try These 5 Fixes 🖥️ #shorts | ✅ Public 2026-12-21 via Buffer — https://youtube.com/shorts/TJco17IHNaI (in playlist, vertical thumbnail verified) | Computer Tips & Tricks | — |
+| 2026-12-22 | Laptop Plugged In but Not Charging? Try These 5 Fixes 🔌 #shorts | ⏳ pending upload (retry ~14:20 Riyadh) — owner voice | Computer Tips & Tricks | — |
+| 2026-12-22 | Second Monitor Not Detected? Try These 5 Fixes 🖥️ #shorts | ⏳ pending upload (retry ~14:20 Riyadh) — Kokoro | Computer Tips & Tricks | — |
+| 2026-12-22 | Add Slide Numbers in PowerPoint 🔢 Easy in 5 Steps #shorts | ⏳ pending upload (retry ~14:20 Riyadh) — owner voice | PowerPoint | — |
+| 2026-12-22 | Checkbox in Google Sheets ☑️ To-Do List & Count Ticks #shorts | ⏳ pending upload (retry ~14:20 Riyadh) — Kokoro | Office | — |
+| 2026-12-22 | 100% Disk Usage on Windows? Try These 5 Fixes 💽 #shorts | ⏳ pending upload (retry ~14:20 Riyadh) — owner voice | Computer Tips & Tricks | — |
+| 2026-12-22 | Windows Search Not Working? Try These 5 Fixes 🔍 #shorts | ⏳ pending upload (retry ~14:20 Riyadh) — Kokoro | Computer Tips & Tricks | — |
 
 ## Tools
 See `tools/README.md` — config-driven voice, video and thumbnail generators.

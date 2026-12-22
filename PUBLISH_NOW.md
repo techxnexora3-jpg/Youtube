@@ -1,12 +1,12 @@
 # Publish now — upload status
 
-Nothing waiting. All 6 Shorts for 2026-12-21 are published at ~14:10 Riyadh (5 via Zapier, the screen-flickering Short via Buffer), each in its playlist with its vertical thumbnail verified. Do not upload them by hand.
+2026-12-22: 6 Shorts are ready and waiting for YouTube's daily upload limit (the 06:45 Riyadh attempt was throttled). Claude retries automatically at ~14:20 Riyadh. Do not upload them by hand.
 
-| Video | Playlist | YouTube |
-|---|---|---|
-| Calculate Bonus in Excel 💰 IF Formula for Salary Sheet #shorts | Excel | https://youtube.com/shorts/BGg6CNo_7tY |
-| Mouse Not Working on Windows? Try These 5 Fixes 🖱️ #shorts | Computer Tips & Tricks | https://youtube.com/shorts/evlJLcW8lGc |
-| Delete a Blank Page in Word 📄 5 Easy Ways #shorts | Word | https://youtube.com/shorts/APt8uH-BYek |
-| Computer Running Slow? Try These 5 Fixes 🐢 #shorts | Computer Tips & Tricks | https://youtube.com/shorts/G56OYwKh8jM |
-| Wi-Fi Keeps Disconnecting? Try These 5 Fixes 📶 #shorts | Computer Tips & Tricks | https://youtube.com/shorts/d9-h4XVvpYQ |
-| Screen Flickering on Windows? Try These 5 Fixes 🖥️ #shorts | Computer Tips & Tricks | https://youtube.com/shorts/TJco17IHNaI |
+| # | Video | Playlist | Voice (A/B test) |
+|---|---|---|---|
+| 1 | Laptop Plugged In but Not Charging? Try These 5 Fixes 🔌 #shorts | Computer Tips & Tricks | owner |
+| 2 | Second Monitor Not Detected? Try These 5 Fixes 🖥️ #shorts | Computer Tips & Tricks | Kokoro |
+| 3 | Add Slide Numbers in PowerPoint 🔢 Easy in 5 Steps #shorts | PowerPoint | owner |
+| 4 | Checkbox in Google Sheets ☑️ To-Do List & Count Ticks #shorts | Office | Kokoro |
+| 5 | 100% Disk Usage on Windows? Try These 5 Fixes 💽 #shorts | Computer Tips & Tricks | owner |
+| 6 | Windows Search Not Working? Try These 5 Fixes 🔍 #shorts | Computer Tips & Tricks | Kokoro |
