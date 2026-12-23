@@ -1,12 +1,11 @@
 {
- "done": [],
- "pending": [
+ "done": [
   {
    "slug": "fix-brightness-not-working",
    "title": "Laptop Brightness Not Working? Try These 5 Fixes 🔆 #shorts",
    "playlist": "PLLixvGopgLnE",
    "folder": "shorts/2026-12-23-fix-brightness-not-working",
-   "status": "pending upload",
+   "status": "published",
    "voice": "kokoro",
    "description": "Laptop screen brightness not changing on Windows 11 or Windows 10? Try these 5 quick fixes.\n\n1️⃣ Press Win + A (Quick Settings) and drag the brightness slider\n2️⃣ Hold Fn and press the brightness keys (or turn Fn Lock on/off)\n3️⃣ Settings → System → Display → Brightness → turn off \"Change brightness automatically\" / content adaptive brightness\n4️⃣ Device Manager → Monitors → Generic PnP Monitor → right-click → Enable device\n5️⃣ Device Manager → Display adapters → right-click → Update driver\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Computer Tips & Tricks: https://www.youtube.com/playlist?list=PLLixvGopgLnE\n\n#shorts #brightness #laptop #windows11 #pcfix #techtips #excelnova",
    "tags": [
@@ -16,14 +15,16 @@
     "fn brightness keys not working",
     "pc fix",
     "excelnova"
-   ]
+   ],
+   "id": "OVKlbQ59LkE",
+   "via": "zapier"
   },
   {
    "slug": "fix-black-screen-windows",
    "title": "Black Screen on Windows? Try These 5 Fixes 🖤 #shorts",
    "playlist": "PLLixvGopgLnE",
    "folder": "shorts/2026-12-23-fix-black-screen-windows",
-   "status": "pending upload",
+   "status": "published",
    "voice": "owner",
    "description": "Black screen on Windows 11 or Windows 10 (with or without a cursor)? Try these 5 quick fixes.\n\n1️⃣ Press Win + Ctrl + Shift + B to restart the graphics driver (you hear a beep, the screen blinks)\n2️⃣ Ctrl + Alt + Del → Task Manager → Run new task → type explorer.exe → OK\n3️⃣ Unplug extra monitors and USB devices, then restart\n4️⃣ Hold Shift and click Restart → Troubleshoot → Advanced options → Startup Settings → Restart → press 4 (Safe Mode)\n5️⃣ In Safe Mode: Device Manager → Display adapters → Properties → Driver → Roll Back Driver (or Update driver)\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Computer Tips & Tricks: https://www.youtube.com/playlist?list=PLLixvGopgLnE\n\n#shorts #blackscreen #windows11 #pcfix #windowstips #techtips #excelnova",
    "tags": [
@@ -34,14 +35,16 @@
     "safe mode windows 11",
     "pc fix",
     "excelnova"
-   ]
+   ],
+   "id": "q6QjxlBqAPo",
+   "via": "zapier"
   },
   {
    "slug": "powerpoint-round-picture",
    "title": "Make a Round Picture in PowerPoint ⭕ Crop to Circle in 5 Steps #shorts",
    "playlist": "PLWacXjacei-A",
    "folder": "shorts/2026-12-23-powerpoint-round-picture",
-   "status": "pending upload",
+   "status": "published",
    "voice": "kokoro",
    "description": "Make a perfectly round (circle) picture in PowerPoint in 5 easy steps — great for team slides and profile photos.\n\n1️⃣ Select the picture\n2️⃣ Picture Format → click the arrow under Crop\n3️⃣ Aspect Ratio → 1:1 (perfect square), then click outside\n4️⃣ Crop arrow → Crop to Shape → Oval\n5️⃣ Picture Border → pick a color and weight\n\nWorks in PowerPoint 2016, 2019, 2021 and Microsoft 365.\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Microsoft PowerPoint tutorials: https://www.youtube.com/playlist?list=PLWacXjacei-A\n\n#shorts #powerpoint #roundpicture #powerpointtips #presentation #officetips #excelnova",
    "tags": [
@@ -51,14 +54,16 @@
     "powerpoint picture tips",
     "microsoft powerpoint tutorial",
     "excelnova"
-   ]
+   ],
+   "id": "nh09dQ4FO1U",
+   "via": "zapier"
   },
   {
    "slug": "excel-percentage-of-total",
    "title": "Percentage of Total in Excel 📊 Easy Formula with $ Sign #shorts",
    "playlist": "PLM9782FyPzxw",
    "folder": "shorts/2026-12-23-excel-percentage-of-total",
-   "status": "pending upload",
+   "status": "published",
    "voice": "owner",
    "description": "Find the percentage of total in Excel with one formula — each item's share of the grand total, for sales, expenses, budgets or marks.\nThe $ signs lock the total range so the formula works when you drag it down.\n\n1️⃣ Sales in B2:B6\n2️⃣ In C2 type: =B2/SUM($B$2:$B$6)\n3️⃣ Press Enter (6,000 ÷ 20,000 = 0.3)\n4️⃣ Drag the fill handle down to C6\n5️⃣ Format as percentage: Ctrl + Shift + % (30%, 20%, 25%, 15%, 10% = 100%)\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Microsoft Excel tutorials: https://www.youtube.com/playlist?list=PLM9782FyPzxw\n\n#shorts #excel #exceltips #percentage #excelformula #microsoftexcel #excelnova",
    "tags": [
@@ -70,14 +75,16 @@
     "excel tips",
     "microsoft excel",
     "excelnova"
-   ]
+   ],
+   "id": "vi9L3gIE5w4",
+   "via": "zapier"
   },
   {
    "slug": "fix-copy-paste-not-working",
    "title": "Copy Paste Not Working on Windows? Try These 5 Fixes 📋 #shorts",
    "playlist": "PLLixvGopgLnE",
    "folder": "shorts/2026-12-23-fix-copy-paste-not-working",
-   "status": "pending upload",
+   "status": "published",
    "voice": "kokoro",
    "description": "Copy and paste (Ctrl + C / Ctrl + V) not working on Windows 11 or Windows 10? Try these 5 quick fixes.\n\n1️⃣ Try right-click → Copy / Paste. If that works, the Ctrl key may be stuck or broken — try the other Ctrl key\n2️⃣ Ctrl + Shift + Esc → Task Manager → right-click Windows Explorer → Restart\n3️⃣ Press Win + V → Clear all (clipboard history)\n4️⃣ Close clipboard manager, screen-share and remote desktop apps, then try again\n5️⃣ Right-click Start → Terminal (Admin) → sfc /scannow → restart\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Computer Tips & Tricks: https://www.youtube.com/playlist?list=PLLixvGopgLnE\n\n#shorts #copypaste #windows11 #pcfix #windowstips #techtips #excelnova",
    "tags": [
@@ -87,14 +94,16 @@
     "copy paste fix windows",
     "pc fix",
     "excelnova"
-   ]
+   ],
+   "id": "UQosyUd_og4",
+   "via": "zapier"
   },
   {
    "slug": "fix-apps-not-opening",
    "title": "Apps Not Opening on Windows 11? Try These 5 Fixes 🚫 #shorts",
    "playlist": "PLLixvGopgLnE",
    "folder": "shorts/2026-12-23-fix-apps-not-opening",
-   "status": "pending upload",
+   "status": "published",
    "voice": "owner",
    "description": "Apps not opening on Windows 11 or Windows 10 (Store apps, Photos, Calculator, Settings…)? Try these 5 quick fixes.\n\n1️⃣ Restart the PC\n2️⃣ Settings → Apps → Installed apps → ⋯ next to the app → Advanced options → Repair\n3️⃣ Same page → Reset (this clears the app's data)\n4️⃣ Microsoft Store → Library → Get updates\n5️⃣ Right-click Start → Terminal (Admin) → sfc /scannow → restart\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Computer Tips & Tricks: https://www.youtube.com/playlist?list=PLLixvGopgLnE\n\n#shorts #windows11 #appsnotopening #pcfix #windowstips #techtips #excelnova",
    "tags": [
@@ -105,7 +114,10 @@
     "reset app windows",
     "pc fix",
     "excelnova"
-   ]
+   ],
+   "id": "f_7U5-AJZ-Y",
+   "via": "buffer"
   }
- ]
+ ],
+ "pending": []
 }
