@@ -245,30 +245,19 @@ for n in range(N):
     ff.stdin.write(img.convert("RGB").tobytes())
 ff.stdin.close(); ff.wait()
 
-# ---------------- audio: quiet synth beat + voice ----------------
-SR = 44100; tt = np.arange(SR * DUR) / SR; audio = np.zeros_like(tt); beat = 0.5
-rng = np.random.default_rng(7)
-chords = [(220.0, 261.63, 329.63), (174.61, 220.0, 261.63), (196.0, 246.94, 293.66), (164.81, 207.65, 246.94)]
-for b in range(int(DUR / beat)):
-    s = int(b * beat * SR); k = np.arange(int(0.35 * SR)); env = np.exp(-k / SR * 12)
-    kick = np.sin(2 * np.pi * (50 + 90 * np.exp(-k / SR * 30)) * k / SR) * env
-    e = min(len(audio), s + len(k)); audio[s:e] += 0.6 * kick[:e - s]
-    hs = s + int(beat / 2 * SR); hk = np.arange(int(0.05 * SR)); hat = rng.standard_normal(len(hk)) * np.exp(-hk / SR * 80) * 0.12
-    e = min(len(audio), hs + len(hk))
-    if hs < len(audio): audio[hs:e] += hat[:e - hs]
-for c in range(int(DUR / 2)):
-    s = int(c * 2 * SR); k = np.arange(2 * SR); env = np.minimum(1, k / (0.05 * SR)) * np.exp(-k / SR * 0.8)
-    pad = sum(np.sign(np.sin(2 * np.pi * f * k / SR)) * 0.04 + np.sin(2 * np.pi * f * k / SR) * 0.06 for f in chords[c % 4])
-    e = min(len(audio), s + len(k)); audio[s:e] += (pad * env)[:e - s]
-audio *= np.minimum(1, (DUR - tt) / 1.0); audio = audio / np.max(np.abs(audio)) * 0.13
-voice = np.zeros_like(audio)
+# --- music: lo-fi bed (tools/music.py), ducked under the voice; the voice itself is unchanged ---
+import os as _os
+sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from music import make_bed, mix_with_voice
+SR = 44100
+bed = make_bed(DUR, SR, seed=_os.path.basename(C["out"]))
+voice = np.zeros_like(bed)
 for i in range(7):
     v, vsr = sf.read(f"{VO}/seg{i}.wav")
     if v.ndim > 1: v = v.mean(1)
     v = np.interp(np.arange(0, len(v), vsr / SR), np.arange(len(v)), v)
     s0 = int((STARTS[i] + 0.05) * SR); e = min(len(voice), s0 + len(v)); voice[s0:e] += v[:e - s0]
-voice = voice / np.max(np.abs(voice)) * 0.85
-audio = np.clip(audio + voice, -1, 1)
+audio = mix_with_voice(bed, voice, SR)
 with wave.open(f"{OUT}/music.wav", "w") as w:
     w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((audio * 32767).astype(np.int16).tobytes())
 subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", f"{OUT}/video.mp4", "-i", f"{OUT}/music.wav", "-c:v", "copy", "-c:a", "aac",

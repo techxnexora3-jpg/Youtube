@@ -89,5 +89,6 @@
    "playlist": "Computer Tips & Tricks",
    "voice": "owner"
   }
- ]
+ ],
+ "note_music": "2026-12-24 onward: background music changed to the lo-fi bed (tools/music.py, rule 35) for BOTH voices, so owner-vs-Kokoro stays fair within each day; when judging, compare within the same days."
 }
