@@ -1,0 +1,98 @@
+{
+ "kind": "list",
+ "slug": "fix-copy-paste-not-working",
+ "pl": [
+  "Computer Tips & Tricks",
+  "PLLixvGopgLnE"
+ ],
+ "title": "Copy Paste Not Working on Windows? Try These 5 Fixes 📋 #shorts",
+ "accent": [
+  0,
+  200,
+  200
+ ],
+ "accent2": [
+  255,
+  80,
+  80
+ ],
+ "thumb_first": true,
+ "intro": [
+  "COPY PASTE",
+  "NOT WORKING?",
+  "5 fixes"
+ ],
+ "tips": [
+  [
+   "Right-click",
+   "Test Right-Click Copy",
+   "If it works, check the Ctrl key"
+  ],
+  [
+   "Task Manager",
+   "Restart Explorer",
+   "Windows Explorer → Restart"
+  ],
+  [
+   "Win + V",
+   "Clear the Clipboard",
+   "Clipboard history → Clear all"
+  ],
+  [
+   "Close apps",
+   "Close Clipboard Apps",
+   "Clipboard managers, remote apps"
+  ],
+  [
+   "sfc /scannow",
+   "Repair System Files",
+   "Terminal (Admin)"
+  ]
+ ],
+ "lines": [
+  "Copy paste not working on Windows? Try these five fixes!",
+  "One. Try right click copy and paste. If it works, check your control key.",
+  "Two. In Task Manager, restart Windows Explorer.",
+  "Three. Press Windows V, and clear your clipboard.",
+  "Four. Close clipboard manager and remote desktop apps.",
+  "Five. Run S F C scan now in terminal as admin.",
+  "Which fix worked for you? Comment below, and subscribe to Excel Nova!"
+ ],
+ "outro": [
+  "Which fix",
+  "worked for you?"
+ ],
+ "thumb": {
+  "line1": "COPY PASTE",
+  "line2": "NOT WORKING?",
+  "badge": "5 FIXES",
+  "v_keys": [
+   "Win + V"
+  ]
+ },
+ "desc": [
+  "Copy and paste (Ctrl + C / Ctrl + V) not working on Windows 11 or Windows 10? Try these 5 quick fixes.",
+  "",
+  "1️⃣ Try right-click → Copy / Paste. If that works, the Ctrl key may be stuck or broken — try the other Ctrl key",
+  "2️⃣ Ctrl + Shift + Esc → Task Manager → right-click Windows Explorer → Restart",
+  "3️⃣ Press Win + V → Clear all (clipboard history)",
+  "4️⃣ Close clipboard manager, screen-share and remote desktop apps, then try again",
+  "5️⃣ Right-click Start → Terminal (Admin) → sfc /scannow → restart"
+ ],
+ "hashtags": "#shorts #copypaste #windows11 #pcfix #windowstips #techtips #excelnova",
+ "tags": [
+  "copy paste not working",
+  "ctrl c ctrl v not working",
+  "clipboard not working windows 11",
+  "copy paste fix windows",
+  "pc fix",
+  "excelnova"
+ ],
+ "voice": "kokoro",
+ "work_dir": ".",
+ "vo_dir": "./vo",
+ "out": "fix-copy-paste-not-working.mp4",
+ "thumb_v_out": "fix-copy-paste-not-working_thumbnail.jpg",
+ "description": "Copy and paste (Ctrl + C / Ctrl + V) not working on Windows 11 or Windows 10? Try these 5 quick fixes.\n\n1️⃣ Try right-click → Copy / Paste. If that works, the Ctrl key may be stuck or broken — try the other Ctrl key\n2️⃣ Ctrl + Shift + Esc → Task Manager → right-click Windows Explorer → Restart\n3️⃣ Press Win + V → Clear all (clipboard history)\n4️⃣ Close clipboard manager, screen-share and remote desktop apps, then try again\n5️⃣ Right-click Start → Terminal (Admin) → sfc /scannow → restart\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Computer Tips & Tricks: https://www.youtube.com/playlist?list=PLLixvGopgLnE\n\n#shorts #copypaste #windows11 #pcfix #windowstips #techtips #excelnova",
+ "playlist": "PLLixvGopgLnE"
+}

@@ -176,6 +176,12 @@ Add a video: YouTube API `POST playlistItems?part=snippet` with `{"snippet":{"pl
 | 2026-12-22 | Checkbox in Google Sheets ☑️ To-Do List & Count Ticks #shorts | ✅ Public 2026-12-22 — https://youtube.com/shorts/bfc_Rztn3Ms (in playlist, vertical thumbnail verified; Kokoro) | Office | — |
 | 2026-12-22 | 100% Disk Usage on Windows? Try These 5 Fixes 💽 #shorts | ✅ Public 2026-12-22 — https://youtube.com/shorts/JwLx7e1o-k8 (in playlist, vertical thumbnail verified; owner voice) | Computer Tips & Tricks | — |
 | 2026-12-22 | Windows Search Not Working? Try These 5 Fixes 🔍 #shorts | ✅ Public 2026-12-22 via Buffer — https://youtube.com/shorts/Z6F3CTIt2bw (in playlist, vertical thumbnail verified; Kokoro) | Computer Tips & Tricks | — |
+| 2026-12-23 | Laptop Brightness Not Working? Try These 5 Fixes 🔆 #shorts | ⏳ pending upload (retry ~14:31 Riyadh) — Kokoro | Computer Tips & Tricks | — |
+| 2026-12-23 | Black Screen on Windows? Try These 5 Fixes 🖤 #shorts | ⏳ pending upload (retry ~14:31 Riyadh) — owner voice | Computer Tips & Tricks | — |
+| 2026-12-23 | Make a Round Picture in PowerPoint ⭕ Crop to Circle in 5 Steps #shorts | ⏳ pending upload (retry ~14:31 Riyadh) — Kokoro | PowerPoint | — |
+| 2026-12-23 | Percentage of Total in Excel 📊 Easy Formula with $ Sign #shorts | ⏳ pending upload (retry ~14:31 Riyadh) — owner voice | Excel | — |
+| 2026-12-23 | Copy Paste Not Working on Windows? Try These 5 Fixes 📋 #shorts | ⏳ pending upload (retry ~14:31 Riyadh) — Kokoro | Computer Tips & Tricks | — |
+| 2026-12-23 | Apps Not Opening on Windows 11? Try These 5 Fixes 🚫 #shorts | ⏳ pending upload (retry ~14:31 Riyadh) — owner voice | Computer Tips & Tricks | — |
 
 ## Tools
 See `tools/README.md` — config-driven voice, video and thumbnail generators.

@@ -1,0 +1,150 @@
+{
+ "kind": "howto",
+ "slug": "excel-percentage-of-total",
+ "pl": [
+  "Microsoft Excel tutorials",
+  "PLM9782FyPzxw"
+ ],
+ "title": "Percentage of Total in Excel 📊 Easy Formula with $ Sign #shorts",
+ "accent": [
+  0,
+  200,
+  120
+ ],
+ "accent2": [
+  255,
+  200,
+  0
+ ],
+ "sheet": {
+  "cols": [
+   {
+    "h": "Region",
+    "w": 210
+   },
+   {
+    "h": "Sales",
+    "w": 250
+   },
+   {
+    "h": "% of Total",
+    "w": 250
+   }
+  ],
+  "rows": [
+   [
+    "North",
+    "6,000",
+    ""
+   ],
+   [
+    "South",
+    "4,000",
+    ""
+   ],
+   [
+    "East",
+    "5,000",
+    ""
+   ],
+   [
+    "West",
+    "3,000",
+    ""
+   ],
+   [
+    "Online",
+    "2,000",
+    ""
+   ]
+  ],
+  "result_col": 2,
+  "cell": "C2",
+  "formula": "=B2/SUM($B$2:$B$6)",
+  "results": [
+   "30%",
+   "20%",
+   "25%",
+   "15%",
+   "10%"
+  ]
+ },
+ "steps": [
+  {
+   "cap": "The Problem",
+   "sub": "What % of all sales is each region?"
+  },
+  {
+   "cap": "Click C2 & Type",
+   "formula": "=B2/SUM($B$2:$B$6)",
+   "type": true,
+   "sel": 0,
+   "sub": "$ locks the total range"
+  },
+  {
+   "cap": "Press Enter",
+   "formula": "=B2/SUM($B$2:$B$6)",
+   "filled": 1,
+   "sel": 0,
+   "sub": "6,000 ÷ 20,000 = 30%"
+  },
+  {
+   "cap": "Drag Down",
+   "formula": "=B2/SUM($B$2:$B$6)",
+   "filled": "anim",
+   "sub": "Every region at once"
+  },
+  {
+   "cap": "Format as %",
+   "formula": "=B2/SUM($B$2:$B$6)",
+   "filled": "all",
+   "sub": "Ctrl + Shift + %  — total = 100%"
+  }
+ ],
+ "lines": [
+  "How to find percentage of total in Excel!",
+  "We want each region's share of total sales.",
+  "In C2 type: equals B2, divided by SUM, dollar B dollar 2 to dollar B dollar 6.",
+  "Press Enter. North is thirty percent!",
+  "Drag it down for every region.",
+  "Format as percent. They add up to one hundred percent.",
+  "Save this, and subscribe to Excel Nova for daily Excel tricks!"
+ ],
+ "thumb": {
+  "line1": "% OF TOTAL",
+  "line2": "IN EXCEL",
+  "badge": "EXCEL TRICK"
+ },
+ "desc": [
+  "Find the percentage of total in Excel with one formula — each item's share of the grand total, for sales, expenses, budgets or marks.",
+  "The $ signs lock the total range so the formula works when you drag it down.",
+  "",
+  "1️⃣ Sales in B2:B6",
+  "2️⃣ In C2 type: =B2/SUM($B$2:$B$6)",
+  "3️⃣ Press Enter (6,000 ÷ 20,000 = 0.3)",
+  "4️⃣ Drag the fill handle down to C6",
+  "5️⃣ Format as percentage: Ctrl + Shift + % (30%, 20%, 25%, 15%, 10% = 100%)"
+ ],
+ "hashtags": "#shorts #excel #exceltips #percentage #excelformula #microsoftexcel #excelnova",
+ "tags": [
+  "percentage of total excel",
+  "excel percentage formula",
+  "percent of total",
+  "absolute reference excel",
+  "excel dollar sign",
+  "excel tips",
+  "microsoft excel",
+  "excelnova"
+ ],
+ "voice": "owner",
+ "outro": [
+  "Save this",
+  "for later!"
+ ],
+ "work_dir": ".",
+ "vo_dir": "./vo",
+ "out": "excel-percentage-of-total.mp4",
+ "thumb_v_out": "excel-percentage-of-total_thumbnail.jpg",
+ "description": "Find the percentage of total in Excel with one formula — each item's share of the grand total, for sales, expenses, budgets or marks.\nThe $ signs lock the total range so the formula works when you drag it down.\n\n1️⃣ Sales in B2:B6\n2️⃣ In C2 type: =B2/SUM($B$2:$B$6)\n3️⃣ Press Enter (6,000 ÷ 20,000 = 0.3)\n4️⃣ Drag the fill handle down to C6\n5️⃣ Format as percentage: Ctrl + Shift + % (30%, 20%, 25%, 15%, 10% = 100%)\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Microsoft Excel tutorials: https://www.youtube.com/playlist?list=PLM9782FyPzxw\n\n#shorts #excel #exceltips #percentage #excelformula #microsoftexcel #excelnova",
+ "playlist": "PLM9782FyPzxw"
+}

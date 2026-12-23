@@ -1,0 +1,98 @@
+{
+ "kind": "list",
+ "slug": "fix-brightness-not-working",
+ "pl": [
+  "Computer Tips & Tricks",
+  "PLLixvGopgLnE"
+ ],
+ "title": "Laptop Brightness Not Working? Try These 5 Fixes 🔆 #shorts",
+ "accent": [
+  255,
+  200,
+  0
+ ],
+ "accent2": [
+  255,
+  80,
+  80
+ ],
+ "thumb_first": true,
+ "intro": [
+  "BRIGHTNESS",
+  "NOT WORKING?",
+  "5 fixes"
+ ],
+ "tips": [
+  [
+   "Win + A",
+   "Use Quick Settings",
+   "Drag the brightness slider"
+  ],
+  [
+   "Fn",
+   "Try the Fn Key",
+   "Fn + the brightness keys"
+  ],
+  [
+   "Auto",
+   "Turn Off Auto Brightness",
+   "Display → Brightness"
+  ],
+  [
+   "Monitors",
+   "Enable the Monitor",
+   "Device Manager → Monitors"
+  ],
+  [
+   "Update driver",
+   "Update Display Driver",
+   "Device Manager → Display adapters"
+  ]
+ ],
+ "lines": [
+  "Laptop brightness not working? Try these five fixes!",
+  "One. Press Windows A, and drag the brightness slider.",
+  "Two. Hold the F N key, and press the brightness keys.",
+  "Three. In display settings, turn off automatic brightness.",
+  "Four. In Device Manager, under monitors, enable your monitor.",
+  "Five. Update the display driver.",
+  "Which fix worked for you? Comment below, and subscribe to Excel Nova!"
+ ],
+ "outro": [
+  "Which fix",
+  "worked for you?"
+ ],
+ "thumb": {
+  "line1": "BRIGHTNESS",
+  "line2": "NOT WORKING?",
+  "badge": "5 FIXES",
+  "v_keys": [
+   "Win + A"
+  ]
+ },
+ "desc": [
+  "Laptop screen brightness not changing on Windows 11 or Windows 10? Try these 5 quick fixes.",
+  "",
+  "1️⃣ Press Win + A (Quick Settings) and drag the brightness slider",
+  "2️⃣ Hold Fn and press the brightness keys (or turn Fn Lock on/off)",
+  "3️⃣ Settings → System → Display → Brightness → turn off \"Change brightness automatically\" / content adaptive brightness",
+  "4️⃣ Device Manager → Monitors → Generic PnP Monitor → right-click → Enable device",
+  "5️⃣ Device Manager → Display adapters → right-click → Update driver"
+ ],
+ "hashtags": "#shorts #brightness #laptop #windows11 #pcfix #techtips #excelnova",
+ "tags": [
+  "laptop brightness not working",
+  "brightness not changing windows 11",
+  "brightness slider missing",
+  "fn brightness keys not working",
+  "pc fix",
+  "excelnova"
+ ],
+ "voice": "kokoro",
+ "work_dir": ".",
+ "vo_dir": "./vo",
+ "out": "fix-brightness-not-working.mp4",
+ "thumb_v_out": "fix-brightness-not-working_thumbnail.jpg",
+ "description": "Laptop screen brightness not changing on Windows 11 or Windows 10? Try these 5 quick fixes.\n\n1️⃣ Press Win + A (Quick Settings) and drag the brightness slider\n2️⃣ Hold Fn and press the brightness keys (or turn Fn Lock on/off)\n3️⃣ Settings → System → Display → Brightness → turn off \"Change brightness automatically\" / content adaptive brightness\n4️⃣ Device Manager → Monitors → Generic PnP Monitor → right-click → Enable device\n5️⃣ Device Manager → Display adapters → right-click → Update driver\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Computer Tips & Tricks: https://www.youtube.com/playlist?list=PLLixvGopgLnE\n\n#shorts #brightness #laptop #windows11 #pcfix #techtips #excelnova",
+ "playlist": "PLLixvGopgLnE"
+}

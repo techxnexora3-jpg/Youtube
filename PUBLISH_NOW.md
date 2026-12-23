@@ -1,12 +1,12 @@
 # Publish now — upload status
 
-Nothing waiting. All 6 Shorts for 2026-12-22 are published at ~14:21 Riyadh (5 via Zapier, the Windows-search Short via Buffer), each in its playlist with its vertical thumbnail verified. Do not upload them by hand.
+2026-12-23: 6 Shorts are ready and waiting for YouTube's daily upload limit. Claude retries automatically at ~14:31 Riyadh. Do not upload them by hand.
 
-| Video | Playlist | Voice (A/B test) | YouTube |
+| # | Video | Playlist | Voice (A/B test) |
 |---|---|---|---|
-| Laptop Plugged In but Not Charging? Try These 5 Fixes 🔌 #shorts | Computer Tips & Tricks | owner | https://youtube.com/shorts/Cd351te6VkQ |
-| Second Monitor Not Detected? Try These 5 Fixes 🖥️ #shorts | Computer Tips & Tricks | Kokoro | https://youtube.com/shorts/o7k7bMQPkJQ |
-| Add Slide Numbers in PowerPoint 🔢 Easy in 5 Steps #shorts | PowerPoint | owner | https://youtube.com/shorts/1PMFP69DlEo |
-| Checkbox in Google Sheets ☑️ To-Do List & Count Ticks #shorts | Office | Kokoro | https://youtube.com/shorts/bfc_Rztn3Ms |
-| 100% Disk Usage on Windows? Try These 5 Fixes 💽 #shorts | Computer Tips & Tricks | owner | https://youtube.com/shorts/JwLx7e1o-k8 |
-| Windows Search Not Working? Try These 5 Fixes 🔍 #shorts | Computer Tips & Tricks | Kokoro | https://youtube.com/shorts/Z6F3CTIt2bw |
+| 1 | Laptop Brightness Not Working? Try These 5 Fixes 🔆 #shorts | Computer Tips & Tricks | Kokoro |
+| 2 | Black Screen on Windows? Try These 5 Fixes 🖤 #shorts | Computer Tips & Tricks | owner |
+| 3 | Make a Round Picture in PowerPoint ⭕ Crop to Circle in 5 Steps #shorts | PowerPoint | Kokoro |
+| 4 | Percentage of Total in Excel 📊 Easy Formula with $ Sign #shorts | Excel | owner |
+| 5 | Copy Paste Not Working on Windows? Try These 5 Fixes 📋 #shorts | Computer Tips & Tricks | Kokoro |
+| 6 | Apps Not Opening on Windows 11? Try These 5 Fixes 🚫 #shorts | Computer Tips & Tricks | owner |
