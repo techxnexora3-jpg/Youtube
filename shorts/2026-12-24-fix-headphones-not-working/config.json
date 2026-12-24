@@ -1,0 +1,98 @@
+{
+ "kind": "list",
+ "slug": "fix-headphones-not-working",
+ "pl": [
+  "Computer Tips & Tricks",
+  "PLLixvGopgLnE"
+ ],
+ "title": "Headphones Not Working on Windows? Try These 5 Fixes 🎧 #shorts",
+ "accent": [
+  180,
+  90,
+  255
+ ],
+ "accent2": [
+  255,
+  80,
+  80
+ ],
+ "thumb_first": true,
+ "intro": [
+  "HEADPHONES",
+  "NOT WORKING?",
+  "5 fixes"
+ ],
+ "tips": [
+  [
+   "Win + Ctrl + V",
+   "Pick the Right Output",
+   "Choose your headphones"
+  ],
+  [
+   "Replug",
+   "Replug & Check Volume",
+   "Try another port too"
+  ],
+  [
+   "Troubleshoot",
+   "Run the Sound Troubleshooter",
+   "Settings → Sound"
+  ],
+  [
+   "Enhancements",
+   "Turn Off Enhancements",
+   "Device properties → Off"
+  ],
+  [
+   "Driver",
+   "Reinstall the Audio Driver",
+   "Device Manager → Sound"
+  ]
+ ],
+ "lines": [
+  "Headphones not working on Windows? Try these five fixes!",
+  "One. Press Windows, control, V, and pick your headphones.",
+  "Two. Unplug and replug them, and check the volume.",
+  "Three. In sound settings, run the troubleshooter.",
+  "Four. Turn off audio enhancements.",
+  "Five. In Device Manager, reinstall the audio driver.",
+  "Which fix worked for you? Comment below, and subscribe to Excel Nova!"
+ ],
+ "outro": [
+  "Which fix",
+  "worked for you?"
+ ],
+ "thumb": {
+  "line1": "HEADPHONES",
+  "line2": "NOT WORKING?",
+  "badge": "5 FIXES",
+  "v_keys": [
+   "Win + Ctrl + V"
+  ]
+ },
+ "desc": [
+  "Headphones or earphones not working on Windows 11 or Windows 10 (no sound in headphones)? Try these 5 quick fixes.",
+  "",
+  "1️⃣ Press Win + Ctrl + V (Windows 11) or click the speaker icon → choose your headphones as the output",
+  "2️⃣ Unplug and plug them back in, try another port, and check the volume isn't muted",
+  "3️⃣ Settings → System → Sound → Troubleshoot common sound problems → Output devices",
+  "4️⃣ Settings → System → Sound → your headphones → Audio enhancements → Off",
+  "5️⃣ Device Manager → Sound, video and game controllers → right-click your audio device → Uninstall device → restart"
+ ],
+ "hashtags": "#shorts #headphones #nosound #windows11 #pcfix #techtips #excelnova",
+ "tags": [
+  "headphones not working windows 11",
+  "earphones not working on laptop",
+  "no sound in headphones",
+  "headphones not detected",
+  "pc fix",
+  "excelnova"
+ ],
+ "voice": "owner",
+ "work_dir": ".",
+ "vo_dir": "./vo",
+ "out": "fix-headphones-not-working.mp4",
+ "thumb_v_out": "fix-headphones-not-working_thumbnail.jpg",
+ "description": "Headphones or earphones not working on Windows 11 or Windows 10 (no sound in headphones)? Try these 5 quick fixes.\n\n1️⃣ Press Win + Ctrl + V (Windows 11) or click the speaker icon → choose your headphones as the output\n2️⃣ Unplug and plug them back in, try another port, and check the volume isn't muted\n3️⃣ Settings → System → Sound → Troubleshoot common sound problems → Output devices\n4️⃣ Settings → System → Sound → your headphones → Audio enhancements → Off\n5️⃣ Device Manager → Sound, video and game controllers → right-click your audio device → Uninstall device → restart\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Computer Tips & Tricks: https://www.youtube.com/playlist?list=PLLixvGopgLnE\n\n#shorts #headphones #nosound #windows11 #pcfix #techtips #excelnova",
+ "playlist": "PLLixvGopgLnE"
+}

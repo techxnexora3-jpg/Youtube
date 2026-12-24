@@ -182,6 +182,12 @@ Add a video: YouTube API `POST playlistItems?part=snippet` with `{"snippet":{"pl
 | 2026-12-23 | Percentage of Total in Excel 📊 Easy Formula with $ Sign #shorts | ✅ Public 2026-12-23 — https://youtube.com/shorts/vi9L3gIE5w4 (in playlist, vertical thumbnail verified; owner voice) | Excel | — |
 | 2026-12-23 | Copy Paste Not Working on Windows? Try These 5 Fixes 📋 #shorts | ✅ Public 2026-12-23 — https://youtube.com/shorts/UQosyUd_og4 (in playlist, vertical thumbnail verified; Kokoro) | Computer Tips & Tricks | — |
 | 2026-12-23 | Apps Not Opening on Windows 11? Try These 5 Fixes 🚫 #shorts | ✅ Public 2026-12-23 via Buffer — https://youtube.com/shorts/f_7U5-AJZ-Y (in playlist, vertical thumbnail verified; owner voice) | Computer Tips & Tricks | — |
+| 2026-12-24 | Start Menu Not Working on Windows 11? Try These 5 Fixes 🪟 #shorts | ⏳ pending upload (retry ~14:42 Riyadh) — owner voice | Computer Tips & Tricks | — |
+| 2026-12-24 | Save PowerPoint as Video 🎬 Convert PPT to MP4 in 5 Steps #shorts | ⏳ pending upload (retry ~14:42 Riyadh) — Kokoro | PowerPoint | — |
+| 2026-12-24 | Headphones Not Working on Windows? Try These 5 Fixes 🎧 #shorts | ⏳ pending upload (retry ~14:42 Riyadh) — owner voice | Computer Tips & Tricks | — |
+| 2026-12-24 | Add Page Numbers in Word 🔢 Skip the First Page (Easy) #shorts | ⏳ pending upload (retry ~14:42 Riyadh) — Kokoro | Word | — |
+| 2026-12-24 | Keyboard Typing Wrong Characters? Try These 5 Fixes ⌨️ #shorts | ⏳ pending upload (retry ~14:42 Riyadh) — owner voice | Computer Tips & Tricks | — |
+| 2026-12-24 | Wi-Fi Option Not Showing on Windows? Try These 5 Fixes 📡 #shorts | ⏳ pending upload (retry ~14:42 Riyadh) — Kokoro | Computer Tips & Tricks | — |
 
 ## Tools
 See `tools/README.md` — config-driven voice, video and thumbnail generators.
