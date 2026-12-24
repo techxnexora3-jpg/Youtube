@@ -1,0 +1,108 @@
+{
+ "date": "2026-12-24",
+ "pending": [
+  {
+   "slug": "fix-start-menu-not-working",
+   "title": "Start Menu Not Working on Windows 11? Try These 5 Fixes 🪟 #shorts",
+   "playlist": "PLLixvGopgLnE",
+   "folder": "shorts/2026-12-24-fix-start-menu-not-working",
+   "description": "Start Menu not opening or not working on Windows 11 or Windows 10? Try these 5 quick fixes.\n\n1️⃣ Ctrl + Shift + Esc → Task Manager → right-click Windows Explorer → Restart\n2️⃣ Ctrl + Alt + Del → Sign out, then sign back in\n3️⃣ Press Win + I → Windows Update → Check for updates → install and restart\n4️⃣ Task Manager → Run new task → type cmd → tick \"Create this task with administrative privileges\" → sfc /scannow\n5️⃣ In the same window: DISM /Online /Cleanup-Image /RestoreHealth → restart\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Computer Tips & Tricks: https://www.youtube.com/playlist?list=PLLixvGopgLnE\n\n#shorts #startmenu #windows11 #pcfix #windowstips #techtips #excelnova",
+   "tags": [
+    "start menu not working",
+    "start menu not opening windows 11",
+    "windows 11 start button not working",
+    "restart windows explorer",
+    "pc fix",
+    "excelnova"
+   ],
+   "voice": "owner",
+   "status": "pending upload"
+  },
+  {
+   "slug": "powerpoint-save-as-video",
+   "title": "Save PowerPoint as Video 🎬 Convert PPT to MP4 in 5 Steps #shorts",
+   "playlist": "PLWacXjacei-A",
+   "folder": "shorts/2026-12-24-powerpoint-save-as-video",
+   "description": "Save a PowerPoint presentation as a video (MP4) in 5 easy steps — share it on YouTube, WhatsApp or email.\n\n1️⃣ File → Export\n2️⃣ Click Create a Video\n3️⃣ Choose the quality: Full HD (1080p)\n4️⃣ Set \"Seconds spent on each slide\" (default 05.00) — or use recorded timings\n5️⃣ Click Create Video → pick a folder → Save as type MPEG-4 Video (.mp4) → Save\n\nWorks in PowerPoint 2016, 2019, 2021 and Microsoft 365.\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Microsoft PowerPoint tutorials: https://www.youtube.com/playlist?list=PLWacXjacei-A\n\n#shorts #powerpoint #ppttovideo #powerpointtips #presentation #officetips #excelnova",
+   "tags": [
+    "save powerpoint as video",
+    "convert ppt to mp4",
+    "powerpoint to video",
+    "export powerpoint video",
+    "microsoft powerpoint tutorial",
+    "excelnova"
+   ],
+   "voice": "kokoro",
+   "status": "pending upload"
+  },
+  {
+   "slug": "fix-headphones-not-working",
+   "title": "Headphones Not Working on Windows? Try These 5 Fixes 🎧 #shorts",
+   "playlist": "PLLixvGopgLnE",
+   "folder": "shorts/2026-12-24-fix-headphones-not-working",
+   "description": "Headphones or earphones not working on Windows 11 or Windows 10 (no sound in headphones)? Try these 5 quick fixes.\n\n1️⃣ Press Win + Ctrl + V (Windows 11) or click the speaker icon → choose your headphones as the output\n2️⃣ Unplug and plug them back in, try another port, and check the volume isn't muted\n3️⃣ Settings → System → Sound → Troubleshoot common sound problems → Output devices\n4️⃣ Settings → System → Sound → your headphones → Audio enhancements → Off\n5️⃣ Device Manager → Sound, video and game controllers → right-click your audio device → Uninstall device → restart\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Computer Tips & Tricks: https://www.youtube.com/playlist?list=PLLixvGopgLnE\n\n#shorts #headphones #nosound #windows11 #pcfix #techtips #excelnova",
+   "tags": [
+    "headphones not working windows 11",
+    "earphones not working on laptop",
+    "no sound in headphones",
+    "headphones not detected",
+    "pc fix",
+    "excelnova"
+   ],
+   "voice": "owner",
+   "status": "pending upload"
+  },
+  {
+   "slug": "word-add-page-numbers",
+   "title": "Add Page Numbers in Word 🔢 Skip the First Page (Easy) #shorts",
+   "playlist": "PLR8wZHwACII4",
+   "folder": "shorts/2026-12-24-word-add-page-numbers",
+   "description": "Add page numbers in Microsoft Word in 5 easy steps — and skip the number on the cover page.\n\n1️⃣ Click the Insert tab\n2️⃣ Header & Footer group → Page Number\n3️⃣ Bottom of Page → pick a style (e.g. Plain Number 2 = center)\n4️⃣ Header & Footer tab → tick Different First Page (no number on the cover)\n5️⃣ Click Close Header and Footer (or double-click the page)\n\nTip: Page Number → Format Page Numbers → Start at, to choose the first number.\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Microsoft Word tutorials: https://www.youtube.com/playlist?list=PLR8wZHwACII4\n\n#shorts #word #pagenumbers #wordtips #microsoftword #officetips #excelnova",
+   "tags": [
+    "page numbers in word",
+    "add page numbers word",
+    "word page number skip first page",
+    "different first page word",
+    "microsoft word tutorial",
+    "excelnova"
+   ],
+   "voice": "kokoro",
+   "status": "pending upload"
+  },
+  {
+   "slug": "fix-keyboard-typing-wrong-characters",
+   "title": "Keyboard Typing Wrong Characters? Try These 5 Fixes ⌨️ #shorts",
+   "playlist": "PLLixvGopgLnE",
+   "folder": "shorts/2026-12-24-fix-keyboard-typing-wrong-characters",
+   "description": "Keyboard typing wrong characters on Windows 11 or Windows 10 (@ and \" swapped, letters typing numbers, wrong language)? Try these 5 quick fixes.\n\n1️⃣ Press Win + Space (or Alt + Shift) to switch to the right keyboard layout\n2️⃣ Laptop letters typing numbers? Press Num Lock (or Fn + Num Lock) to turn it off\n3️⃣ Settings → Time & language → Language & region → your language → Language options → remove keyboards you don't use\n4️⃣ Settings → Accessibility → Keyboard → turn off Sticky keys and Filter keys\n5️⃣ Device Manager → Keyboards → right-click your keyboard → Uninstall device → restart\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Computer Tips & Tricks: https://www.youtube.com/playlist?list=PLLixvGopgLnE\n\n#shorts #keyboard #windows11 #pcfix #windowstips #techtips #excelnova",
+   "tags": [
+    "keyboard typing wrong characters",
+    "keyboard typing wrong letters",
+    "laptop keyboard typing numbers instead of letters",
+    "change keyboard layout windows 11",
+    "pc fix",
+    "excelnova"
+   ],
+   "voice": "owner",
+   "status": "pending upload"
+  },
+  {
+   "slug": "fix-wifi-not-showing",
+   "title": "Wi-Fi Option Not Showing on Windows? Try These 5 Fixes 📡 #shorts",
+   "playlist": "PLLixvGopgLnE",
+   "folder": "shorts/2026-12-24-fix-wifi-not-showing",
+   "description": "Wi-Fi option missing or not showing on Windows 11 or Windows 10? Try these 5 quick fixes.\n\n1️⃣ Press Win + A (Quick Settings) → turn off Airplane mode\n2️⃣ Laptop: press the Wi-Fi key (often Fn + F2, F5 or F12) or the Wi-Fi switch\n3️⃣ Win + R → type ncpa.cpl → Enter → right-click Wi-Fi → Enable\n4️⃣ Device Manager → Network adapters → right-click the Wi-Fi adapter → Uninstall device → restart (Windows reinstalls it)\n5️⃣ Settings → Network & internet → Advanced network settings → Network reset → Reset now\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Computer Tips & Tricks: https://www.youtube.com/playlist?list=PLLixvGopgLnE\n\n#shorts #wifi #windows11 #pcfix #wifinotshowing #techtips #excelnova",
+   "tags": [
+    "wifi not showing windows 11",
+    "wifi option missing",
+    "wifi icon not showing laptop",
+    "wifi adapter missing",
+    "pc fix",
+    "excelnova"
+   ],
+   "voice": "kokoro",
+   "status": "pending upload"
+  }
+ ],
+ "done": []
+}

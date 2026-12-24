@@ -1,5 +1,5 @@
 {
- "generated_from": "2026-11-25..2026-12-22",
+ "generated_from": "2026-11-26..2026-12-23",
  "videos_per_day": 6,
  "slots_per_playlist": {
   "Excel": 0,
@@ -17,19 +17,19 @@
  "best_format": "single how-to",
  "format_stats": {
   "single how-to": {
-   "n": 81,
-   "views": 8172,
-   "score": 297.05999999999983,
-   "avg_views": 100.9,
-   "adj_views": 98.7,
-   "avg_score": 3.62
+   "n": 87,
+   "views": 8054,
+   "score": 314.65999999999997,
+   "avg_views": 92.6,
+   "adj_views": 90.9,
+   "avg_score": 3.58
   },
   "list": {
    "n": 60,
-   "views": 2617,
-   "score": 151.79999999999987,
-   "avg_views": 43.6,
-   "adj_views": 47.5,
+   "views": 2578,
+   "score": 151.80999999999983,
+   "avg_views": 43.0,
+   "adj_views": 46.4,
    "avg_score": 2.61
   }
  },
@@ -41,141 +41,135 @@
   "salary / attendance / business sheets"
  ],
  "cluster_stats": {
-  "percentage & math formulas": {
-   "n": 10,
-   "views": 957,
-   "score": 43.46,
-   "avg_views": 95.7,
-   "adj_views": 87.2,
+  "other": {
+   "n": 39,
+   "views": 4038,
+   "score": 154.65999999999997,
+   "avg_views": 103.5,
+   "adj_views": 98.2,
    "avg_score": 3.83
   },
-  "other": {
-   "n": 34,
-   "views": 3691,
-   "score": 131.65,
-   "avg_views": 108.6,
-   "adj_views": 102.5,
-   "avg_score": 3.74
+  "percentage & math formulas": {
+   "n": 10,
+   "views": 945,
+   "score": 40.580000000000005,
+   "avg_views": 94.5,
+   "adj_views": 84.6,
+   "avg_score": 3.66
   },
   "date & time formulas": {
    "n": 18,
-   "views": 1926,
-   "score": 71.39000000000001,
-   "avg_views": 107.0,
-   "adj_views": 97.6,
-   "avg_score": 3.73
+   "views": 1464,
+   "score": 68.14000000000001,
+   "avg_views": 81.3,
+   "adj_views": 78.6,
+   "avg_score": 3.6
   },
   "data tools (dropdown, duplicates, filter, sort)": {
    "n": 4,
-   "views": 522,
-   "score": 18.0,
-   "avg_views": 130.5,
-   "adj_views": 94.5,
-   "avg_score": 3.62
+   "views": 523,
+   "score": 17.740000000000002,
+   "avg_views": 130.8,
+   "adj_views": 91.8,
+   "avg_score": 3.59
   },
   "IF / logic formulas": {
    "n": 3,
-   "views": 423,
-   "score": 13.489999999999998,
-   "avg_views": 141.0,
-   "adj_views": 94.1,
-   "avg_score": 3.54
+   "views": 415,
+   "score": 13.15,
+   "avg_views": 138.3,
+   "adj_views": 90.3,
+   "avg_score": 3.5
   },
   "salary / attendance / business sheets": {
-   "n": 9,
-   "views": 1434,
-   "score": 34.32,
-   "avg_views": 159.3,
-   "adj_views": 120.4,
-   "avg_score": 3.52
+   "n": 10,
+   "views": 1455,
+   "score": 36.85999999999999,
+   "avg_views": 145.5,
+   "adj_views": 113.0,
+   "avg_score": 3.46
   },
   "charts & visuals": {
    "n": 1,
    "views": 3,
    "score": 2.09,
    "avg_views": 3.0,
-   "adj_views": 68.3,
-   "avg_score": 3.06
+   "adj_views": 64.6,
+   "avg_score": 3.05
   },
   "lookup formulas": {
    "n": 4,
-   "views": 170,
-   "score": 10.39,
-   "avg_views": 42.5,
-   "adj_views": 65.2,
-   "avg_score": 2.99
+   "views": 164,
+   "score": 8.89,
+   "avg_views": 41.0,
+   "adj_views": 61.9,
+   "avg_score": 2.86
   },
   "shortcut lists": {
    "n": 47,
-   "views": 1614,
-   "score": 112.80000000000003,
-   "avg_views": 34.3,
-   "adj_views": 40.5,
-   "avg_score": 2.51
+   "views": 1581,
+   "score": 113.58000000000003,
+   "avg_views": 33.6,
+   "adj_views": 39.3,
+   "avg_score": 2.53
   },
   "courses / lectures": {
    "n": 11,
-   "views": 49,
-   "score": 11.27,
-   "avg_views": 4.5,
-   "adj_views": 34.8,
-   "avg_score": 1.93
+   "views": 44,
+   "score": 10.780000000000001,
+   "avg_views": 4.0,
+   "adj_views": 32.8,
+   "avg_score": 1.9
   }
  },
  "playlist_stats": {
   "Computer Tips & Tricks": {
-   "n": 21,
-   "views": 3168,
-   "score": 94.4,
-   "avg_views": 150.9,
-   "adj_views": 130.3,
+   "n": 25,
+   "views": 3440,
+   "score": 111.01,
+   "avg_views": 137.6,
+   "adj_views": 121.8,
    "avg_score": 4.13
   },
   "PowerPoint": {
    "n": 3,
-   "views": 310,
-   "score": 15.51,
-   "avg_views": 103.3,
-   "adj_views": 83.8,
-   "avg_score": 3.73
+   "views": 342,
+   "score": 15.42,
+   "avg_views": 114.0,
+   "adj_views": 83.7,
+   "avg_score": 3.71
   },
   "Office": {
    "n": 8,
-   "views": 535,
-   "score": 33.14,
-   "avg_views": 66.9,
-   "adj_views": 71.7,
-   "avg_score": 3.66
+   "views": 537,
+   "score": 32.849999999999994,
+   "avg_views": 67.1,
+   "adj_views": 69.7,
+   "avg_score": 3.64
   },
   "Word": {
-   "n": 11,
-   "views": 445,
-   "score": 28.980000000000004,
-   "avg_views": 40.5,
-   "adj_views": 55.6,
-   "avg_score": 2.87
+   "n": 12,
+   "views": 480,
+   "score": 34.239999999999995,
+   "avg_views": 40.0,
+   "adj_views": 52.9,
+   "avg_score": 2.98
   },
   "Excel": {
-   "n": 98,
-   "views": 6331,
-   "score": 276.83000000000027,
-   "avg_views": 64.6,
-   "adj_views": 65.5,
-   "avg_score": 2.85
+   "n": 99,
+   "views": 5833,
+   "score": 272.9500000000002,
+   "avg_views": 58.9,
+   "adj_views": 59.9,
+   "avg_score": 2.79
   }
  },
  "make_more_like": [
   {
-   "id": "BNckaMTyY18",
-   "title": "Convert Hours to Minutes & Seconds in Excel ⏱️ Easy Excel Formula",
-   "views": 735,
-   "retention": 68.52
-  },
-  {
    "id": "LT-cCIIAC-c",
    "title": "Convert Minutes to Hours in Excel ⏱️ Easy Time Formula #shorts",
-   "views": 176,
-   "retention": 52.89
+   "views": 177,
+   "retention": 53.72
   },
   {
    "id": "RroTPr0TOz4",
@@ -184,33 +178,39 @@
    "retention": 46.26
   },
   {
-   "id": "O7SBhctjZA4",
-   "title": "Count Present Days in Excel ✅ Attendance Sheet COUNTIF Formula #shorts",
-   "views": 289,
-   "retention": 56.0
-  },
-  {
-   "id": "0W9PPgH0Fyk",
-   "title": "Calculate Discount Price in Excel 🏷️ Easy Percentage Formula #shorts",
-   "views": 276,
-   "retention": 89.83
-  },
-  {
    "id": "H7_A-UocWjo",
    "title": "USB Device Not Recognized? Try These 5 Fixes 🔌 #shorts",
-   "views": 284,
-   "retention": 93.33
+   "views": 294,
+   "retention": 94.01
   },
   {
    "id": "UOcVelazhUA",
    "title": "Printer Not Printing? Try These 5 Fixes 🖨️ #shorts",
-   "views": 323,
+   "views": 331,
    "retention": 96.52
+  },
+  {
+   "id": "O7SBhctjZA4",
+   "title": "Count Present Days in Excel ✅ Attendance Sheet COUNTIF Formula #shorts",
+   "views": 294,
+   "retention": 55.71
+  },
+  {
+   "id": "VhMzeusJe-s",
+   "title": "Laptop Camera Not Working? Try These 5 Fixes 📷 #shorts",
+   "views": 120,
+   "retention": 127.07
+  },
+  {
+   "id": "2yOTK-EOuqE",
+   "title": "Bluetooth Not Working on Windows? Try These 5 Fixes 🎧 #shorts",
+   "views": 160,
+   "retention": 100.13
   },
   {
    "id": "kqweRHSgEiA",
    "title": "Calculate Percentage Increase in Excel 📈 Easy % Change Formula #shorts",
-   "views": 151,
+   "views": 152,
    "retention": 93.4
   }
  ],
