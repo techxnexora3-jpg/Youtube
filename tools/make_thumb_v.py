@@ -25,18 +25,18 @@ def big(y, s, font, col):
     img.alpha_composite(sh.filter(ImageFilter.GaussianBlur(10)))
     ImageDraw.Draw(img).text((ctr(s, font), y), s, font=font, fill=col + (255,), stroke_width=12, stroke_fill=(10, 10, 20, 255))
 d = ImageDraw.Draw(img)
-# brand pill
+# brand pill — kept inside the safe area: YouTube's Shorts grid crops ~150 px off the top and bottom (owner 2026-12-24)
 bf = f(58); bw = d.textlength("EXCELNOVA", font=bf); x0 = (W - bw) / 2
-d.rounded_rectangle([x0 - 36, 110, x0 + bw + 36, 210], 50, fill=(12, 14, 26, 230), outline=(33, 214, 120), width=5)
-d.text((x0, 125), "EXCEL", font=bf, fill=(255, 255, 255)); d.text((x0 + d.textlength("EXCEL", font=bf), 125), "NOVA", font=bf, fill=(33, 214, 120))
+d.rounded_rectangle([x0 - 36, 200, x0 + bw + 36, 300], 50, fill=(12, 14, 26, 230), outline=(33, 214, 120), width=5)
+d.text((x0, 215), "EXCEL", font=bf, fill=(255, 255, 255)); d.text((x0 + d.textlength("EXCEL", font=bf), 215), "NOVA", font=bf, fill=(33, 214, 120))
 # huge hook title (white + yellow), auto-fit
 fs = 230
 while max(d.textlength(T["line1"], font=f(fs)), d.textlength(T["line2"], font=f(fs))) > 990: fs -= 5
-big(330, T["line1"], f(fs), (255, 255, 255))
-big(330 + fs + 30, T["line2"], f(fs), (255, 221, 0))
+big(400, T["line1"], f(fs), (255, 255, 255))
+big(400 + fs + 30, T["line2"], f(fs), (255, 221, 0))
 d = ImageDraw.Draw(img)
 # badge
-by = 330 + 2 * fs + 110; bfnt = f(76); tw = d.textlength(T["badge"], font=bfnt)
+by = 400 + 2 * fs + 100; bfnt = f(76); tw = d.textlength(T["badge"], font=bfnt)
 d.rounded_rectangle([(W - tw) / 2 - 46, by + 10, (W + tw) / 2 + 46, by + 140], 34, fill=(0, 0, 0, 160))
 d.rounded_rectangle([(W - tw) / 2 - 46, by, (W + tw) / 2 + 46, by + 130], 34, fill=(230, 20, 40))
 d.text(((W - tw) / 2, by + 22), T["badge"], font=bfnt, fill=(255, 255, 255))
@@ -61,7 +61,7 @@ ky = by + 250
 for i, combo in enumerate(T["v_keys"]): row(ky + i * 270, combo)
 # bottom call-out
 py = ky + len(T["v_keys"]) * 270 + 50; pf = f(74); lab = "WATCH TILL END"; pw = d.textlength(lab, font=pf)
-if py + 140 < H - 40:
+if py + 140 < H - 180:  # YouTube cards crop ~150 px top & bottom (owner 2026-12-24)
     d.rounded_rectangle([(W - pw) / 2 - 60, py, (W + pw) / 2 + 60, py + 136], 68, fill=(255, 221, 0))
     d.text(((W - pw) / 2, py + 24), lab, font=pf, fill=(15, 15, 20))
 img.convert("RGB").save(C["thumb_v_out"], quality=92)

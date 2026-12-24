@@ -118,18 +118,18 @@ def make_thumb():
         img.alpha_composite(sh.filter(ImageFilter.GaussianBlur(10)))
         ImageDraw.Draw(img).text((cx, y), s, font=font, fill=col + (255,), stroke_width=12, stroke_fill=(10, 10, 20, 255))
     bf = F(X, 58); bw = d.textlength("EXCELNOVA", font=bf); x0 = (W - bw) / 2
-    d.rounded_rectangle([x0 - 36, 90, x0 + bw + 36, 190], 50, fill=(12, 14, 26, 230), outline=GREEN, width=5)
-    d.text((x0, 105), "EXCEL", font=bf, fill=(255, 255, 255)); d.text((x0 + d.textlength("EXCEL", font=bf), 105), "NOVA", font=bf, fill=GREEN)
+    d.rounded_rectangle([x0 - 36, 200, x0 + bw + 36, 300], 50, fill=(12, 14, 26, 230), outline=GREEN, width=5)
+    d.text((x0, 215), "EXCEL", font=bf, fill=(255, 255, 255)); d.text((x0 + d.textlength("EXCEL", font=bf), 215), "NOVA", font=bf, fill=GREEN)
     fs = 190
     while max(d.textlength(T["line1"], font=F(X, fs)), d.textlength(T["line2"], font=F(X, fs))) > 990: fs -= 5
-    big(250, T["line1"], F(X, fs), (255, 255, 255)); big(250 + fs + 20, T["line2"], F(X, fs), YEL)
+    big(340, T["line1"], F(X, fs), (255, 255, 255)); big(340 + fs + 20, T["line2"], F(X, fs), YEL)
     d = ImageDraw.Draw(img)
-    by = 250 + 2 * fs + 70; bfnt = F(X, 70); tw = d.textlength(T["badge"], font=bfnt)
+    by = 340 + 2 * fs + 70; bfnt = F(X, 70); tw = d.textlength(T["badge"], font=bfnt)
     d.rounded_rectangle([(W - tw) / 2 - 46, by + 10, (W + tw) / 2 + 46, by + 130], 34, fill=(0, 0, 0, 160))
     d.rounded_rectangle([(W - tw) / 2 - 46, by, (W + tw) / 2 + 46, by + 120], 34, fill=(230, 20, 40))
     d.text(((W - tw) / 2, by + 20), T["badge"], font=bfnt, fill=(255, 255, 255))
     g = grid(filled=len(ROWS), fmt=True)
-    gy0 = by + 170; maxh = H - 200 - gy0; sc = min(1000 / GW, maxh / GH)
+    gy0 = by + 170; maxh = H - 330 - gy0; sc = min(1000 / GW, maxh / GH)  # safe area: YouTube cards crop ~150 px top & bottom
     g = g.resize((int(GW * sc), int(GH * sc)), Image.LANCZOS)
     sh = Image.new("RGBA", img.size, (0, 0, 0, 0)); ImageDraw.Draw(sh).rounded_rectangle([(W - g.width) / 2 + 12, gy0 + 16, (W + g.width) / 2 + 12, gy0 + g.height + 16], 22, fill=(0, 0, 0, 170))
     img.alpha_composite(sh.filter(ImageFilter.GaussianBlur(12))); img.alpha_composite(g, ((W - g.width) // 2, gy0))
