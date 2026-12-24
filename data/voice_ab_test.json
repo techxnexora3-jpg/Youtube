@@ -88,6 +88,48 @@
    "slug": "fix-apps-not-opening",
    "playlist": "Computer Tips & Tricks",
    "voice": "owner"
+  },
+  {
+   "date": "2026-12-24",
+   "id": "vwofepN5W7o",
+   "slug": "fix-start-menu-not-working",
+   "playlist": "Computer Tips & Tricks",
+   "voice": "owner"
+  },
+  {
+   "date": "2026-12-24",
+   "id": "Wzg9YZGtV-Q",
+   "slug": "powerpoint-save-as-video",
+   "playlist": "PowerPoint",
+   "voice": "kokoro"
+  },
+  {
+   "date": "2026-12-24",
+   "id": "Z2a2rxtFc9k",
+   "slug": "fix-headphones-not-working",
+   "playlist": "Computer Tips & Tricks",
+   "voice": "owner"
+  },
+  {
+   "date": "2026-12-24",
+   "id": "GW-ZRSmh31Q",
+   "slug": "word-add-page-numbers",
+   "playlist": "Word",
+   "voice": "kokoro"
+  },
+  {
+   "date": "2026-12-24",
+   "id": "3uuz9Oj6mjQ",
+   "slug": "fix-keyboard-typing-wrong-characters",
+   "playlist": "Computer Tips & Tricks",
+   "voice": "owner"
+  },
+  {
+   "date": "2026-12-24",
+   "id": "SPv7b9jnW9c",
+   "slug": "fix-wifi-not-showing",
+   "playlist": "Computer Tips & Tricks",
+   "voice": "kokoro"
   }
  ],
  "note_music": "2026-12-24 onward: background music changed to the lo-fi bed (tools/music.py, rule 35) for BOTH voices, so owner-vs-Kokoro stays fair within each day; when judging, compare within the same days."

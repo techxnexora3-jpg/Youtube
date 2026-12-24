@@ -1,6 +1,7 @@
 {
  "date": "2026-12-24",
- "pending": [
+ "pending": [],
+ "done": [
   {
    "slug": "fix-start-menu-not-working",
    "title": "Start Menu Not Working on Windows 11? Try These 5 Fixes 🪟 #shorts",
@@ -16,7 +17,9 @@
     "excelnova"
    ],
    "voice": "owner",
-   "status": "pending upload"
+   "status": "published",
+   "id": "vwofepN5W7o",
+   "via": "zapier"
   },
   {
    "slug": "powerpoint-save-as-video",
@@ -33,7 +36,9 @@
     "excelnova"
    ],
    "voice": "kokoro",
-   "status": "pending upload"
+   "status": "published",
+   "id": "Wzg9YZGtV-Q",
+   "via": "zapier"
   },
   {
    "slug": "fix-headphones-not-working",
@@ -50,7 +55,9 @@
     "excelnova"
    ],
    "voice": "owner",
-   "status": "pending upload"
+   "status": "published",
+   "id": "Z2a2rxtFc9k",
+   "via": "zapier"
   },
   {
    "slug": "word-add-page-numbers",
@@ -67,7 +74,9 @@
     "excelnova"
    ],
    "voice": "kokoro",
-   "status": "pending upload"
+   "status": "published",
+   "id": "GW-ZRSmh31Q",
+   "via": "zapier"
   },
   {
    "slug": "fix-keyboard-typing-wrong-characters",
@@ -84,7 +93,9 @@
     "excelnova"
    ],
    "voice": "owner",
-   "status": "pending upload"
+   "status": "published",
+   "id": "3uuz9Oj6mjQ",
+   "via": "zapier"
   },
   {
    "slug": "fix-wifi-not-showing",
@@ -101,8 +112,9 @@
     "excelnova"
    ],
    "voice": "kokoro",
-   "status": "pending upload"
+   "status": "published",
+   "id": "SPv7b9jnW9c",
+   "via": "buffer"
   }
- ],
- "done": []
+ ]
 }
