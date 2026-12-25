@@ -1,6 +1,7 @@
 {
  "date": "2026-12-25",
- "pending": [
+ "pending": [],
+ "done": [
   {
    "slug": "fix-c-drive-full",
    "title": "C Drive Full on Windows? Try These 5 Fixes 💾 #shorts",
@@ -17,7 +18,9 @@
     "excelnova"
    ],
    "voice": "kokoro",
-   "status": "pending upload"
+   "status": "published",
+   "id": "ApdYlhK4szk",
+   "via": "zapier"
   },
   {
    "slug": "fix-file-explorer-not-responding",
@@ -34,7 +37,9 @@
     "excelnova"
    ],
    "voice": "owner",
-   "status": "pending upload"
+   "status": "published",
+   "id": "BV_2j5hpZzM",
+   "via": "zapier"
   },
   {
    "slug": "google-sheets-net-salary",
@@ -52,7 +57,9 @@
     "excelnova"
    ],
    "voice": "kokoro",
-   "status": "pending upload"
+   "status": "published",
+   "id": "EHjOTvZIp6E",
+   "via": "zapier"
   },
   {
    "slug": "fix-laptop-not-turning-on",
@@ -69,7 +76,9 @@
     "excelnova"
    ],
    "voice": "owner",
-   "status": "pending upload"
+   "status": "published",
+   "id": "JemYd0u1YE0",
+   "via": "zapier"
   },
   {
    "slug": "powerpoint-background-music",
@@ -86,7 +95,9 @@
     "excelnova"
    ],
    "voice": "kokoro",
-   "status": "pending upload"
+   "status": "published",
+   "id": "TZaP9XBwaec",
+   "via": "zapier"
   },
   {
    "slug": "fix-pc-wont-sleep",
@@ -104,8 +115,9 @@
     "excelnova"
    ],
    "voice": "owner",
-   "status": "pending upload"
+   "status": "published",
+   "id": "ehBOvWbK94w",
+   "via": "buffer"
   }
- ],
- "done": []
+ ]
 }

@@ -130,6 +130,48 @@
    "slug": "fix-wifi-not-showing",
    "playlist": "Computer Tips & Tricks",
    "voice": "kokoro"
+  },
+  {
+   "date": "2026-12-25",
+   "id": "ApdYlhK4szk",
+   "slug": "fix-c-drive-full",
+   "playlist": "Computer Tips & Tricks",
+   "voice": "kokoro"
+  },
+  {
+   "date": "2026-12-25",
+   "id": "BV_2j5hpZzM",
+   "slug": "fix-file-explorer-not-responding",
+   "playlist": "Computer Tips & Tricks",
+   "voice": "owner"
+  },
+  {
+   "date": "2026-12-25",
+   "id": "EHjOTvZIp6E",
+   "slug": "google-sheets-net-salary",
+   "playlist": "Office",
+   "voice": "kokoro"
+  },
+  {
+   "date": "2026-12-25",
+   "id": "JemYd0u1YE0",
+   "slug": "fix-laptop-not-turning-on",
+   "playlist": "Computer Tips & Tricks",
+   "voice": "owner"
+  },
+  {
+   "date": "2026-12-25",
+   "id": "TZaP9XBwaec",
+   "slug": "powerpoint-background-music",
+   "playlist": "PowerPoint",
+   "voice": "kokoro"
+  },
+  {
+   "date": "2026-12-25",
+   "id": "ehBOvWbK94w",
+   "slug": "fix-pc-wont-sleep",
+   "playlist": "Computer Tips & Tricks",
+   "voice": "owner"
   }
  ],
  "note_music": "2026-12-24 onward: background music changed to the lo-fi bed (tools/music.py, rule 35) for BOTH voices, so owner-vs-Kokoro stays fair within each day; when judging, compare within the same days."

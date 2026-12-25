@@ -188,12 +188,12 @@ Add a video: YouTube API `POST playlistItems?part=snippet` with `{"snippet":{"pl
 | 2026-12-24 | Add Page Numbers in Word 🔢 Skip the First Page (Easy) #shorts | ✅ Public 2026-12-24 — https://youtube.com/shorts/GW-ZRSmh31Q (in playlist, vertical thumbnail verified; Kokoro) | Word | — |
 | 2026-12-24 | Keyboard Typing Wrong Characters? Try These 5 Fixes ⌨️ #shorts | ✅ Public 2026-12-24 — https://youtube.com/shorts/3uuz9Oj6mjQ (in playlist, vertical thumbnail verified; owner voice) | Computer Tips & Tricks | — |
 | 2026-12-24 | Wi-Fi Option Not Showing on Windows? Try These 5 Fixes 📡 #shorts | ✅ Public 2026-12-24 via Buffer — https://youtube.com/shorts/SPv7b9jnW9c (in playlist, vertical thumbnail verified; Kokoro) | Computer Tips & Tricks | — |
-| 2026-12-25 | C Drive Full on Windows? Try These 5 Fixes 💾 #shorts | ⏳ pending upload (retry ~14:52 Riyadh) — Kokoro | Computer Tips & Tricks | — |
-| 2026-12-25 | File Explorer Not Responding? Try These 5 Fixes 📁 #shorts | ⏳ pending upload (retry ~14:52 Riyadh) — owner voice | Computer Tips & Tricks | — |
-| 2026-12-25 | Net Salary in Google Sheets 💰 Easy Payroll Formula #shorts | ⏳ pending upload (retry ~14:52 Riyadh) — Kokoro | Office | — |
-| 2026-12-25 | Laptop Not Turning On? Try These 5 Fixes 🔋 #shorts | ⏳ pending upload (retry ~14:52 Riyadh) — owner voice | Computer Tips & Tricks | — |
-| 2026-12-25 | Add Background Music to PowerPoint 🎵 Play Across All Slides #shorts | ⏳ pending upload (retry ~14:52 Riyadh) — Kokoro | PowerPoint | — |
-| 2026-12-25 | PC Won't Go to Sleep? Try These 5 Fixes 😴 #shorts | ⏳ pending upload (retry ~14:52 Riyadh) — owner voice | Computer Tips & Tricks | — |
+| 2026-12-25 | C Drive Full on Windows? Try These 5 Fixes 💾 #shorts | ✅ Public 2026-12-25 — https://youtube.com/shorts/ApdYlhK4szk (in playlist, vertical thumbnail verified; Kokoro) | Computer Tips & Tricks | — |
+| 2026-12-25 | File Explorer Not Responding? Try These 5 Fixes 📁 #shorts | ✅ Public 2026-12-25 — https://youtube.com/shorts/BV_2j5hpZzM (in playlist, vertical thumbnail verified; owner voice) | Computer Tips & Tricks | — |
+| 2026-12-25 | Net Salary in Google Sheets 💰 Easy Payroll Formula #shorts | ✅ Public 2026-12-25 — https://youtube.com/shorts/EHjOTvZIp6E (in playlist, vertical thumbnail verified; Kokoro) | Office | — |
+| 2026-12-25 | Laptop Not Turning On? Try These 5 Fixes 🔋 #shorts | ✅ Public 2026-12-25 — https://youtube.com/shorts/JemYd0u1YE0 (in playlist, vertical thumbnail verified; owner voice) | Computer Tips & Tricks | — |
+| 2026-12-25 | Add Background Music to PowerPoint 🎵 Play Across All Slides #shorts | ✅ Public 2026-12-25 — https://youtube.com/shorts/TZaP9XBwaec (in playlist, vertical thumbnail verified; Kokoro) | PowerPoint | — |
+| 2026-12-25 | PC Won't Go to Sleep? Try These 5 Fixes 😴 #shorts | ✅ Public 2026-12-25 via Buffer — https://youtube.com/shorts/ehBOvWbK94w (in playlist, vertical thumbnail verified; owner voice) | Computer Tips & Tricks | — |
 
 ## Tools
 See `tools/README.md` — config-driven voice, video and thumbnail generators.
