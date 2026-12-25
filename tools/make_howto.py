@@ -26,7 +26,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 WMP = os.path.join(ROOT, "brand", "logo", "excelnova_logo_watermark.png")  # owner logo 2026-12-20 (was brand/neon/excelnova_corner_watermark.png)
 WM = None
 if os.path.exists(WMP):
-    WM = Image.open(WMP).convert("RGBA"); WM = WM.resize((280, round(280 * WM.size[1] / WM.size[0])), Image.LANCZOS)
+    WM = Image.open(WMP).convert("RGBA"); WM = WM.resize((240, round(240 * WM.size[1] / WM.size[0])), Image.LANCZOS)
 
 S = C["sheet"]; COLS = S["cols"]; ROWS = S["rows"]; RC = S["result_col"]; RES = S["results"]
 RESF = S.get("results_fmt", RES); CMAP = {k: tuple(v) for k, v in S.get("color_map", {}).items()}
@@ -159,10 +159,10 @@ arr[..., 0] = 8 + 12 * g_; arr[..., 1] = 14 + 14 * g_; arr[..., 2] = 26 + 26 * g
 BG = Image.fromarray(arr.astype(np.uint8)).convert("RGBA"); bd = ImageDraw.Draw(BG)
 for x in range(0, W, 90): bd.line([(x, 0), (x, H)], fill=(22, 34, 52), width=1)
 for y in range(0, H, 90): bd.line([(0, y), (W, y)], fill=(22, 34, 52), width=1)
-if WM is not None: BG.alpha_composite(WM, (22, 22))
+if WM is not None: BG.alpha_composite(WM, (30, 165))  # rule 37: inside the card safe area (cards crop ~150 px top/bottom)
 THUMB_RGBA = THUMB.convert("RGBA")
 STEPS = C["steps"]; CELL = S["cell"]
-GX = (W - GW) // 2; GY = 600
+GX = (W - GW) // 2; GY = 660
 
 def glow(img, y, s, font_size, color, alpha):
     layer = Image.new("RGBA", img.size, (0, 0, 0, 0)); ld = ImageDraw.Draw(layer)
@@ -202,7 +202,7 @@ for n in range(N):
         pill = f"STEP {i + 1}"; pf = F(X, 40); pw = d.textlength(pill, font=pf)
         d.rounded_rectangle([(W - pw) / 2 - 30, 200, (W + pw) / 2 + 30, 262], 31, fill=A2 if i < 4 else YEL)
         d.text(((W - pw) / 2, 208), pill, font=pf, fill=(15, 15, 20))
-        glow(img, 290, st["cap"], 84, WHITE, a); d = ImageDraw.Draw(img)
+        glow(img, 415, st["cap"], 84, WHITE, a); d = ImageDraw.Draw(img)
         # formula bar
         ftxt = st.get("formula", "")
         if st.get("type"):
@@ -210,7 +210,7 @@ for n in range(N):
             shown = ftxt[:k]; caret = (n // 8) % 2 == 0 or k < len(ftxt)
         else:
             shown = ftxt; caret = False
-        fbar(d, 450, shown, st.get("cell", CELL), caret=caret)
+        fbar(d, 520, shown, st.get("cell", CELL), caret=caret)
         # grid
         filled = st.get("filled", 0); fc = None
         if filled == "all": filled = len(ROWS)
@@ -227,11 +227,11 @@ for n in range(N):
             sf_ = fit(d, sub, B, 54, 1000); sw = d.textlength(sub, font=sf_)
             col = tuple(int(15 + (c - 15) * b) for c in YEL)
             d.text(((W - sw) / 2, GY + GH + 50), sub, font=sf_, fill=col)
-        hook_bar(img, 1515)  # YouTube picks the Shorts-shelf cover from the MIDDLE of the video -> every frame carries the hook
+        hook_bar(img, GY + GH + 190)  # YouTube picks the Shorts-shelf cover from the MIDDLE of the video -> every frame carries the hook
         d = ImageDraw.Draw(img)
         for k in range(5):
             x0 = W / 2 - 2 * 60 + k * 60
-            d.ellipse([x0 - 12, 1790 - 12, x0 + 12, 1790 + 12], fill=GREEN if k <= i else (40, 55, 80))
+            d.ellipse([x0 - 12, GY + GH + 150 - 12, x0 + 12, GY + GH + 150 + 12], fill=GREEN if k <= i else (40, 55, 80))
     else:
         lt = t - STARTS[6]; img = BG.copy(); a = ease(lt / 0.5)
         glow(img, 560, C["outro"][0], 104, WHITE, a); glow(img, 690, C["outro"][1], 96, GREEN, a)

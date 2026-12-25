@@ -105,7 +105,7 @@ for n in range(N):
         d.ellipse([px - r, yy - r, px + r, yy + r], fill=CYAN + (90,))
     # top brand bar
     if WM is not None:
-        img.alpha_composite(WM, (22, 22)); d = ImageDraw.Draw(img)
+        img.alpha_composite(WM, (30, 165)); d = ImageDraw.Draw(img)  # rule 37: inside the card safe area (cards crop ~150 px top/bottom)
     else:
         d.text((60, 70), "EXCEL", font=F(X, 46), fill=WHITE)
         d.text((60 + d.textlength("EXCEL", font=F(X, 46)), 70), "NOVA", font=F(X, 46), fill=(33, 214, 120))
@@ -141,12 +141,12 @@ for n in range(N):
             _T = C["thumb"]; _fs = 96
             while max(d.textlength(_T["line1"], font=F(X, _fs)), d.textlength(_T["line2"], font=F(X, _fs))) > 1000 and _fs > 40: _fs -= 4
             for _k, (_s, _c) in enumerate(((_T["line1"], (255, 255, 255)), (_T["line2"], (255, 221, 0)))):
-                d.text(((W - d.textlength(_s, font=F(X, _fs))) / 2, 1640 + _k * (_fs + 12)), _s, font=F(X, _fs), fill=_c, stroke_width=9, stroke_fill=(10, 10, 20))
+                d.text(((W - d.textlength(_s, font=F(X, _fs))) / 2, 1460 + _k * (_fs + 12)), _s, font=F(X, _fs), fill=_c, stroke_width=9, stroke_fill=(10, 10, 20))
         # progress dots
         for k in range(5):
             x0 = W / 2 - 2 * 60 + k * 60
             col = CYAN if k <= i else (40, 50, 85)
-            d.ellipse([x0 - 12, 1560 - 12, x0 + 12, 1560 + 12], fill=col)
+            d.ellipse([x0 - 12, 1400 - 12, x0 + 12, 1400 + 12], fill=col)
     else:
         lt = t - STARTS[6]
         a = ease(lt / 0.5)
