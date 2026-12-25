@@ -1,0 +1,167 @@
+{
+ "kind": "howto",
+ "slug": "google-sheets-net-salary",
+ "pl": [
+  "Microsoft Office tutorials",
+  "PLcC74oyr1w_I"
+ ],
+ "title": "Net Salary in Google Sheets 💰 Easy Payroll Formula #shorts",
+ "accent": [
+  0,
+  170,
+  90
+ ],
+ "accent2": [
+  255,
+  200,
+  0
+ ],
+ "sheet": {
+  "cols": [
+   {
+    "h": "Name",
+    "w": 150
+   },
+   {
+    "h": "Basic",
+    "w": 170
+   },
+   {
+    "h": "Allowance",
+    "w": 200
+   },
+   {
+    "h": "Deduction",
+    "w": 200
+   },
+   {
+    "h": "Net Salary",
+    "w": 200
+   }
+  ],
+  "rows": [
+   [
+    "Ali",
+    "30,000",
+    "5,000",
+    "2,000",
+    ""
+   ],
+   [
+    "Sara",
+    "28,000",
+    "4,000",
+    "1,500",
+    ""
+   ],
+   [
+    "Usman",
+    "35,000",
+    "6,000",
+    "3,000",
+    ""
+   ],
+   [
+    "Hina",
+    "25,000",
+    "3,000",
+    "1,000",
+    ""
+   ],
+   [
+    "Bilal",
+    "32,000",
+    "5,000",
+    "2,500",
+    ""
+   ]
+  ],
+  "result_col": 4,
+  "cell": "E2",
+  "formula": "=B2+C2-D2",
+  "results": [
+   "33,000",
+   "30,500",
+   "38,000",
+   "27,000",
+   "34,500"
+  ]
+ },
+ "steps": [
+  {
+   "cap": "The Problem",
+   "sub": "Net = Basic + Allowance − Deduction"
+  },
+  {
+   "cap": "Click E2 & Type",
+   "formula": "=B2+C2-D2",
+   "type": true,
+   "sel": 0,
+   "sub": "Add, then subtract"
+  },
+  {
+   "cap": "Press Enter",
+   "formula": "=B2+C2-D2",
+   "filled": 1,
+   "sel": 0,
+   "sub": "30,000 + 5,000 − 2,000 = 33,000"
+  },
+  {
+   "cap": "Drag Down",
+   "formula": "=B2+C2-D2",
+   "filled": "anim",
+   "sub": "Every employee at once"
+  },
+  {
+   "cap": "Payroll Ready!",
+   "formula": "=B2+C2-D2",
+   "filled": "all",
+   "sub": "Works the same in Excel"
+  }
+ ],
+ "lines": [
+  "How to calculate net salary in Google Sheets!",
+  "Net salary is basic, plus allowance, minus deduction.",
+  "In E2 type: equals B2, plus C2, minus D2.",
+  "Press Enter. Ali gets thirty three thousand!",
+  "Drag it down for every employee.",
+  "Done! Your payroll sheet is ready.",
+  "Save this, and subscribe to Excel Nova for daily Excel tricks!"
+ ],
+ "thumb": {
+  "line1": "NET SALARY",
+  "line2": "IN SHEETS",
+  "badge": "GOOGLE SHEETS"
+ },
+ "desc": [
+  "Calculate net salary in Google Sheets with one easy formula — basic salary plus allowance minus deduction, for a simple payroll sheet.",
+  "Works the same way in Microsoft Excel.",
+  "",
+  "1️⃣ Basic in B, Allowance in C, Deduction in D",
+  "2️⃣ In E2 type: =B2+C2-D2",
+  "3️⃣ Press Enter (30,000 + 5,000 − 2,000 = 33,000)",
+  "4️⃣ Drag the fill handle down to E6",
+  "5️⃣ Net salary for every employee — your payroll sheet is ready"
+ ],
+ "hashtags": "#shorts #googlesheets #salary #payroll #spreadsheet #officetips #excelnova",
+ "tags": [
+  "net salary formula",
+  "salary sheet google sheets",
+  "payroll google sheets",
+  "google sheets formula",
+  "salary calculation",
+  "excel salary sheet",
+  "excelnova"
+ ],
+ "voice": "kokoro",
+ "outro": [
+  "Save this",
+  "for later!"
+ ],
+ "work_dir": ".",
+ "vo_dir": "./vo",
+ "out": "google-sheets-net-salary.mp4",
+ "thumb_v_out": "google-sheets-net-salary_thumbnail.jpg",
+ "description": "Calculate net salary in Google Sheets with one easy formula — basic salary plus allowance minus deduction, for a simple payroll sheet.\nWorks the same way in Microsoft Excel.\n\n1️⃣ Basic in B, Allowance in C, Deduction in D\n2️⃣ In E2 type: =B2+C2-D2\n3️⃣ Press Enter (30,000 + 5,000 − 2,000 = 33,000)\n4️⃣ Drag the fill handle down to E6\n5️⃣ Net salary for every employee — your payroll sheet is ready\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Microsoft Office tutorials: https://www.youtube.com/playlist?list=PLcC74oyr1w_I\n\n#shorts #googlesheets #salary #payroll #spreadsheet #officetips #excelnova",
+ "playlist": "PLcC74oyr1w_I"
+}
