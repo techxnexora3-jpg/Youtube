@@ -1,0 +1,98 @@
+{
+ "kind": "list",
+ "slug": "fix-laptop-not-turning-on",
+ "pl": [
+  "Computer Tips & Tricks",
+  "PLLixvGopgLnE"
+ ],
+ "title": "Laptop Not Turning On? Try These 5 Fixes 🔋 #shorts",
+ "accent": [
+  255,
+  90,
+  90
+ ],
+ "accent2": [
+  255,
+  80,
+  80
+ ],
+ "thumb_first": true,
+ "intro": [
+  "LAPTOP",
+  "NOT TURNING ON?",
+  "5 fixes"
+ ],
+ "tips": [
+  [
+   "Charger",
+   "Check the Charger",
+   "Light on? Try another socket"
+  ],
+  [
+   "30 sec",
+   "Hard Reset",
+   "Unplug, hold power 30 seconds"
+  ],
+  [
+   "Unplug",
+   "Remove USB Devices",
+   "And memory cards"
+  ],
+  [
+   "Win + Ctrl + Shift + B",
+   "Wake the Screen",
+   "Maybe only the display is off"
+  ],
+  [
+   "HDMI",
+   "Try an External Monitor",
+   "Test the laptop screen"
+  ]
+ ],
+ "lines": [
+  "Laptop not turning on? Try these five fixes!",
+  "One. Check the charger light, and try another socket.",
+  "Two. Unplug it, and hold the power button for thirty seconds.",
+  "Three. Remove all USB devices and memory cards.",
+  "Four. Press Windows, control, shift, B to wake the screen.",
+  "Five. Connect an external monitor to test the display.",
+  "Which fix worked for you? Comment below, and subscribe to Excel Nova!"
+ ],
+ "outro": [
+  "Which fix",
+  "worked for you?"
+ ],
+ "thumb": {
+  "line1": "LAPTOP",
+  "line2": "NOT TURNING ON?",
+  "badge": "5 FIXES",
+  "v_keys": [
+   "Hard Reset"
+  ]
+ },
+ "desc": [
+  "Laptop not turning on, or power light on but black screen? Try these 5 quick fixes before you take it to a repair shop.",
+  "",
+  "1️⃣ Check the charger light and cable, and try another wall socket",
+  "2️⃣ Hard reset: unplug the charger (remove the battery if it's removable), hold the power button for 30 seconds, plug in and turn on",
+  "3️⃣ Remove all USB devices, memory cards and docks, then try again",
+  "4️⃣ Fans running but screen black? Press Win + Ctrl + Shift + B to restart the graphics driver",
+  "5️⃣ Connect an external monitor or TV with HDMI — if it shows a picture, the laptop screen or its cable is the problem"
+ ],
+ "hashtags": "#shorts #laptop #laptopnotturningon #pcfix #laptoprepair #techtips #excelnova",
+ "tags": [
+  "laptop not turning on",
+  "laptop won't turn on",
+  "laptop power light on but no display",
+  "hard reset laptop",
+  "pc fix",
+  "excelnova"
+ ],
+ "voice": "owner",
+ "work_dir": ".",
+ "vo_dir": "./vo",
+ "out": "fix-laptop-not-turning-on.mp4",
+ "thumb_v_out": "fix-laptop-not-turning-on_thumbnail.jpg",
+ "description": "Laptop not turning on, or power light on but black screen? Try these 5 quick fixes before you take it to a repair shop.\n\n1️⃣ Check the charger light and cable, and try another wall socket\n2️⃣ Hard reset: unplug the charger (remove the battery if it's removable), hold the power button for 30 seconds, plug in and turn on\n3️⃣ Remove all USB devices, memory cards and docks, then try again\n4️⃣ Fans running but screen black? Press Win + Ctrl + Shift + B to restart the graphics driver\n5️⃣ Connect an external monitor or TV with HDMI — if it shows a picture, the laptop screen or its cable is the problem\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Computer Tips & Tricks: https://www.youtube.com/playlist?list=PLLixvGopgLnE\n\n#shorts #laptop #laptopnotturningon #pcfix #laptoprepair #techtips #excelnova",
+ "playlist": "PLLixvGopgLnE"
+}

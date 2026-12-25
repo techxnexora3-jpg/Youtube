@@ -1,12 +1,12 @@
 # Publish now — upload status
 
-Nothing waiting. All 6 Shorts for 2026-12-24 are published at ~14:43 Riyadh (5 via Zapier, the Wi-Fi Short via Buffer), each in its playlist with its vertical thumbnail verified. Do not upload them by hand.
+6 Shorts for 2026-12-25 are waiting. YouTube's daily upload limit blocked Zapier and Buffer at 06:20 Riyadh; an automatic retry runs at ~14:52 Riyadh (rule 30). Do not upload them by hand.
 
-| Video | Playlist | Voice (A/B test) | YouTube |
+| # | Video | Playlist | Voice (A/B test) |
 |---|---|---|---|
-| Start Menu Not Working on Windows 11? Try These 5 Fixes 🪟 #shorts | Computer Tips & Tricks | owner | https://youtube.com/shorts/vwofepN5W7o |
-| Save PowerPoint as Video 🎬 Convert PPT to MP4 in 5 Steps #shorts | PowerPoint | Kokoro | https://youtube.com/shorts/Wzg9YZGtV-Q |
-| Headphones Not Working on Windows? Try These 5 Fixes 🎧 #shorts | Computer Tips & Tricks | owner | https://youtube.com/shorts/Z2a2rxtFc9k |
-| Add Page Numbers in Word 🔢 Skip the First Page (Easy) #shorts | Word | Kokoro | https://youtube.com/shorts/GW-ZRSmh31Q |
-| Keyboard Typing Wrong Characters? Try These 5 Fixes ⌨️ #shorts | Computer Tips & Tricks | owner | https://youtube.com/shorts/3uuz9Oj6mjQ |
-| Wi-Fi Option Not Showing on Windows? Try These 5 Fixes 📡 #shorts | Computer Tips & Tricks | Kokoro | https://youtube.com/shorts/SPv7b9jnW9c |
+| 1 | C Drive Full on Windows? Try These 5 Fixes 💾 #shorts | Computer Tips & Tricks | Kokoro |
+| 2 | File Explorer Not Responding? Try These 5 Fixes 📁 #shorts | Computer Tips & Tricks | owner |
+| 3 | Net Salary in Google Sheets 💰 Easy Payroll Formula #shorts | Office | Kokoro |
+| 4 | Laptop Not Turning On? Try These 5 Fixes 🔋 #shorts | Computer Tips & Tricks | owner |
+| 5 | Add Background Music to PowerPoint 🎵 Play Across All Slides #shorts | PowerPoint | Kokoro |
+| 6 | PC Won't Go to Sleep? Try These 5 Fixes 😴 #shorts | Computer Tips & Tricks | owner |

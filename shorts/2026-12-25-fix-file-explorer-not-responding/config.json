@@ -1,0 +1,98 @@
+{
+ "kind": "list",
+ "slug": "fix-file-explorer-not-responding",
+ "pl": [
+  "Computer Tips & Tricks",
+  "PLLixvGopgLnE"
+ ],
+ "title": "File Explorer Not Responding? Try These 5 Fixes 📁 #shorts",
+ "accent": [
+  255,
+  200,
+  0
+ ],
+ "accent2": [
+  255,
+  80,
+  80
+ ],
+ "thumb_first": true,
+ "intro": [
+  "FILE EXPLORER",
+  "NOT RESPONDING?",
+  "5 fixes"
+ ],
+ "tips": [
+  [
+   "Task Manager",
+   "Restart Explorer",
+   "Windows Explorer → Restart"
+  ],
+  [
+   "Clear",
+   "Clear Explorer History",
+   "Folder Options → Clear"
+  ],
+  [
+   "This PC",
+   "Open to This PC",
+   "Folder Options → General"
+  ],
+  [
+   "Icons",
+   "Turn Off Thumbnails",
+   "Always show icons"
+  ],
+  [
+   "sfc /scannow",
+   "Repair System Files",
+   "Terminal (Admin)"
+  ]
+ ],
+ "lines": [
+  "File Explorer not responding? Try these five fixes!",
+  "One. In Task Manager, restart Windows Explorer.",
+  "Two. In folder options, clear File Explorer history.",
+  "Three. Set File Explorer to open This PC.",
+  "Four. Turn on always show icons, never thumbnails.",
+  "Five. Run S F C scan now as admin.",
+  "Which fix worked for you? Comment below, and subscribe to Excel Nova!"
+ ],
+ "outro": [
+  "Which fix",
+  "worked for you?"
+ ],
+ "thumb": {
+  "line1": "FILE EXPLORER",
+  "line2": "NOT RESPONDING?",
+  "badge": "5 FIXES",
+  "v_keys": [
+   "Restart Explorer"
+  ]
+ },
+ "desc": [
+  "File Explorer not responding, slow or crashing on Windows 11 or Windows 10? Try these 5 quick fixes.",
+  "",
+  "1️⃣ Ctrl + Shift + Esc → Task Manager → right-click Windows Explorer → Restart",
+  "2️⃣ File Explorer → ⋯ → Options → General → Privacy → Clear (File Explorer history)",
+  "3️⃣ Same window → \"Open File Explorer to:\" → This PC → Apply",
+  "4️⃣ Options → View → tick \"Always show icons, never thumbnails\" → Apply",
+  "5️⃣ Right-click Start → Terminal (Admin) → sfc /scannow → restart"
+ ],
+ "hashtags": "#shorts #fileexplorer #windows11 #pcfix #windowstips #techtips #excelnova",
+ "tags": [
+  "file explorer not responding",
+  "file explorer slow windows 11",
+  "file explorer keeps crashing",
+  "restart windows explorer",
+  "pc fix",
+  "excelnova"
+ ],
+ "voice": "owner",
+ "work_dir": ".",
+ "vo_dir": "./vo",
+ "out": "fix-file-explorer-not-responding.mp4",
+ "thumb_v_out": "fix-file-explorer-not-responding_thumbnail.jpg",
+ "description": "File Explorer not responding, slow or crashing on Windows 11 or Windows 10? Try these 5 quick fixes.\n\n1️⃣ Ctrl + Shift + Esc → Task Manager → right-click Windows Explorer → Restart\n2️⃣ File Explorer → ⋯ → Options → General → Privacy → Clear (File Explorer history)\n3️⃣ Same window → \"Open File Explorer to:\" → This PC → Apply\n4️⃣ Options → View → tick \"Always show icons, never thumbnails\" → Apply\n5️⃣ Right-click Start → Terminal (Admin) → sfc /scannow → restart\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Computer Tips & Tricks: https://www.youtube.com/playlist?list=PLLixvGopgLnE\n\n#shorts #fileexplorer #windows11 #pcfix #windowstips #techtips #excelnova",
+ "playlist": "PLLixvGopgLnE"
+}
