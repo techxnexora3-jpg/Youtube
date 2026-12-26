@@ -1,0 +1,159 @@
+{
+ "kind": "howto",
+ "slug": "excel-profit-percentage",
+ "pl": [
+  "Microsoft Excel tutorials",
+  "PLM9782FyPzxw"
+ ],
+ "title": "Calculate Profit Percentage in Excel 📈 Easy Profit % Formula #shorts",
+ "accent": [
+  0,
+  200,
+  120
+ ],
+ "accent2": [
+  255,
+  200,
+  0
+ ],
+ "sheet": {
+  "cols": [
+   {
+    "h": "Product",
+    "w": 210
+   },
+   {
+    "h": "Cost",
+    "w": 200
+   },
+   {
+    "h": "Price",
+    "w": 200
+   },
+   {
+    "h": "Profit %",
+    "w": 230
+   }
+  ],
+  "rows": [
+   [
+    "Shoes",
+    "400",
+    "500",
+    ""
+   ],
+   [
+    "Bag",
+    "250",
+    "300",
+    ""
+   ],
+   [
+    "Watch",
+    "600",
+    "690",
+    ""
+   ],
+   [
+    "Phone",
+    "1,000",
+    "1,300",
+    ""
+   ],
+   [
+    "Cap",
+    "80",
+    "100",
+    ""
+   ]
+  ],
+  "result_col": 3,
+  "cell": "D2",
+  "formula": "=(C2-B2)/B2",
+  "results": [
+   "25%",
+   "20%",
+   "15%",
+   "30%",
+   "25%"
+  ]
+ },
+ "steps": [
+  {
+   "cap": "The Problem",
+   "sub": "How much profit % on each item?"
+  },
+  {
+   "cap": "Click D2 & Type",
+   "formula": "=(C2-B2)/B2",
+   "type": true,
+   "sel": 0,
+   "sub": "(Price − Cost) ÷ Cost"
+  },
+  {
+   "cap": "Press Enter",
+   "formula": "=(C2-B2)/B2",
+   "filled": 1,
+   "sel": 0,
+   "sub": "(500 − 400) ÷ 400 = 25%"
+  },
+  {
+   "cap": "Drag Down",
+   "formula": "=(C2-B2)/B2",
+   "filled": "anim",
+   "sub": "Every product at once"
+  },
+  {
+   "cap": "Format as %",
+   "formula": "=(C2-B2)/B2",
+   "filled": "all",
+   "sub": "Ctrl + Shift + %"
+  }
+ ],
+ "lines": [
+  "How to calculate profit percentage in Excel!",
+  "Profit percent is price minus cost, divided by cost.",
+  "In D2 type: equals, bracket C2 minus B2, divided by B2.",
+  "Press Enter. Shoes make twenty five percent!",
+  "Drag it down for every product.",
+  "Press control shift percent to show percent.",
+  "Save this, and subscribe to Excel Nova for daily Excel tricks!"
+ ],
+ "thumb": {
+  "line1": "PROFIT %",
+  "line2": "IN EXCEL",
+  "badge": "EXCEL TRICK"
+ },
+ "desc": [
+  "Calculate profit percentage in Excel with one easy formula — (selling price − cost price) ÷ cost price, for shops, sales sheets and business accounts.",
+  "",
+  "1️⃣ Cost price in B2:B6, selling price in C2:C6",
+  "2️⃣ In D2 type: =(C2-B2)/B2",
+  "3️⃣ Press Enter ((500 − 400) ÷ 400 = 0.25)",
+  "4️⃣ Drag the fill handle down to D6",
+  "5️⃣ Format as percentage: Ctrl + Shift + % (25%, 20%, 15%, 30%, 25%)",
+  "",
+  "Profit margin instead (profit as % of the selling price)? Use =(C2-B2)/C2"
+ ],
+ "hashtags": "#shorts #excel #exceltips #profit #percentage #excelformula #excelnova",
+ "tags": [
+  "profit percentage excel",
+  "excel profit formula",
+  "calculate profit in excel",
+  "excel percentage formula",
+  "profit margin excel",
+  "microsoft excel",
+  "excelnova"
+ ],
+ "voice": "kokoro",
+ "outro": [
+  "Save this",
+  "for later!"
+ ],
+ "work_dir": ".",
+ "vo_dir": "./vo",
+ "out": "excel-profit-percentage.mp4",
+ "thumb_v_out": "excel-profit-percentage_thumbnail.jpg",
+ "description": "Calculate profit percentage in Excel with one easy formula — (selling price − cost price) ÷ cost price, for shops, sales sheets and business accounts.\n\n1️⃣ Cost price in B2:B6, selling price in C2:C6\n2️⃣ In D2 type: =(C2-B2)/B2\n3️⃣ Press Enter ((500 − 400) ÷ 400 = 0.25)\n4️⃣ Drag the fill handle down to D6\n5️⃣ Format as percentage: Ctrl + Shift + % (25%, 20%, 15%, 30%, 25%)\n\nProfit margin instead (profit as % of the selling price)? Use =(C2-B2)/C2\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Microsoft Excel tutorials: https://www.youtube.com/playlist?list=PLM9782FyPzxw\n\n#shorts #excel #exceltips #profit #percentage #excelformula #excelnova",
+ "playlist": "PLM9782FyPzxw"
+}
