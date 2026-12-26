@@ -1,6 +1,7 @@
 {
  "date": "2026-12-26",
- "pending": [
+ "pending": [],
+ "done": [
   {
    "slug": "fix-taskbar-not-working",
    "title": "Taskbar Not Working on Windows 11? Try These 5 Fixes 🧰 #shorts",
@@ -17,7 +18,9 @@
     "excelnova"
    ],
    "voice": "owner",
-   "status": "pending upload"
+   "status": "published",
+   "id": "lT587GCODV0",
+   "via": "zapier"
   },
   {
    "slug": "excel-profit-percentage",
@@ -35,7 +38,9 @@
     "excelnova"
    ],
    "voice": "kokoro",
-   "status": "pending upload"
+   "status": "published",
+   "id": "Kc6VSlV7jGA",
+   "via": "zapier"
   },
   {
    "slug": "fix-external-hard-drive-not-showing",
@@ -52,7 +57,9 @@
     "excelnova"
    ],
    "voice": "owner",
-   "status": "pending upload"
+   "status": "published",
+   "id": "DTUJk8UFZ8g",
+   "via": "zapier"
   },
   {
    "slug": "fix-screen-rotated-sideways",
@@ -70,7 +77,9 @@
     "excelnova"
    ],
    "voice": "kokoro",
-   "status": "pending upload"
+   "status": "published",
+   "id": "YPGucunMu-Q",
+   "via": "zapier"
   },
   {
    "slug": "powerpoint-add-video-autoplay",
@@ -87,7 +96,9 @@
     "excelnova"
    ],
    "voice": "owner",
-   "status": "pending upload"
+   "status": "published",
+   "id": "wlFES2RNTcQ",
+   "via": "zapier"
   },
   {
    "slug": "fix-low-volume-windows",
@@ -105,8 +116,9 @@
     "excelnova"
    ],
    "voice": "kokoro",
-   "status": "pending upload"
+   "status": "published",
+   "id": "Q1Fo1RtItFU",
+   "via": "buffer"
   }
- ],
- "done": []
+ ]
 }

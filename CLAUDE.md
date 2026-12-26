@@ -194,12 +194,12 @@ Add a video: YouTube API `POST playlistItems?part=snippet` with `{"snippet":{"pl
 | 2026-12-25 | Laptop Not Turning On? Try These 5 Fixes 🔋 #shorts | ✅ Public 2026-12-25 — https://youtube.com/shorts/JemYd0u1YE0 (in playlist, vertical thumbnail verified; owner voice) | Computer Tips & Tricks | — |
 | 2026-12-25 | Add Background Music to PowerPoint 🎵 Play Across All Slides #shorts | ✅ Public 2026-12-25 — https://youtube.com/shorts/TZaP9XBwaec (in playlist, vertical thumbnail verified; Kokoro) | PowerPoint | — |
 | 2026-12-25 | PC Won't Go to Sleep? Try These 5 Fixes 😴 #shorts | ✅ Public 2026-12-25 via Buffer — https://youtube.com/shorts/ehBOvWbK94w (in playlist, vertical thumbnail verified; owner voice) | Computer Tips & Tricks | — |
-| 2026-12-26 | Taskbar Not Working on Windows 11? Try These 5 Fixes 🧰 #shorts | ⏳ pending upload (retry ~15:03 Riyadh) — owner voice | Computer Tips & Tricks | — |
-| 2026-12-26 | Calculate Profit Percentage in Excel 📈 Easy Profit % Formula #shorts | ⏳ pending upload (retry ~15:03 Riyadh) — Kokoro | Excel | — |
-| 2026-12-26 | External Hard Drive Not Showing? Try These 5 Fixes 💽 #shorts | ⏳ pending upload (retry ~15:03 Riyadh) — owner voice | Computer Tips & Tricks | — |
-| 2026-12-26 | Screen Sideways or Upside Down? Try These 5 Fixes 🔄 #shorts | ⏳ pending upload (retry ~15:03 Riyadh) — Kokoro | Computer Tips & Tricks | — |
-| 2026-12-26 | Add a Video to PowerPoint 🎬 Play Automatically in 5 Steps #shorts | ⏳ pending upload (retry ~15:03 Riyadh) — owner voice | PowerPoint | — |
-| 2026-12-26 | Volume Too Low on Windows? Try These 5 Fixes 🔉 #shorts | ⏳ pending upload (retry ~15:03 Riyadh) — Kokoro | Computer Tips & Tricks | — |
+| 2026-12-26 | Taskbar Not Working on Windows 11? Try These 5 Fixes 🧰 #shorts | ✅ Public 2026-12-26 — https://youtube.com/shorts/lT587GCODV0 (in playlist, vertical thumbnail verified; owner voice) | Computer Tips & Tricks | — |
+| 2026-12-26 | Calculate Profit Percentage in Excel 📈 Easy Profit % Formula #shorts | ✅ Public 2026-12-26 — https://youtube.com/shorts/Kc6VSlV7jGA (in playlist, vertical thumbnail verified; Kokoro) | Excel | — |
+| 2026-12-26 | External Hard Drive Not Showing? Try These 5 Fixes 💽 #shorts | ✅ Public 2026-12-26 — https://youtube.com/shorts/DTUJk8UFZ8g (in playlist, vertical thumbnail verified; owner voice) | Computer Tips & Tricks | — |
+| 2026-12-26 | Screen Sideways or Upside Down? Try These 5 Fixes 🔄 #shorts | ✅ Public 2026-12-26 — https://youtube.com/shorts/YPGucunMu-Q (in playlist, vertical thumbnail verified; Kokoro) | Computer Tips & Tricks | — |
+| 2026-12-26 | Add a Video to PowerPoint 🎬 Play Automatically in 5 Steps #shorts | ✅ Public 2026-12-26 — https://youtube.com/shorts/wlFES2RNTcQ (in playlist, vertical thumbnail verified; owner voice) | PowerPoint | — |
+| 2026-12-26 | Volume Too Low on Windows? Try These 5 Fixes 🔉 #shorts | ✅ Public 2026-12-26 via Buffer — https://youtube.com/shorts/Q1Fo1RtItFU (in playlist, vertical thumbnail verified; Kokoro) | Computer Tips & Tricks | — |
 
 ## Tools
 See `tools/README.md` — config-driven voice, video and thumbnail generators.
