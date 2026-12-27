@@ -214,6 +214,41 @@
    "slug": "fix-low-volume-windows",
    "playlist": "Computer Tips & Tricks",
    "voice": "kokoro"
+  },
+  {
+   "date": "2026-12-27",
+   "id": "wc8XvqMfg9Q",
+   "slug": "fix-desktop-icons-missing",
+   "playlist": "Computer Tips & Tricks",
+   "voice": "owner"
+  },
+  {
+   "date": "2026-12-27",
+   "id": "uRistKFz0kE",
+   "slug": "fix-blue-screen-error",
+   "playlist": "Computer Tips & Tricks",
+   "voice": "kokoro"
+  },
+  {
+   "date": "2026-12-27",
+   "id": "Kx1_65OeXXs",
+   "slug": "fix-slow-startup-windows",
+   "playlist": "Computer Tips & Tricks",
+   "voice": "owner"
+  },
+  {
+   "date": "2026-12-27",
+   "id": "7TGNoIu99IU",
+   "slug": "powerpoint-save-as-pdf",
+   "playlist": "PowerPoint",
+   "voice": "kokoro"
+  },
+  {
+   "date": "2026-12-27",
+   "id": "Uv4TbTXT4uU",
+   "slug": "word-remove-red-underlines",
+   "playlist": "Word",
+   "voice": "owner"
   }
  ],
  "note_music": "2026-12-24 onward: background music changed to the lo-fi bed (tools/music.py, rule 35) for BOTH voices, so owner-vs-Kokoro stays fair within each day; when judging, compare within the same days."

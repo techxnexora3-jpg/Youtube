@@ -200,12 +200,12 @@ Add a video: YouTube API `POST playlistItems?part=snippet` with `{"snippet":{"pl
 | 2026-12-26 | Screen Sideways or Upside Down? Try These 5 Fixes 🔄 #shorts | ✅ Public 2026-12-26 — https://youtube.com/shorts/YPGucunMu-Q (in playlist, vertical thumbnail verified; Kokoro) | Computer Tips & Tricks | — |
 | 2026-12-26 | Add a Video to PowerPoint 🎬 Play Automatically in 5 Steps #shorts | ✅ Public 2026-12-26 — https://youtube.com/shorts/wlFES2RNTcQ (in playlist, vertical thumbnail verified; owner voice) | PowerPoint | — |
 | 2026-12-26 | Volume Too Low on Windows? Try These 5 Fixes 🔉 #shorts | ✅ Public 2026-12-26 via Buffer — https://youtube.com/shorts/Q1Fo1RtItFU (in playlist, vertical thumbnail verified; Kokoro) | Computer Tips & Tricks | — |
-| 2026-12-27 | 8 Excel Formulas for Salary, Profit & Percentage 💰 Business Excel Tutorial (LONG, rule 33) | ⏳ pending upload — Kokoro |
-| 2026-12-27 | Desktop Icons Missing on Windows? Try These 5 Fixes 🖥️ #shorts | ⏳ pending upload — owner voice |
-| 2026-12-27 | Blue Screen Error on Windows? Try These 5 Fixes 💙 #shorts | ⏳ pending upload — Kokoro |
-| 2026-12-27 | PC Slow to Start? Try These 5 Fixes to Boot Faster 🚀 #shorts | ⏳ pending upload — owner voice |
-| 2026-12-27 | Save PowerPoint as PDF 📄 Easy Way in 5 Steps #shorts | ⏳ pending upload — Kokoro |
-| 2026-12-27 | Remove Red Underlines in Word ✍️ Turn Off Spell Check in 5 Steps #shorts | ⏳ pending upload — owner voice |
+| 2026-12-27 | 8 Excel Formulas for Salary, Profit & Percentage 💰 Business Excel Tutorial (LONG, rule 33) | ✅ Public 2026-12-27 — https://youtu.be/UlOaBnYMypA (Excel playlist, 16:9 thumbnail set; Kokoro) |
+| 2026-12-27 | Desktop Icons Missing on Windows? Try These 5 Fixes 🖥️ #shorts | ✅ Public 2026-12-27 — https://youtube.com/shorts/wc8XvqMfg9Q (in playlist, vertical thumbnail verified; owner voice) |
+| 2026-12-27 | Blue Screen Error on Windows? Try These 5 Fixes 💙 #shorts | ✅ Public 2026-12-27 — https://youtube.com/shorts/uRistKFz0kE (in playlist, vertical thumbnail verified; Kokoro) |
+| 2026-12-27 | PC Slow to Start? Try These 5 Fixes to Boot Faster 🚀 #shorts | ✅ Public 2026-12-27 — https://youtube.com/shorts/Kx1_65OeXXs (in playlist, vertical thumbnail verified; owner voice) |
+| 2026-12-27 | Save PowerPoint as PDF 📄 Easy Way in 5 Steps #shorts | ✅ Public 2026-12-27 — https://youtube.com/shorts/7TGNoIu99IU (in playlist, vertical thumbnail verified; Kokoro) |
+| 2026-12-27 | Remove Red Underlines in Word ✍️ Turn Off Spell Check in 5 Steps #shorts | ✅ Public 2026-12-27 via Buffer — https://youtube.com/shorts/Uv4TbTXT4uU (in playlist, vertical thumbnail verified; owner voice) |
 
 ## Tools
 See `tools/README.md` — config-driven voice, video and thumbnail generators.

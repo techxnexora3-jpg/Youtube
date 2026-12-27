@@ -1,7 +1,8 @@
 {
  "date": "2026-12-27",
  "long": "longs/2026-12-27-excel-business-formulas/upload.json (upload FIRST, rule 33)",
- "pending": [
+ "pending": [],
+ "done": [
   {
    "slug": "fix-desktop-icons-missing",
    "title": "Desktop Icons Missing on Windows? Try These 5 Fixes 🖥️ #shorts",
@@ -18,7 +19,9 @@
     "excelnova"
    ],
    "voice": "owner",
-   "status": "pending"
+   "status": "published",
+   "id": "wc8XvqMfg9Q",
+   "via": "zapier"
   },
   {
    "slug": "fix-blue-screen-error",
@@ -36,7 +39,9 @@
     "excelnova"
    ],
    "voice": "kokoro",
-   "status": "pending"
+   "status": "published",
+   "id": "uRistKFz0kE",
+   "via": "zapier"
   },
   {
    "slug": "fix-slow-startup-windows",
@@ -54,7 +59,9 @@
     "excelnova"
    ],
    "voice": "owner",
-   "status": "pending"
+   "status": "published",
+   "id": "Kx1_65OeXXs",
+   "via": "zapier"
   },
   {
    "slug": "powerpoint-save-as-pdf",
@@ -71,7 +78,9 @@
     "excelnova"
    ],
    "voice": "kokoro",
-   "status": "pending"
+   "status": "published",
+   "id": "7TGNoIu99IU",
+   "via": "zapier"
   },
   {
    "slug": "word-remove-red-underlines",
@@ -88,7 +97,9 @@
     "excelnova"
    ],
    "voice": "owner",
-   "status": "pending"
+   "status": "published",
+   "id": "Uv4TbTXT4uU",
+   "via": "buffer"
   }
  ]
 }
