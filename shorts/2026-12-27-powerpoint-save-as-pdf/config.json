@@ -1,0 +1,100 @@
+{
+ "kind": "list",
+ "slug": "powerpoint-save-as-pdf",
+ "pl": [
+  "Microsoft PowerPoint tutorials",
+  "PLWacXjacei-A"
+ ],
+ "title": "Save PowerPoint as PDF 📄 Easy Way in 5 Steps #shorts",
+ "accent": [
+  255,
+  110,
+  60
+ ],
+ "accent2": [
+  255,
+  200,
+  0
+ ],
+ "thumb_first": true,
+ "intro": [
+  "SAVE",
+  "AS PDF",
+  "in PowerPoint"
+ ],
+ "tips": [
+  [
+   "File",
+   "File → Export",
+   "Top left corner"
+  ],
+  [
+   "PDF/XPS",
+   "Create PDF/XPS Document",
+   "Then Create PDF/XPS"
+  ],
+  [
+   "Folder",
+   "Pick a Folder & Name",
+   "Where to save it"
+  ],
+  [
+   "Options",
+   "Choose Slides (Optional)",
+   "All slides or a range"
+  ],
+  [
+   "Publish",
+   "Click Publish",
+   "Your PDF is ready"
+  ]
+ ],
+ "lines": [
+  "Save your PowerPoint as a PDF, the easy way!",
+  "One. Click file, then export.",
+  "Two. Choose create PDF, X P S document.",
+  "Three. Pick a folder and a file name.",
+  "Four. Use options to choose which slides.",
+  "Five. Click publish. Your PDF is ready!",
+  "Try it with your next presentation, and subscribe to Excel Nova!"
+ ],
+ "outro": [
+  "Try it with",
+  "your next slides!"
+ ],
+ "thumb": {
+  "line1": "SAVE",
+  "line2": "AS PDF",
+  "badge": "POWERPOINT",
+  "v_keys": [
+   "Create PDF/XPS Document"
+  ]
+ },
+ "desc": [
+  "Save a PowerPoint presentation as a PDF in 5 easy steps — perfect for sharing, printing or sending by email.",
+  "",
+  "1️⃣ File → Export",
+  "2️⃣ Create PDF/XPS Document → Create PDF/XPS",
+  "3️⃣ Pick a folder and type a file name (Save as type: PDF)",
+  "4️⃣ Optional: Options → choose all slides or a range, or handouts",
+  "5️⃣ Click Publish — your PDF is ready",
+  "",
+  "Shortcut: File → Save As → Save as type: PDF (*.pdf) works too. Works in PowerPoint 2016, 2019, 2021 and Microsoft 365."
+ ],
+ "hashtags": "#shorts #powerpoint #powerpointtips #pdf #presentation #officetips #excelnova",
+ "tags": [
+  "save powerpoint as pdf",
+  "convert powerpoint to pdf",
+  "ppt to pdf",
+  "export powerpoint pdf",
+  "microsoft powerpoint tutorial",
+  "excelnova"
+ ],
+ "voice": "kokoro",
+ "work_dir": ".",
+ "vo_dir": "./vo",
+ "out": "powerpoint-save-as-pdf.mp4",
+ "thumb_v_out": "powerpoint-save-as-pdf_thumbnail.jpg",
+ "description": "Save a PowerPoint presentation as a PDF in 5 easy steps — perfect for sharing, printing or sending by email.\n\n1️⃣ File → Export\n2️⃣ Create PDF/XPS Document → Create PDF/XPS\n3️⃣ Pick a folder and type a file name (Save as type: PDF)\n4️⃣ Optional: Options → choose all slides or a range, or handouts\n5️⃣ Click Publish — your PDF is ready\n\nShortcut: File → Save As → Save as type: PDF (*.pdf) works too. Works in PowerPoint 2016, 2019, 2021 and Microsoft 365.\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Microsoft PowerPoint tutorials: https://www.youtube.com/playlist?list=PLWacXjacei-A\n\n#shorts #powerpoint #powerpointtips #pdf #presentation #officetips #excelnova",
+ "playlist": "PLWacXjacei-A"
+}

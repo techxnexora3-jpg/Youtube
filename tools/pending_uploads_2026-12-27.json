@@ -1,0 +1,94 @@
+{
+ "date": "2026-12-27",
+ "long": "longs/2026-12-27-excel-business-formulas/upload.json (upload FIRST, rule 33)",
+ "pending": [
+  {
+   "slug": "fix-desktop-icons-missing",
+   "title": "Desktop Icons Missing on Windows? Try These 5 Fixes 🖥️ #shorts",
+   "playlist": "PLLixvGopgLnE",
+   "folder": "shorts/2026-12-27-fix-desktop-icons-missing",
+   "description": "Desktop icons missing or disappeared on Windows 11 or Windows 10? Get them back with these 5 quick fixes.\n\n1️⃣ Right-click the desktop → View → tick \"Show desktop icons\"\n2️⃣ Settings → Personalization → Themes → Desktop icon settings → tick This PC (Computer), Recycle Bin and the others → OK\n3️⃣ Ctrl + Shift + Esc → Task Manager → right-click Windows Explorer → Restart\n4️⃣ Files gone? Open File Explorer → OneDrive → Desktop (OneDrive backup can move your desktop files there)\n5️⃣ Right-click Start → Terminal (Admin) → sfc /scannow → restart\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Computer Tips & Tricks: https://www.youtube.com/playlist?list=PLLixvGopgLnE\n\n#shorts #desktopicons #windows11 #pcfix #windowstips #techtips #excelnova",
+   "tags": [
+    "desktop icons missing windows 11",
+    "desktop icons disappeared",
+    "show desktop icons",
+    "desktop icon settings",
+    "restart windows explorer",
+    "pc fix",
+    "excelnova"
+   ],
+   "voice": "owner",
+   "status": "pending"
+  },
+  {
+   "slug": "fix-blue-screen-error",
+   "title": "Blue Screen Error on Windows? Try These 5 Fixes 💙 #shorts",
+   "playlist": "PLLixvGopgLnE",
+   "folder": "shorts/2026-12-27-fix-blue-screen-error",
+   "description": "Blue screen error (BSOD) on Windows 11 or Windows 10? Try these 5 fixes.\n\n1️⃣ Write down the stop code on the blue screen (for example CRITICAL_PROCESS_DIED) and search it later\n2️⃣ Unplug new USB devices and undo any hardware you added recently, then restart\n3️⃣ Settings → Windows Update → Check for updates → install and restart\n4️⃣ Win + X → Device Manager → right-click the device → Update driver (or Properties → Driver → Roll Back Driver after a bad update)\n5️⃣ Win + R → mdsched → Restart now and check for problems (Windows Memory Diagnostic tests your RAM)\n\nPC keeps crashing before Windows loads? Start it in Safe Mode and try the same fixes.\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Computer Tips & Tricks: https://www.youtube.com/playlist?list=PLLixvGopgLnE\n\n#shorts #bluescreen #bsod #windows11 #pcfix #techtips #excelnova",
+   "tags": [
+    "blue screen error windows 11",
+    "bsod fix",
+    "blue screen of death",
+    "stop code windows",
+    "windows memory diagnostic",
+    "pc fix",
+    "excelnova"
+   ],
+   "voice": "kokoro",
+   "status": "pending"
+  },
+  {
+   "slug": "fix-slow-startup-windows",
+   "title": "PC Slow to Start? Try These 5 Fixes to Boot Faster 🚀 #shorts",
+   "playlist": "PLLixvGopgLnE",
+   "folder": "shorts/2026-12-27-fix-slow-startup-windows",
+   "description": "Windows 11 or Windows 10 PC slow to start or boot? Make it start faster with these 5 fixes.\n\n1️⃣ Ctrl + Shift + Esc → Task Manager → Startup apps → right-click apps you don't need → Disable\n2️⃣ Control Panel → Power Options → Choose what the power buttons do → Change settings that are currently unavailable → tick \"Turn on fast startup\" → Save changes\n3️⃣ Settings → Windows Update → Check for updates → install and restart\n4️⃣ Settings → System → Storage → Cleanup recommendations (or turn on Storage Sense) to free up the C drive\n5️⃣ Windows Security → Virus & threat protection → Quick scan\n\nStill slow? Moving Windows from a hard disk (HDD) to an SSD makes the biggest difference.\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Computer Tips & Tricks: https://www.youtube.com/playlist?list=PLLixvGopgLnE\n\n#shorts #slowstartup #windows11 #pcfix #fastboot #techtips #excelnova",
+   "tags": [
+    "pc slow to start",
+    "slow startup windows 11",
+    "boot faster windows",
+    "disable startup apps",
+    "fast startup windows",
+    "pc fix",
+    "excelnova"
+   ],
+   "voice": "owner",
+   "status": "pending"
+  },
+  {
+   "slug": "powerpoint-save-as-pdf",
+   "title": "Save PowerPoint as PDF 📄 Easy Way in 5 Steps #shorts",
+   "playlist": "PLWacXjacei-A",
+   "folder": "shorts/2026-12-27-powerpoint-save-as-pdf",
+   "description": "Save a PowerPoint presentation as a PDF in 5 easy steps — perfect for sharing, printing or sending by email.\n\n1️⃣ File → Export\n2️⃣ Create PDF/XPS Document → Create PDF/XPS\n3️⃣ Pick a folder and type a file name (Save as type: PDF)\n4️⃣ Optional: Options → choose all slides or a range, or handouts\n5️⃣ Click Publish — your PDF is ready\n\nShortcut: File → Save As → Save as type: PDF (*.pdf) works too. Works in PowerPoint 2016, 2019, 2021 and Microsoft 365.\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Microsoft PowerPoint tutorials: https://www.youtube.com/playlist?list=PLWacXjacei-A\n\n#shorts #powerpoint #powerpointtips #pdf #presentation #officetips #excelnova",
+   "tags": [
+    "save powerpoint as pdf",
+    "convert powerpoint to pdf",
+    "ppt to pdf",
+    "export powerpoint pdf",
+    "microsoft powerpoint tutorial",
+    "excelnova"
+   ],
+   "voice": "kokoro",
+   "status": "pending"
+  },
+  {
+   "slug": "word-remove-red-underlines",
+   "title": "Remove Red Underlines in Word ✍️ Turn Off Spell Check in 5 Steps #shorts",
+   "playlist": "PLR8wZHwACII4",
+   "folder": "shorts/2026-12-27-word-remove-red-underlines",
+   "description": "Remove the red (and blue) underlines in Microsoft Word — turn off spell check for one word, one part, or the whole document.\n\n1️⃣ Right-click the underlined word → Ignore All (or Add to Dictionary)\n2️⃣ Select text → Review → Language → Set Proofing Language → tick \"Do not check spelling or grammar\" → OK\n3️⃣ File → Options → Proofing → untick \"Check spelling as you type\"\n4️⃣ Same place → untick \"Mark grammar errors as you type\" (removes the blue lines)\n5️⃣ Same place → tick \"Hide spelling errors in this document only\" and \"Hide grammar errors in this document only\"\n\nWorks in Word 2016, 2019, 2021 and Microsoft 365.\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Microsoft Word tutorials: https://www.youtube.com/playlist?list=PLR8wZHwACII4\n\n#shorts #word #wordtips #msword #spellcheck #officetips #excelnova",
+   "tags": [
+    "remove red lines in word",
+    "turn off spell check word",
+    "remove red underline word",
+    "word proofing options",
+    "microsoft word tutorial",
+    "excelnova"
+   ],
+   "voice": "owner",
+   "status": "pending"
+  }
+ ]
+}

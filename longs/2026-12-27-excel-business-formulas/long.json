@@ -1,0 +1,76 @@
+{
+ "slug": "excel-business-formulas",
+ "title": "8 Excel Formulas for Salary, Profit & Percentage 💰 Business Excel Tutorial",
+ "playlist": "PLM9782FyPzxw",
+ "playlist_name": "Microsoft Excel tutorials",
+ "work_dir": "/tmp/claude-0/s/138717735210/long3",
+ "out_dir": "longs/2026-12-27-excel-business-formulas",
+ "intro_line": "Here are eight Excel formulas for shop and office work. Percentages, profit, discounts, bonus, attendance, overtime, and price lookup. Let's start!",
+ "outro_line": "That's eight Excel formulas for salary, profit and percentage. Which one will you use first? Tell me in the comments, and subscribe to Excel Nova!",
+ "thumb": {
+  "line1": "8 BUSINESS",
+  "line2": "FORMULAS",
+  "badge": "EXCEL TUTORIAL"
+ },
+ "desc_top": [
+  "8 Excel formulas for shop, office and business sheets — percentage increase, percentage of total, profit percentage, discount price, bonus with IF, counting present days with COUNTIF, overtime hours and finding a price with VLOOKUP.",
+  "Each formula is shown step by step on a real sheet: type it, press Enter, drag it down. Beginner friendly."
+ ],
+ "hashtags": "#excel #exceltips #excelformulas #salary #profit #microsoftexcel #exceltutorial #excelnova",
+ "tags": [
+  "excel business formulas",
+  "excel salary formulas",
+  "excel percentage formula",
+  "profit percentage excel",
+  "discount formula excel",
+  "if formula bonus excel",
+  "countif attendance excel",
+  "overtime formula excel",
+  "vlookup excel",
+  "excel tutorial for beginners",
+  "microsoft excel",
+  "excelnova"
+ ],
+ "chapters": [
+  {
+   "src": "shorts/2026-12-15-excel-percentage-increase",
+   "name": "Percentage Increase",
+   "lead": "Number One."
+  },
+  {
+   "src": "shorts/2026-12-23-excel-percentage-of-total",
+   "name": "Percentage of Total",
+   "lead": "Number Two."
+  },
+  {
+   "src": "shorts/2026-12-26-excel-profit-percentage",
+   "name": "Profit Percentage",
+   "lead": "Number Three."
+  },
+  {
+   "src": "shorts/2026-12-16-excel-discount-price",
+   "name": "Discount Price",
+   "lead": "Number Four."
+  },
+  {
+   "src": "shorts/2026-12-21-excel-bonus-if-formula",
+   "name": "Bonus with IF",
+   "lead": "Number Five."
+  },
+  {
+   "src": "shorts/2026-12-16-excel-attendance-countif",
+   "name": "Count Present Days",
+   "lead": "Number Six."
+  },
+  {
+   "src": "shorts/2026-12-15-excel-overtime-hours",
+   "name": "Overtime Hours",
+   "lead": "Number Seven."
+  },
+  {
+   "src": "shorts/2026-12-16-excel-vlookup-price-by-code",
+   "name": "Find Price by Code",
+   "lead": "Number Eight."
+  }
+ ]
+}

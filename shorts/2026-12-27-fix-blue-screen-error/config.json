@@ -1,0 +1,101 @@
+{
+ "kind": "list",
+ "slug": "fix-blue-screen-error",
+ "pl": [
+  "Computer Tips & Tricks",
+  "PLLixvGopgLnE"
+ ],
+ "title": "Blue Screen Error on Windows? Try These 5 Fixes 💙 #shorts",
+ "accent": [
+  60,
+  130,
+  255
+ ],
+ "accent2": [
+  255,
+  80,
+  80
+ ],
+ "thumb_first": true,
+ "intro": [
+  "BLUE SCREEN",
+  "ERROR?",
+  "5 fixes"
+ ],
+ "tips": [
+  [
+   "Stop code",
+   "Note the Stop Code",
+   "Search it later"
+  ],
+  [
+   "USB",
+   "Unplug New Devices",
+   "Undo recent hardware"
+  ],
+  [
+   "Update",
+   "Install Windows Updates",
+   "Settings → Windows Update"
+  ],
+  [
+   "Driver",
+   "Update or Roll Back Drivers",
+   "Device Manager"
+  ],
+  [
+   "mdsched",
+   "Test Your Memory (RAM)",
+   "Windows Memory Diagnostic"
+  ]
+ ],
+ "lines": [
+  "Blue screen error on Windows? Try these five fixes!",
+  "One. Write down the stop code on the blue screen.",
+  "Two. Unplug any new USB devices and hardware.",
+  "Three. Install the latest Windows updates.",
+  "Four. Update, or roll back, a recent driver.",
+  "Five. Run Windows memory diagnostic to test your RAM.",
+  "Which fix worked for you? Comment below, and subscribe to Excel Nova!"
+ ],
+ "outro": [
+  "Which fix",
+  "worked for you?"
+ ],
+ "thumb": {
+  "line1": "BLUE SCREEN",
+  "line2": "ERROR?",
+  "badge": "5 FIXES",
+  "v_keys": [
+   "Note the Stop Code"
+  ]
+ },
+ "desc": [
+  "Blue screen error (BSOD) on Windows 11 or Windows 10? Try these 5 fixes.",
+  "",
+  "1️⃣ Write down the stop code on the blue screen (for example CRITICAL_PROCESS_DIED) and search it later",
+  "2️⃣ Unplug new USB devices and undo any hardware you added recently, then restart",
+  "3️⃣ Settings → Windows Update → Check for updates → install and restart",
+  "4️⃣ Win + X → Device Manager → right-click the device → Update driver (or Properties → Driver → Roll Back Driver after a bad update)",
+  "5️⃣ Win + R → mdsched → Restart now and check for problems (Windows Memory Diagnostic tests your RAM)",
+  "",
+  "PC keeps crashing before Windows loads? Start it in Safe Mode and try the same fixes."
+ ],
+ "hashtags": "#shorts #bluescreen #bsod #windows11 #pcfix #techtips #excelnova",
+ "tags": [
+  "blue screen error windows 11",
+  "bsod fix",
+  "blue screen of death",
+  "stop code windows",
+  "windows memory diagnostic",
+  "pc fix",
+  "excelnova"
+ ],
+ "voice": "kokoro",
+ "work_dir": ".",
+ "vo_dir": "./vo",
+ "out": "fix-blue-screen-error.mp4",
+ "thumb_v_out": "fix-blue-screen-error_thumbnail.jpg",
+ "description": "Blue screen error (BSOD) on Windows 11 or Windows 10? Try these 5 fixes.\n\n1️⃣ Write down the stop code on the blue screen (for example CRITICAL_PROCESS_DIED) and search it later\n2️⃣ Unplug new USB devices and undo any hardware you added recently, then restart\n3️⃣ Settings → Windows Update → Check for updates → install and restart\n4️⃣ Win + X → Device Manager → right-click the device → Update driver (or Properties → Driver → Roll Back Driver after a bad update)\n5️⃣ Win + R → mdsched → Restart now and check for problems (Windows Memory Diagnostic tests your RAM)\n\nPC keeps crashing before Windows loads? Start it in Safe Mode and try the same fixes.\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Computer Tips & Tricks: https://www.youtube.com/playlist?list=PLLixvGopgLnE\n\n#shorts #bluescreen #bsod #windows11 #pcfix #techtips #excelnova",
+ "playlist": "PLLixvGopgLnE"
+}
