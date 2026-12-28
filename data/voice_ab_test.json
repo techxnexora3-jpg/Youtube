@@ -249,6 +249,48 @@
    "slug": "word-remove-red-underlines",
    "playlist": "Word",
    "voice": "owner"
+  },
+  {
+   "date": "2026-12-28",
+   "id": "rSjHSOuW9Ds",
+   "slug": "fix-pc-restarting-randomly",
+   "playlist": "Computer Tips & Tricks",
+   "voice": "owner"
+  },
+  {
+   "date": "2026-12-28",
+   "id": "i6ptj0jQ3pU",
+   "slug": "fix-dns-server-not-responding",
+   "playlist": "Computer Tips & Tricks",
+   "voice": "kokoro"
+  },
+  {
+   "date": "2026-12-28",
+   "id": "W48PodnfakE",
+   "slug": "fix-wrong-time-windows",
+   "playlist": "Computer Tips & Tricks",
+   "voice": "owner"
+  },
+  {
+   "date": "2026-12-28",
+   "id": "JjK6wrRwJNo",
+   "slug": "fix-high-cpu-usage",
+   "playlist": "Computer Tips & Tricks",
+   "voice": "kokoro"
+  },
+  {
+   "date": "2026-12-28",
+   "id": "gGlAqPTrpWI",
+   "slug": "powerpoint-change-slide-size",
+   "playlist": "PowerPoint",
+   "voice": "owner"
+  },
+  {
+   "date": "2026-12-28",
+   "id": "xS8tVWAONuU",
+   "slug": "google-sheets-attendance-percentage",
+   "playlist": "Office",
+   "voice": "kokoro"
   }
  ],
  "note_music": "2026-12-24 onward: background music changed to the lo-fi bed (tools/music.py, rule 35) for BOTH voices, so owner-vs-Kokoro stays fair within each day; when judging, compare within the same days."

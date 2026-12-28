@@ -206,12 +206,12 @@ Add a video: YouTube API `POST playlistItems?part=snippet` with `{"snippet":{"pl
 | 2026-12-27 | PC Slow to Start? Try These 5 Fixes to Boot Faster 🚀 #shorts | ✅ Public 2026-12-27 — https://youtube.com/shorts/Kx1_65OeXXs (in playlist, vertical thumbnail verified; owner voice) |
 | 2026-12-27 | Save PowerPoint as PDF 📄 Easy Way in 5 Steps #shorts | ✅ Public 2026-12-27 — https://youtube.com/shorts/7TGNoIu99IU (in playlist, vertical thumbnail verified; Kokoro) |
 | 2026-12-27 | Remove Red Underlines in Word ✍️ Turn Off Spell Check in 5 Steps #shorts | ✅ Public 2026-12-27 via Buffer — https://youtube.com/shorts/Uv4TbTXT4uU (in playlist, vertical thumbnail verified; owner voice) |
-| 2026-12-28 | PC Restarting Randomly? Try These 5 Fixes 🔁 #shorts | ⏳ pending upload — owner voice |
-| 2026-12-28 | DNS Server Not Responding? Try These 5 Fixes 🌐 #shorts | ⏳ pending upload — Kokoro |
-| 2026-12-28 | Wrong Time on Windows? Try These 5 Fixes 🕒 #shorts | ⏳ pending upload — owner voice |
-| 2026-12-28 | High CPU Usage on Windows? Try These 5 Fixes 🔥 #shorts | ⏳ pending upload — Kokoro |
-| 2026-12-28 | Change Slide Size in PowerPoint 📐 16:9, 4:3 or A4 in 5 Steps #shorts | ⏳ pending upload — owner voice |
-| 2026-12-28 | Attendance Percentage in Google Sheets ✅ Easy COUNTIF Formula #shorts | ⏳ pending upload — Kokoro |
+| 2026-12-28 | PC Restarting Randomly? Try These 5 Fixes 🔁 #shorts | ✅ Public 2026-12-28 — https://youtube.com/shorts/rSjHSOuW9Ds (in playlist, vertical thumbnail verified; owner voice) |
+| 2026-12-28 | DNS Server Not Responding? Try These 5 Fixes 🌐 #shorts | ✅ Public 2026-12-28 — https://youtube.com/shorts/i6ptj0jQ3pU (in playlist, vertical thumbnail verified; Kokoro) |
+| 2026-12-28 | Wrong Time on Windows? Try These 5 Fixes 🕒 #shorts | ✅ Public 2026-12-28 — https://youtube.com/shorts/W48PodnfakE (in playlist, vertical thumbnail verified; owner voice) |
+| 2026-12-28 | High CPU Usage on Windows? Try These 5 Fixes 🔥 #shorts | ✅ Public 2026-12-28 — https://youtube.com/shorts/JjK6wrRwJNo (in playlist, vertical thumbnail verified; Kokoro) |
+| 2026-12-28 | Change Slide Size in PowerPoint 📐 16:9, 4:3 or A4 in 5 Steps #shorts | ✅ Public 2026-12-28 — https://youtube.com/shorts/gGlAqPTrpWI (in playlist, vertical thumbnail verified; owner voice) |
+| 2026-12-28 | Attendance Percentage in Google Sheets ✅ Easy COUNTIF Formula #shorts | ✅ Public 2026-12-28 via Buffer — https://youtube.com/shorts/xS8tVWAONuU (in playlist, vertical thumbnail verified; Kokoro) |
 
 ## Tools
 See `tools/README.md` — config-driven voice, video and thumbnail generators.
