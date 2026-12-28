@@ -1,0 +1,99 @@
+{
+ "kind": "list",
+ "slug": "fix-wrong-time-windows",
+ "pl": [
+  "Computer Tips & Tricks",
+  "PLLixvGopgLnE"
+ ],
+ "title": "Wrong Time on Windows? Try These 5 Fixes 🕒 #shorts",
+ "accent": [
+  180,
+  120,
+  255
+ ],
+ "accent2": [
+  255,
+  80,
+  80
+ ],
+ "thumb_first": true,
+ "intro": [
+  "WRONG",
+  "TIME?",
+  "5 fixes"
+ ],
+ "tips": [
+  [
+   "Auto time",
+   "Set Time Automatically",
+   "Settings → Time & language"
+  ],
+  [
+   "Time zone",
+   "Pick the Right Time Zone",
+   "Or set it automatically"
+  ],
+  [
+   "Sync now",
+   "Sync the Clock",
+   "Date & time → Sync now"
+  ],
+  [
+   "services.msc",
+   "Restart Windows Time",
+   "Startup type: Automatic"
+  ],
+  [
+   "CMOS",
+   "Replace the CMOS Battery",
+   "If time resets at shutdown"
+  ]
+ ],
+ "lines": [
+  "Wrong time on Windows? Try these five fixes!",
+  "One. Turn on set time automatically.",
+  "Two. Pick the right time zone.",
+  "Three. Click sync now.",
+  "Four. In services, restart Windows Time.",
+  "Five. If it resets after shutdown, replace the C MOS battery.",
+  "Which fix worked for you? Comment below, and subscribe to Excel Nova!"
+ ],
+ "outro": [
+  "Which fix",
+  "worked for you?"
+ ],
+ "thumb": {
+  "line1": "WRONG",
+  "line2": "TIME?",
+  "badge": "5 FIXES",
+  "v_keys": [
+   "Set Time Automatically"
+  ]
+ },
+ "desc": [
+  "Clock showing the wrong time or date on Windows 11 or Windows 10? Fix it with these 5 tips.",
+  "",
+  "1️⃣ Settings → Time & language → Date & time → turn on \"Set time automatically\"",
+  "2️⃣ Same page → turn on \"Set time zone automatically\", or pick your time zone from the list",
+  "3️⃣ Same page → Additional settings → Sync now",
+  "4️⃣ Win + R → services.msc → Windows Time → Startup type: Automatic → Start (or Restart)",
+  "5️⃣ Time resets every time you shut down? The CMOS battery on the motherboard is probably dead — replace it (CR2032)"
+ ],
+ "hashtags": "#shorts #windowstime #windows11 #pcfix #windowstips #techtips #excelnova",
+ "tags": [
+  "wrong time windows 11",
+  "windows clock wrong",
+  "sync time windows",
+  "set time automatically",
+  "cmos battery",
+  "pc fix",
+  "excelnova"
+ ],
+ "voice": "owner",
+ "work_dir": ".",
+ "vo_dir": "./vo",
+ "out": "fix-wrong-time-windows.mp4",
+ "thumb_v_out": "fix-wrong-time-windows_thumbnail.jpg",
+ "description": "Clock showing the wrong time or date on Windows 11 or Windows 10? Fix it with these 5 tips.\n\n1️⃣ Settings → Time & language → Date & time → turn on \"Set time automatically\"\n2️⃣ Same page → turn on \"Set time zone automatically\", or pick your time zone from the list\n3️⃣ Same page → Additional settings → Sync now\n4️⃣ Win + R → services.msc → Windows Time → Startup type: Automatic → Start (or Restart)\n5️⃣ Time resets every time you shut down? The CMOS battery on the motherboard is probably dead — replace it (CR2032)\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Computer Tips & Tricks: https://www.youtube.com/playlist?list=PLLixvGopgLnE\n\n#shorts #windowstime #windows11 #pcfix #windowstips #techtips #excelnova",
+ "playlist": "PLLixvGopgLnE"
+}

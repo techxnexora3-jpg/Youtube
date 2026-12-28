@@ -1,0 +1,99 @@
+{
+ "kind": "list",
+ "slug": "fix-dns-server-not-responding",
+ "pl": [
+  "Computer Tips & Tricks",
+  "PLLixvGopgLnE"
+ ],
+ "title": "DNS Server Not Responding? Try These 5 Fixes 🌐 #shorts",
+ "accent": [
+  0,
+  190,
+  255
+ ],
+ "accent2": [
+  255,
+  80,
+  80
+ ],
+ "thumb_first": true,
+ "intro": [
+  "DNS SERVER",
+  "NOT RESPONDING?",
+  "5 fixes"
+ ],
+ "tips": [
+  [
+   "Restart",
+   "Restart Router & PC",
+   "Unplug for 30 seconds"
+  ],
+  [
+   "flushdns",
+   "Flush the DNS Cache",
+   "ipconfig /flushdns"
+  ],
+  [
+   "8.8.8.8",
+   "Change Your DNS Server",
+   "Use 8.8.8.8 or 1.1.1.1"
+  ],
+  [
+   "winsock",
+   "Reset Winsock",
+   "netsh winsock reset"
+  ],
+  [
+   "Network reset",
+   "Reset Network Settings",
+   "Advanced network settings"
+  ]
+ ],
+ "lines": [
+  "DNS server not responding? Try these five fixes!",
+  "One. Restart your router and your PC.",
+  "Two. Flush the DNS cache with I P config flush D N S.",
+  "Three. Change your DNS to eight, eight, eight, eight.",
+  "Four. Run net S H winsock reset, and restart.",
+  "Five. Use network reset in settings.",
+  "Which fix worked for you? Comment below, and subscribe to Excel Nova!"
+ ],
+ "outro": [
+  "Which fix",
+  "worked for you?"
+ ],
+ "thumb": {
+  "line1": "DNS SERVER",
+  "line2": "NOT RESPONDING?",
+  "badge": "5 FIXES",
+  "v_keys": [
+   "Change Your DNS Server"
+  ]
+ },
+ "desc": [
+  "\"DNS server isn't responding\" on Windows 11 or Windows 10? Get your internet back with these 5 fixes.",
+  "",
+  "1️⃣ Turn off the router for 30 seconds, turn it back on, then restart the PC",
+  "2️⃣ Right-click Start → Terminal (Admin) → ipconfig /flushdns",
+  "3️⃣ Settings → Network & internet → Wi-Fi (or Ethernet) → Hardware properties → DNS server assignment → Edit → Manual → IPv4 on → 8.8.8.8 and 8.8.4.4 (or 1.1.1.1 and 1.0.0.1) → Save",
+  "4️⃣ Same Terminal (Admin) → netsh winsock reset → restart",
+  "5️⃣ Settings → Network & internet → Advanced network settings → Network reset → Reset now"
+ ],
+ "hashtags": "#shorts #dns #nointernet #windows11 #pcfix #techtips #excelnova",
+ "tags": [
+  "dns server not responding",
+  "dns server isn't responding windows 11",
+  "flush dns",
+  "change dns 8.8.8.8",
+  "no internet fix",
+  "pc fix",
+  "excelnova"
+ ],
+ "voice": "kokoro",
+ "work_dir": ".",
+ "vo_dir": "./vo",
+ "out": "fix-dns-server-not-responding.mp4",
+ "thumb_v_out": "fix-dns-server-not-responding_thumbnail.jpg",
+ "description": "\"DNS server isn't responding\" on Windows 11 or Windows 10? Get your internet back with these 5 fixes.\n\n1️⃣ Turn off the router for 30 seconds, turn it back on, then restart the PC\n2️⃣ Right-click Start → Terminal (Admin) → ipconfig /flushdns\n3️⃣ Settings → Network & internet → Wi-Fi (or Ethernet) → Hardware properties → DNS server assignment → Edit → Manual → IPv4 on → 8.8.8.8 and 8.8.4.4 (or 1.1.1.1 and 1.0.0.1) → Save\n4️⃣ Same Terminal (Admin) → netsh winsock reset → restart\n5️⃣ Settings → Network & internet → Advanced network settings → Network reset → Reset now\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Computer Tips & Tricks: https://www.youtube.com/playlist?list=PLLixvGopgLnE\n\n#shorts #dns #nointernet #windows11 #pcfix #techtips #excelnova",
+ "playlist": "PLLixvGopgLnE"
+}

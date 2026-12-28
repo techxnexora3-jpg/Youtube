@@ -1,0 +1,186 @@
+{
+ "kind": "howto",
+ "slug": "google-sheets-attendance-percentage",
+ "pl": [
+  "Microsoft Office tutorials",
+  "PLcC74oyr1w_I"
+ ],
+ "title": "Attendance Percentage in Google Sheets ✅ Easy COUNTIF Formula #shorts",
+ "accent": [
+  0,
+  170,
+  90
+ ],
+ "accent2": [
+  255,
+  200,
+  0
+ ],
+ "sheet": {
+  "cols": [
+   {
+    "h": "Name",
+    "w": 170
+   },
+   {
+    "h": "Mon",
+    "w": 105
+   },
+   {
+    "h": "Tue",
+    "w": 105
+   },
+   {
+    "h": "Wed",
+    "w": 105
+   },
+   {
+    "h": "Thu",
+    "w": 105
+   },
+   {
+    "h": "Fri",
+    "w": 105
+   },
+   {
+    "h": "Att %",
+    "w": 170
+   }
+  ],
+  "rows": [
+   [
+    "Ali",
+    "P",
+    "P",
+    "A",
+    "P",
+    "P",
+    ""
+   ],
+   [
+    "Sara",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    ""
+   ],
+   [
+    "Usman",
+    "A",
+    "P",
+    "A",
+    "P",
+    "P",
+    ""
+   ],
+   [
+    "Hina",
+    "P",
+    "A",
+    "P",
+    "P",
+    "A",
+    ""
+   ],
+   [
+    "Bilal",
+    "P",
+    "P",
+    "P",
+    "A",
+    "P",
+    ""
+   ]
+  ],
+  "result_col": 6,
+  "cell": "G2",
+  "formula": "=COUNTIF(B2:F2,\"P\")/5",
+  "results": [
+   "80%",
+   "100%",
+   "60%",
+   "60%",
+   "80%"
+  ]
+ },
+ "steps": [
+  {
+   "cap": "The Problem",
+   "sub": "What % of days was each person present?"
+  },
+  {
+   "cap": "Click G2 & Type",
+   "formula": "=COUNTIF(B2:F2,\"P\")/5",
+   "type": true,
+   "sel": 0,
+   "sub": "Count the P's, divide by 5 days"
+  },
+  {
+   "cap": "Press Enter",
+   "formula": "=COUNTIF(B2:F2,\"P\")/5",
+   "filled": 1,
+   "sel": 0,
+   "sub": "4 ÷ 5 = 80%"
+  },
+  {
+   "cap": "Drag Down",
+   "formula": "=COUNTIF(B2:F2,\"P\")/5",
+   "filled": "anim",
+   "sub": "Every employee at once"
+  },
+  {
+   "cap": "Format as %",
+   "formula": "=COUNTIF(B2:F2,\"P\")/5",
+   "filled": "all",
+   "sub": "Click the % button in the toolbar"
+  }
+ ],
+ "lines": [
+  "How to find attendance percentage in Google Sheets!",
+  "P means present. What percent of days was each person here?",
+  "In G2 type: equals COUNTIF, B2 to F2, P in quotes, divided by 5.",
+  "Press Enter. Ali was present eighty percent!",
+  "Drag it down for every employee.",
+  "Click the percent button to show percent.",
+  "Save this, and subscribe to Excel Nova for daily Excel tricks!"
+ ],
+ "thumb": {
+  "line1": "ATTENDANCE %",
+  "line2": "IN SHEETS",
+  "badge": "GOOGLE SHEETS"
+ },
+ "desc": [
+  "Find attendance percentage in Google Sheets with one easy formula — count the present days with COUNTIF, then divide by the number of days.",
+  "Works the same way in Microsoft Excel.",
+  "",
+  "1️⃣ Mark P (present) or A (absent) for each day in B2:F2",
+  "2️⃣ In G2 type: =COUNTIF(B2:F2,\"P\")/5",
+  "3️⃣ Press Enter (4 present days ÷ 5 = 0.8)",
+  "4️⃣ Drag the fill handle down to G6",
+  "5️⃣ Click the % button in the toolbar (Format as percent): 80%, 100%, 60%, 60%, 80%",
+  "",
+  "Different number of days each month? Use =COUNTIF(B2:F2,\"P\")/COUNTA(B2:F2)"
+ ],
+ "hashtags": "#shorts #googlesheets #attendance #countif #spreadsheet #officetips #excelnova",
+ "tags": [
+  "attendance percentage google sheets",
+  "attendance sheet formula",
+  "countif google sheets",
+  "attendance percentage excel",
+  "google sheets formula",
+  "excelnova"
+ ],
+ "voice": "kokoro",
+ "outro": [
+  "Save this",
+  "for later!"
+ ],
+ "work_dir": ".",
+ "vo_dir": "./vo",
+ "out": "google-sheets-attendance-percentage.mp4",
+ "thumb_v_out": "google-sheets-attendance-percentage_thumbnail.jpg",
+ "description": "Find attendance percentage in Google Sheets with one easy formula — count the present days with COUNTIF, then divide by the number of days.\nWorks the same way in Microsoft Excel.\n\n1️⃣ Mark P (present) or A (absent) for each day in B2:F2\n2️⃣ In G2 type: =COUNTIF(B2:F2,\"P\")/5\n3️⃣ Press Enter (4 present days ÷ 5 = 0.8)\n4️⃣ Drag the fill handle down to G6\n5️⃣ Click the % button in the toolbar (Format as percent): 80%, 100%, 60%, 60%, 80%\n\nDifferent number of days each month? Use =COUNTIF(B2:F2,\"P\")/COUNTA(B2:F2)\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Microsoft Office tutorials: https://www.youtube.com/playlist?list=PLcC74oyr1w_I\n\n#shorts #googlesheets #attendance #countif #spreadsheet #officetips #excelnova",
+ "playlist": "PLcC74oyr1w_I"
+}

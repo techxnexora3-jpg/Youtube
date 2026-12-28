@@ -1,0 +1,110 @@
+{
+ "date": "2026-12-28",
+ "pending": [
+  {
+   "slug": "fix-pc-restarting-randomly",
+   "title": "PC Restarting Randomly? Try These 5 Fixes 🔁 #shorts",
+   "playlist": "PLLixvGopgLnE",
+   "folder": "shorts/2026-12-28-fix-pc-restarting-randomly",
+   "description": "Windows 11 or Windows 10 PC restarting randomly or rebooting by itself? Try these 5 fixes.\n\n1️⃣ Win + R → sysdm.cpl → Advanced → Startup and Recovery → Settings → untick \"Automatically restart\" (now you see the error instead)\n2️⃣ Win + X → Event Viewer → Windows Logs → System → look for Critical or Error events at the restart time\n3️⃣ Overheating? Clean the fans and vents, and keep the laptop on a hard, flat surface\n4️⃣ Settings → Windows Update → Check for updates (also update graphics and chipset drivers)\n5️⃣ Right-click Start → Terminal (Admin) → sfc /scannow → restart\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Computer Tips & Tricks: https://www.youtube.com/playlist?list=PLLixvGopgLnE\n\n#shorts #pcrestarting #windows11 #pcfix #windowstips #techtips #excelnova",
+   "tags": [
+    "pc restarting randomly",
+    "computer restarts by itself",
+    "windows 11 random restart",
+    "turn off automatic restart",
+    "pc fix",
+    "excelnova"
+   ],
+   "voice": "owner",
+   "status": "pending"
+  },
+  {
+   "slug": "fix-dns-server-not-responding",
+   "title": "DNS Server Not Responding? Try These 5 Fixes 🌐 #shorts",
+   "playlist": "PLLixvGopgLnE",
+   "folder": "shorts/2026-12-28-fix-dns-server-not-responding",
+   "description": "\"DNS server isn't responding\" on Windows 11 or Windows 10? Get your internet back with these 5 fixes.\n\n1️⃣ Turn off the router for 30 seconds, turn it back on, then restart the PC\n2️⃣ Right-click Start → Terminal (Admin) → ipconfig /flushdns\n3️⃣ Settings → Network & internet → Wi-Fi (or Ethernet) → Hardware properties → DNS server assignment → Edit → Manual → IPv4 on → 8.8.8.8 and 8.8.4.4 (or 1.1.1.1 and 1.0.0.1) → Save\n4️⃣ Same Terminal (Admin) → netsh winsock reset → restart\n5️⃣ Settings → Network & internet → Advanced network settings → Network reset → Reset now\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Computer Tips & Tricks: https://www.youtube.com/playlist?list=PLLixvGopgLnE\n\n#shorts #dns #nointernet #windows11 #pcfix #techtips #excelnova",
+   "tags": [
+    "dns server not responding",
+    "dns server isn't responding windows 11",
+    "flush dns",
+    "change dns 8.8.8.8",
+    "no internet fix",
+    "pc fix",
+    "excelnova"
+   ],
+   "voice": "kokoro",
+   "status": "pending"
+  },
+  {
+   "slug": "fix-wrong-time-windows",
+   "title": "Wrong Time on Windows? Try These 5 Fixes 🕒 #shorts",
+   "playlist": "PLLixvGopgLnE",
+   "folder": "shorts/2026-12-28-fix-wrong-time-windows",
+   "description": "Clock showing the wrong time or date on Windows 11 or Windows 10? Fix it with these 5 tips.\n\n1️⃣ Settings → Time & language → Date & time → turn on \"Set time automatically\"\n2️⃣ Same page → turn on \"Set time zone automatically\", or pick your time zone from the list\n3️⃣ Same page → Additional settings → Sync now\n4️⃣ Win + R → services.msc → Windows Time → Startup type: Automatic → Start (or Restart)\n5️⃣ Time resets every time you shut down? The CMOS battery on the motherboard is probably dead — replace it (CR2032)\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Computer Tips & Tricks: https://www.youtube.com/playlist?list=PLLixvGopgLnE\n\n#shorts #windowstime #windows11 #pcfix #windowstips #techtips #excelnova",
+   "tags": [
+    "wrong time windows 11",
+    "windows clock wrong",
+    "sync time windows",
+    "set time automatically",
+    "cmos battery",
+    "pc fix",
+    "excelnova"
+   ],
+   "voice": "owner",
+   "status": "pending"
+  },
+  {
+   "slug": "fix-high-cpu-usage",
+   "title": "High CPU Usage on Windows? Try These 5 Fixes 🔥 #shorts",
+   "playlist": "PLLixvGopgLnE",
+   "folder": "shorts/2026-12-28-fix-high-cpu-usage",
+   "description": "CPU usage at 100% or very high on Windows 11 or Windows 10? Make your PC fast again with these 5 fixes.\n\n1️⃣ Ctrl + Shift + Esc → Task Manager → click the CPU column → right-click the top app → End task\n2️⃣ Task Manager → Startup apps → right-click apps you don't need → Disable\n3️⃣ Close extra browser tabs, and turn off extensions you don't use\n4️⃣ Windows Security → Virus & threat protection → Quick scan\n5️⃣ Settings → Windows Update → Check for updates (also update your drivers)\n\n⚠️ Don't end Windows processes you don't recognise — only apps you know.\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Computer Tips & Tricks: https://www.youtube.com/playlist?list=PLLixvGopgLnE\n\n#shorts #cpu #highcpu #windows11 #pcfix #techtips #excelnova",
+   "tags": [
+    "high cpu usage windows 11",
+    "100 cpu usage fix",
+    "cpu usage high",
+    "task manager end task",
+    "speed up pc",
+    "pc fix",
+    "excelnova"
+   ],
+   "voice": "kokoro",
+   "status": "pending"
+  },
+  {
+   "slug": "powerpoint-change-slide-size",
+   "title": "Change Slide Size in PowerPoint 📐 16:9, 4:3 or A4 in 5 Steps #shorts",
+   "playlist": "PLWacXjacei-A",
+   "folder": "shorts/2026-12-28-powerpoint-change-slide-size",
+   "description": "Change the slide size in PowerPoint — widescreen 16:9, standard 4:3, A4, Letter or portrait — in 5 easy steps.\n\n1️⃣ Open the Design tab\n2️⃣ Click Slide Size (far right)\n3️⃣ Pick Widescreen (16:9) or Standard (4:3)\n4️⃣ Or Custom Slide Size → choose A4 Paper, Letter, or Portrait orientation → OK\n5️⃣ Choose Ensure Fit (shrinks content to fit) or Maximize\n\nWorks in PowerPoint 2016, 2019, 2021 and Microsoft 365.\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Microsoft PowerPoint tutorials: https://www.youtube.com/playlist?list=PLWacXjacei-A\n\n#shorts #powerpoint #powerpointtips #slidesize #presentation #officetips #excelnova",
+   "tags": [
+    "change slide size powerpoint",
+    "powerpoint 16:9",
+    "powerpoint a4 size",
+    "powerpoint portrait slide",
+    "microsoft powerpoint tutorial",
+    "excelnova"
+   ],
+   "voice": "owner",
+   "status": "pending"
+  },
+  {
+   "slug": "google-sheets-attendance-percentage",
+   "title": "Attendance Percentage in Google Sheets ✅ Easy COUNTIF Formula #shorts",
+   "playlist": "PLcC74oyr1w_I",
+   "folder": "shorts/2026-12-28-google-sheets-attendance-percentage",
+   "description": "Find attendance percentage in Google Sheets with one easy formula — count the present days with COUNTIF, then divide by the number of days.\nWorks the same way in Microsoft Excel.\n\n1️⃣ Mark P (present) or A (absent) for each day in B2:F2\n2️⃣ In G2 type: =COUNTIF(B2:F2,\"P\")/5\n3️⃣ Press Enter (4 present days ÷ 5 = 0.8)\n4️⃣ Drag the fill handle down to G6\n5️⃣ Click the % button in the toolbar (Format as percent): 80%, 100%, 60%, 60%, 80%\n\nDifferent number of days each month? Use =COUNTIF(B2:F2,\"P\")/COUNTA(B2:F2)\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Microsoft Office tutorials: https://www.youtube.com/playlist?list=PLcC74oyr1w_I\n\n#shorts #googlesheets #attendance #countif #spreadsheet #officetips #excelnova",
+   "tags": [
+    "attendance percentage google sheets",
+    "attendance sheet formula",
+    "countif google sheets",
+    "attendance percentage excel",
+    "google sheets formula",
+    "excelnova"
+   ],
+   "voice": "kokoro",
+   "status": "pending"
+  }
+ ]
+}

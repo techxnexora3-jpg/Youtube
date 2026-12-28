@@ -1,5 +1,5 @@
 {
- "generated_from": "2026-11-29..2026-12-26",
+ "generated_from": "2026-11-30..2026-12-27",
  "videos_per_day": 6,
  "slots_per_playlist": {
   "Excel": 0,
@@ -11,26 +11,26 @@
  },
  "rotation_order": [
   "Office",
-  "Excel",
-  "Word"
+  "Word",
+  "Excel"
  ],
  "best_format": "single how-to",
  "format_stats": {
   "single how-to": {
-   "n": 104,
-   "views": 10492,
-   "score": 401.59,
-   "avg_views": 100.9,
-   "adj_views": 99.4,
-   "avg_score": 3.83
+   "n": 110,
+   "views": 11705,
+   "score": 429.92,
+   "avg_views": 106.4,
+   "adj_views": 104.9,
+   "avg_score": 3.88
   },
   "list": {
    "n": 60,
-   "views": 2558,
-   "score": 155.22999999999982,
+   "views": 2555,
+   "score": 155.8299999999998,
    "avg_views": 42.6,
-   "adj_views": 47.0,
-   "avg_score": 2.68
+   "adj_views": 47.4,
+   "avg_score": 2.7
   }
  },
  "hot_clusters": [
@@ -42,125 +42,125 @@
  ],
  "cluster_stats": {
   "other": {
-   "n": 53,
-   "views": 6155,
-   "score": 225.7399999999999,
-   "avg_views": 116.1,
-   "adj_views": 111.3,
-   "avg_score": 4.15
+   "n": 57,
+   "views": 7062,
+   "score": 243.11999999999998,
+   "avg_views": 123.9,
+   "adj_views": 119.0,
+   "avg_score": 4.16
   },
   "percentage & math formulas": {
    "n": 12,
-   "views": 1056,
-   "score": 49.03000000000001,
-   "avg_views": 88.0,
-   "adj_views": 84.6,
-   "avg_score": 3.81
+   "views": 1045,
+   "score": 49.03,
+   "avg_views": 87.1,
+   "adj_views": 85.8,
+   "avg_score": 3.83
   },
   "date & time formulas": {
    "n": 19,
-   "views": 1674,
-   "score": 72.45000000000002,
-   "avg_views": 88.1,
-   "adj_views": 85.6,
-   "avg_score": 3.69
+   "views": 1723,
+   "score": 72.21000000000002,
+   "avg_views": 90.7,
+   "adj_views": 88.7,
+   "avg_score": 3.7
   },
   "data tools (dropdown, duplicates, filter, sort)": {
    "n": 4,
-   "views": 456,
-   "score": 16.82,
-   "avg_views": 114.0,
-   "adj_views": 91.0,
-   "avg_score": 3.67
+   "views": 431,
+   "score": 16.37,
+   "avg_views": 107.8,
+   "adj_views": 91.8,
+   "avg_score": 3.66
   },
   "IF / logic formulas": {
    "n": 3,
-   "views": 399,
-   "score": 12.36,
-   "avg_views": 133.0,
-   "adj_views": 94.1,
-   "avg_score": 3.59
+   "views": 398,
+   "score": 12.379999999999999,
+   "avg_views": 132.7,
+   "adj_views": 97.2,
+   "avg_score": 3.63
   },
   "salary / attendance / business sheets": {
-   "n": 10,
-   "views": 1461,
-   "score": 36.629999999999995,
-   "avg_views": 146.1,
-   "adj_views": 116.5,
-   "avg_score": 3.54
+   "n": 11,
+   "views": 1522,
+   "score": 41.089999999999996,
+   "avg_views": 138.4,
+   "adj_views": 115.4,
+   "avg_score": 3.61
   },
   "charts & visuals": {
    "n": 1,
    "views": 3,
    "score": 1.68,
    "avg_views": 3.0,
-   "adj_views": 71.1,
-   "avg_score": 3.2
+   "adj_views": 74.9,
+   "avg_score": 3.25
   },
   "lookup formulas": {
    "n": 4,
    "views": 162,
-   "score": 8.31,
+   "score": 8.28,
    "avg_views": 40.5,
-   "adj_views": 66.5,
-   "avg_score": 2.96
+   "adj_views": 69.4,
+   "avg_score": 2.99
   },
   "courses / lectures": {
-   "n": 10,
-   "views": 82,
-   "score": 18.770000000000003,
-   "avg_views": 8.2,
-   "adj_views": 39.9,
-   "avg_score": 2.55
+   "n": 11,
+   "views": 232,
+   "score": 24.28,
+   "avg_views": 21.1,
+   "adj_views": 47.5,
+   "avg_score": 2.73
   },
   "shortcut lists": {
    "n": 48,
-   "views": 1602,
-   "score": 115.03000000000004,
-   "avg_views": 33.4,
-   "adj_views": 40.0,
-   "avg_score": 2.54
+   "views": 1682,
+   "score": 117.31000000000003,
+   "avg_views": 35.0,
+   "adj_views": 42.0,
+   "avg_score": 2.59
   }
  },
  "playlist_stats": {
   "Computer Tips & Tricks": {
-   "n": 37,
-   "views": 5462,
-   "score": 172.97999999999993,
-   "avg_views": 147.6,
-   "adj_views": 135.5,
-   "avg_score": 4.45
+   "n": 41,
+   "views": 6370,
+   "score": 193.71000000000004,
+   "avg_views": 155.4,
+   "adj_views": 143.7,
+   "avg_score": 4.52
   },
   "PowerPoint": {
-   "n": 6,
-   "views": 676,
-   "score": 29.370000000000005,
-   "avg_views": 112.7,
-   "adj_views": 93.8,
-   "avg_score": 4.04
+   "n": 7,
+   "views": 854,
+   "score": 33.94,
+   "avg_views": 122.0,
+   "adj_views": 101.7,
+   "avg_score": 4.1
   },
   "Office": {
-   "n": 9,
-   "views": 580,
-   "score": 36.470000000000006,
-   "avg_views": 64.4,
-   "adj_views": 71.6,
-   "avg_score": 3.74
+   "n": 10,
+   "views": 646,
+   "score": 41.61,
+   "avg_views": 64.6,
+   "adj_views": 73.2,
+   "avg_score": 3.84
   },
   "Word": {
    "n": 13,
-   "views": 569,
-   "score": 38.789999999999985,
-   "avg_views": 43.8,
-   "adj_views": 57.4,
+   "views": 650,
+   "score": 38.319999999999986,
+   "avg_views": 50.0,
+   "adj_views": 62.9,
    "avg_score": 3.14
   },
   "Excel": {
    "n": 99,
-   "views": 5763,
-   "score": 279.2100000000003,
-   "avg_views": 58.2,
-   "adj_views": 59.8,
+   "views": 5740,
+   "score": 278.17000000000024,
+   "avg_views": 58.0,
+   "adj_views": 59.9,
    "avg_score": 2.86
   }
  },
@@ -168,7 +168,7 @@
   {
    "id": "Z6F3CTIt2bw",
    "title": "Windows Search Not Working? Try These 5 Fixes 🔍 #shorts",
-   "views": 174,
+   "views": 178,
    "retention": 252.88
   },
   {
@@ -180,8 +180,14 @@
   {
    "id": "LT-cCIIAC-c",
    "title": "Convert Minutes to Hours in Excel ⏱️ Easy Time Formula #shorts",
-   "views": 187,
-   "retention": 53.89
+   "views": 188,
+   "retention": 54.63
+  },
+  {
+   "id": "Z2a2rxtFc9k",
+   "title": "Headphones Not Working on Windows? Try These 5 Fixes 🎧 #shorts",
+   "views": 385,
+   "retention": 94.1
   },
   {
    "id": "O7SBhctjZA4",
@@ -196,22 +202,16 @@
    "retention": 93.4
   },
   {
-   "id": "evlJLcW8lGc",
-   "title": "Mouse Not Working on Windows? Try These 5 Fixes 🖱️ #shorts",
-   "views": 193,
-   "retention": 93.69
-  },
-  {
    "id": "H7_A-UocWjo",
    "title": "USB Device Not Recognized? Try These 5 Fixes 🔌 #shorts",
-   "views": 327,
-   "retention": 96.37
+   "views": 339,
+   "retention": 96.22
   },
   {
-   "id": "vi9L3gIE5w4",
-   "title": "Percentage of Total in Excel 📊 Easy Formula with $ Sign #shorts",
-   "views": 89,
-   "retention": 53.22
+   "id": "evlJLcW8lGc",
+   "title": "Mouse Not Working on Windows? Try These 5 Fixes 🖱️ #shorts",
+   "views": 206,
+   "retention": 88.95
   }
  ],
  "rules": [
