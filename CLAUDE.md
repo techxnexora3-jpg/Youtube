@@ -212,6 +212,12 @@ Add a video: YouTube API `POST playlistItems?part=snippet` with `{"snippet":{"pl
 | 2026-12-28 | High CPU Usage on Windows? Try These 5 Fixes 🔥 #shorts | ✅ Public 2026-12-28 — https://youtube.com/shorts/JjK6wrRwJNo (in playlist, vertical thumbnail verified; Kokoro) |
 | 2026-12-28 | Change Slide Size in PowerPoint 📐 16:9, 4:3 or A4 in 5 Steps #shorts | ✅ Public 2026-12-28 — https://youtube.com/shorts/gGlAqPTrpWI (in playlist, vertical thumbnail verified; owner voice) |
 | 2026-12-28 | Attendance Percentage in Google Sheets ✅ Easy COUNTIF Formula #shorts | ✅ Public 2026-12-28 via Buffer — https://youtube.com/shorts/xS8tVWAONuU (in playlist, vertical thumbnail verified; Kokoro) |
+| 2026-12-29 | Ethernet Not Working on Windows? Try These 5 Fixes 🔌 #shorts | ⏳ pending upload — Kokoro |
+| 2026-12-29 | Find Duplicates in Excel 🔍 COUNTIF + IF Formula (Easy) #shorts | ⏳ pending upload — Kokoro |
+| 2026-12-29 | PC Won't Shut Down? Try These 5 Fixes ⏻ #shorts | ⏳ pending upload — Kokoro |
+| 2026-12-29 | SD Card Not Showing Up? Try These 5 Fixes 💾 #shorts | ⏳ pending upload — Kokoro |
+| 2026-12-29 | Loop a PowerPoint Slideshow 🔁 Play Automatically in 5 Steps #shorts | ⏳ pending upload — Kokoro |
+| 2026-12-29 | Print Screen Not Working? Try These 5 Fixes 📸 #shorts | ⏳ pending upload — Kokoro |
 
 ## Tools
 See `tools/README.md` — config-driven voice, video and thumbnail generators.

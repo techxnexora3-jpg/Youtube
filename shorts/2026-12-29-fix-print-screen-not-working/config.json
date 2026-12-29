@@ -1,0 +1,101 @@
+{
+ "kind": "list",
+ "slug": "fix-print-screen-not-working",
+ "pl": [
+  "Computer Tips & Tricks",
+  "PLLixvGopgLnE"
+ ],
+ "title": "Print Screen Not Working? Try These 5 Fixes 📸 #shorts",
+ "accent": [
+  120,
+  120,
+  255
+ ],
+ "accent2": [
+  255,
+  80,
+  80
+ ],
+ "thumb_first": true,
+ "intro": [
+  "PRINT SCREEN",
+  "NOT WORKING?",
+  "5 fixes"
+ ],
+ "tips": [
+  [
+   "Win+Shift+S",
+   "Use Win + Shift + S",
+   "Snipping Tool shortcut"
+  ],
+  [
+   "Accessibility",
+   "Print Screen Key Setting",
+   "Settings → Accessibility → Keyboard"
+  ],
+  [
+   "Fn + PrtSc",
+   "Press Fn + PrtSc",
+   "On many laptops"
+  ],
+  [
+   "OneDrive",
+   "Check OneDrive & Other Apps",
+   "They can take over PrtSc"
+  ],
+  [
+   "Store",
+   "Update Snipping Tool",
+   "Microsoft Store → Library"
+  ]
+ ],
+ "lines": [
+  "Print screen not working? Try these five fixes!",
+  "One. Use windows, shift, S instead.",
+  "Two. Check the print screen key setting in accessibility.",
+  "Three. On laptops, press F N and print screen.",
+  "Four. Check if OneDrive or another app took over the key.",
+  "Five. Update the snipping tool in the Microsoft Store.",
+  "Which fix worked for you? Comment below, and subscribe to Excel Nova!"
+ ],
+ "outro": [
+  "Which fix",
+  "worked for you?"
+ ],
+ "thumb": {
+  "line1": "PRINT SCREEN",
+  "line2": "NOT WORKING?",
+  "badge": "5 FIXES",
+  "v_keys": [
+   "Use Win + Shift + S"
+  ]
+ },
+ "desc": [
+  "Print Screen (PrtSc) key not working on Windows 11 or Windows 10? Take screenshots again with these 5 fixes.",
+  "",
+  "1️⃣ Press Win + Shift + S to open the Snipping Tool and take a screenshot",
+  "2️⃣ Settings → Accessibility → Keyboard → \"Use the Print screen key to open screen capture\" — turn it on (or off, to copy the full screen instead)",
+  "3️⃣ On many laptops press Fn + PrtSc (or turn off Fn Lock)",
+  "4️⃣ OneDrive, Dropbox or another screenshot app can take over the key — check their screenshot settings",
+  "5️⃣ Microsoft Store → Library → Get updates (updates the Snipping Tool)",
+  "",
+  "Full-screen screenshot saved straight to Pictures → Screenshots: Win + PrtSc."
+ ],
+ "hashtags": "#shorts #printscreen #screenshot #windows11 #pcfix #techtips #excelnova",
+ "tags": [
+  "print screen not working",
+  "prtsc not working windows 11",
+  "screenshot not working",
+  "win shift s",
+  "snipping tool",
+  "pc fix",
+  "excelnova"
+ ],
+ "voice": "kokoro",
+ "work_dir": ".",
+ "vo_dir": "./vo",
+ "out": "fix-print-screen-not-working.mp4",
+ "thumb_v_out": "fix-print-screen-not-working_thumbnail.jpg",
+ "description": "Print Screen (PrtSc) key not working on Windows 11 or Windows 10? Take screenshots again with these 5 fixes.\n\n1️⃣ Press Win + Shift + S to open the Snipping Tool and take a screenshot\n2️⃣ Settings → Accessibility → Keyboard → \"Use the Print screen key to open screen capture\" — turn it on (or off, to copy the full screen instead)\n3️⃣ On many laptops press Fn + PrtSc (or turn off Fn Lock)\n4️⃣ OneDrive, Dropbox or another screenshot app can take over the key — check their screenshot settings\n5️⃣ Microsoft Store → Library → Get updates (updates the Snipping Tool)\n\nFull-screen screenshot saved straight to Pictures → Screenshots: Win + PrtSc.\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Computer Tips & Tricks: https://www.youtube.com/playlist?list=PLLixvGopgLnE\n\n#shorts #printscreen #screenshot #windows11 #pcfix #techtips #excelnova",
+ "playlist": "PLLixvGopgLnE"
+}

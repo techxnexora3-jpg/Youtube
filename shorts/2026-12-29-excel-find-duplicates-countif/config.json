@@ -1,0 +1,146 @@
+{
+ "kind": "howto",
+ "slug": "excel-find-duplicates-countif",
+ "pl": [
+  "Microsoft Excel tutorials",
+  "PLM9782FyPzxw"
+ ],
+ "title": "Find Duplicates in Excel 🔍 COUNTIF + IF Formula (Easy) #shorts",
+ "accent": [
+  0,
+  200,
+  120
+ ],
+ "accent2": [
+  255,
+  90,
+  90
+ ],
+ "sheet": {
+  "cols": [
+   {
+    "h": "Name",
+    "w": 300
+   },
+   {
+    "h": "Status",
+    "w": 420
+   }
+  ],
+  "rows": [
+   [
+    "Ali",
+    ""
+   ],
+   [
+    "Sara",
+    ""
+   ],
+   [
+    "Ali",
+    ""
+   ],
+   [
+    "Usman",
+    ""
+   ],
+   [
+    "Sara",
+    ""
+   ],
+   [
+    "Hina",
+    ""
+   ]
+  ],
+  "result_col": 1,
+  "cell": "B2",
+  "formula": "=IF(COUNTIF(A:A,A2)=1,\"Unique\",\"Duplicate\")",
+  "results": [
+   "Duplicate",
+   "Duplicate",
+   "Duplicate",
+   "Unique",
+   "Duplicate",
+   "Unique"
+  ]
+ },
+ "steps": [
+  {
+   "cap": "The Problem",
+   "sub": "Which names are entered twice?"
+  },
+  {
+   "cap": "Click B2 & Type",
+   "formula": "=IF(COUNTIF(A:A,A2)=1,\"Unique\",\"Duplicate\")",
+   "type": true,
+   "sel": 0,
+   "sub": "Count each name in the list"
+  },
+  {
+   "cap": "Press Enter",
+   "formula": "=IF(COUNTIF(A:A,A2)=1,\"Unique\",\"Duplicate\")",
+   "filled": 1,
+   "sel": 0,
+   "sub": "Ali appears 2 times → Duplicate"
+  },
+  {
+   "cap": "Drag Down",
+   "formula": "=IF(COUNTIF(A:A,A2)=1,\"Unique\",\"Duplicate\")",
+   "filled": "anim",
+   "sub": "Every row checked at once"
+  },
+  {
+   "cap": "Duplicates Found!",
+   "formula": "=IF(COUNTIF(A:A,A2)=1,\"Unique\",\"Duplicate\")",
+   "filled": "all",
+   "sub": "Ali & Sara are duplicates"
+  }
+ ],
+ "lines": [
+  "How to find duplicates in Excel with one formula!",
+  "Some names are entered twice. Let's find them.",
+  "In B2 type: IF, COUNTIF A colon A, comma A2, equals one, then Unique, else Duplicate.",
+  "Press Enter. Ali is a duplicate!",
+  "Drag it down for every row.",
+  "Done! Ali and Sara are duplicates.",
+  "Save this, and subscribe to Excel Nova for daily Excel tricks!"
+ ],
+ "thumb": {
+  "line1": "FIND",
+  "line2": "DUPLICATES",
+  "badge": "EXCEL TRICK"
+ },
+ "desc": [
+  "Find duplicates in Excel with one easy formula — COUNTIF counts each value in the list, and IF labels it Duplicate or Unique.",
+  "",
+  "1️⃣ Your list in A2:A7",
+  "2️⃣ In B2 type: =IF(COUNTIF(A:A,A2)=1,\"Unique\",\"Duplicate\")",
+  "3️⃣ Press Enter (Ali appears 2 times → Duplicate)",
+  "4️⃣ Drag the fill handle down to B7",
+  "5️⃣ Done: Ali and Sara are duplicates, Usman and Hina are unique",
+  "",
+  "A:A checks the whole column, so new names are checked too. Only want your list? Use $A$2:$A$7 instead. Quick highlight instead: Home → Conditional Formatting → Highlight Cells Rules → Duplicate Values."
+ ],
+ "hashtags": "#shorts #excel #exceltips #duplicates #countif #excelformula #excelnova",
+ "tags": [
+  "find duplicates in excel",
+  "excel duplicate formula",
+  "countif duplicates",
+  "if countif excel",
+  "highlight duplicates excel",
+  "microsoft excel",
+  "excelnova"
+ ],
+ "voice": "kokoro",
+ "outro": [
+  "Save this",
+  "for later!"
+ ],
+ "work_dir": ".",
+ "vo_dir": "./vo",
+ "out": "excel-find-duplicates-countif.mp4",
+ "thumb_v_out": "excel-find-duplicates-countif_thumbnail.jpg",
+ "description": "Find duplicates in Excel with one easy formula — COUNTIF counts each value in the list, and IF labels it Duplicate or Unique.\n\n1️⃣ Your list in A2:A7\n2️⃣ In B2 type: =IF(COUNTIF(A:A,A2)=1,\"Unique\",\"Duplicate\")\n3️⃣ Press Enter (Ali appears 2 times → Duplicate)\n4️⃣ Drag the fill handle down to B7\n5️⃣ Done: Ali and Sara are duplicates, Usman and Hina are unique\n\nA:A checks the whole column, so new names are checked too. Only want your list? Use $A$2:$A$7 instead. Quick highlight instead: Home → Conditional Formatting → Highlight Cells Rules → Duplicate Values.\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Microsoft Excel tutorials: https://www.youtube.com/playlist?list=PLM9782FyPzxw\n\n#shorts #excel #exceltips #duplicates #countif #excelformula #excelnova",
+ "playlist": "PLM9782FyPzxw"
+}

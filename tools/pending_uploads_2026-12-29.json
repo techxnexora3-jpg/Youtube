@@ -1,0 +1,111 @@
+{
+ "date": "2026-12-29",
+ "pending": [
+  {
+   "slug": "fix-ethernet-not-working",
+   "title": "Ethernet Not Working on Windows? Try These 5 Fixes 🔌 #shorts",
+   "playlist": "PLLixvGopgLnE",
+   "folder": "shorts/2026-12-29-fix-ethernet-not-working",
+   "description": "Ethernet (LAN cable) not working or \"Unidentified network\" on Windows 11 or Windows 10? Try these 5 fixes.\n\n1️⃣ Check the cable clicks in, try another cable and another port on the router\n2️⃣ Turn off the router for 30 seconds, turn it back on, then restart the PC\n3️⃣ Settings → Network & internet → Advanced network settings → find Ethernet → Enable\n4️⃣ Win + X → Device Manager → Network adapters → right-click your Ethernet adapter → Update driver (or Uninstall device → restart)\n5️⃣ Settings → Network & internet → Advanced network settings → Network reset → Reset now\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Computer Tips & Tricks: https://www.youtube.com/playlist?list=PLLixvGopgLnE\n\n#shorts #ethernet #nointernet #windows11 #pcfix #techtips #excelnova",
+   "tags": [
+    "ethernet not working windows 11",
+    "lan cable not working",
+    "unidentified network ethernet",
+    "ethernet driver",
+    "no internet fix",
+    "pc fix",
+    "excelnova"
+   ],
+   "voice": "kokoro",
+   "status": "pending"
+  },
+  {
+   "slug": "excel-find-duplicates-countif",
+   "title": "Find Duplicates in Excel 🔍 COUNTIF + IF Formula (Easy) #shorts",
+   "playlist": "PLM9782FyPzxw",
+   "folder": "shorts/2026-12-29-excel-find-duplicates-countif",
+   "description": "Find duplicates in Excel with one easy formula — COUNTIF counts each value in the list, and IF labels it Duplicate or Unique.\n\n1️⃣ Your list in A2:A7\n2️⃣ In B2 type: =IF(COUNTIF(A:A,A2)=1,\"Unique\",\"Duplicate\")\n3️⃣ Press Enter (Ali appears 2 times → Duplicate)\n4️⃣ Drag the fill handle down to B7\n5️⃣ Done: Ali and Sara are duplicates, Usman and Hina are unique\n\nA:A checks the whole column, so new names are checked too. Only want your list? Use $A$2:$A$7 instead. Quick highlight instead: Home → Conditional Formatting → Highlight Cells Rules → Duplicate Values.\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Microsoft Excel tutorials: https://www.youtube.com/playlist?list=PLM9782FyPzxw\n\n#shorts #excel #exceltips #duplicates #countif #excelformula #excelnova",
+   "tags": [
+    "find duplicates in excel",
+    "excel duplicate formula",
+    "countif duplicates",
+    "if countif excel",
+    "highlight duplicates excel",
+    "microsoft excel",
+    "excelnova"
+   ],
+   "voice": "kokoro",
+   "status": "pending"
+  },
+  {
+   "slug": "fix-pc-wont-shut-down",
+   "title": "PC Won't Shut Down? Try These 5 Fixes ⏻ #shorts",
+   "playlist": "PLLixvGopgLnE",
+   "folder": "shorts/2026-12-29-fix-pc-wont-shut-down",
+   "description": "Windows 11 or Windows 10 PC won't shut down, or gets stuck on \"Shutting down\"? Try these 5 fixes.\n\n1️⃣ Ctrl + Shift + Esc → Task Manager → right-click any frozen app → End task\n2️⃣ Right-click Start → Terminal → type shutdown /s /f /t 0 → Enter (forces apps to close and shuts down)\n3️⃣ Control Panel → Power Options → Choose what the power buttons do → Change settings that are currently unavailable → untick \"Turn on fast startup\" → Save changes\n4️⃣ Settings → Windows Update → Check for updates → install and restart\n5️⃣ Right-click Start → Terminal (Admin) → sfc /scannow → restart\n\nTotally frozen? Hold the power button for 10 seconds — but save your work first when you can.\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Computer Tips & Tricks: https://www.youtube.com/playlist?list=PLLixvGopgLnE\n\n#shorts #shutdown #windows11 #pcfix #windowstips #techtips #excelnova",
+   "tags": [
+    "pc won't shut down",
+    "windows 11 not shutting down",
+    "stuck on shutting down",
+    "shutdown command",
+    "fast startup",
+    "pc fix",
+    "excelnova"
+   ],
+   "voice": "kokoro",
+   "status": "pending"
+  },
+  {
+   "slug": "fix-sd-card-not-showing",
+   "title": "SD Card Not Showing Up? Try These 5 Fixes 💾 #shorts",
+   "playlist": "PLLixvGopgLnE",
+   "folder": "shorts/2026-12-29-fix-sd-card-not-showing",
+   "description": "SD card or memory card not showing up in File Explorer on Windows 11 or Windows 10? Try these 5 fixes.\n\n1️⃣ Take the card out, clean the gold contacts, put it back — or try another card reader or USB adapter\n2️⃣ Win + X → Disk Management → right-click the card → Change Drive Letter and Paths → Add → pick a letter → OK\n3️⃣ Win + X → Device Manager → find your card reader (Disk drives or Memory technology devices) → Update driver, or Uninstall → reinsert\n4️⃣ Card shows but won't open? Right-click Start → Terminal (Admin) → chkdsk E: /f (use your card's letter)\n5️⃣ Try the card in a phone or camera — if nothing reads it, the card may be damaged\n\n⚠️ Don't format the card if your photos are on it — formatting erases everything.\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Computer Tips & Tricks: https://www.youtube.com/playlist?list=PLLixvGopgLnE\n\n#shorts #sdcard #memorycard #windows11 #pcfix #techtips #excelnova",
+   "tags": [
+    "sd card not showing up",
+    "sd card not detected windows 11",
+    "memory card not showing",
+    "chkdsk sd card",
+    "pc fix",
+    "excelnova"
+   ],
+   "voice": "kokoro",
+   "status": "pending"
+  },
+  {
+   "slug": "powerpoint-loop-slideshow",
+   "title": "Loop a PowerPoint Slideshow 🔁 Play Automatically in 5 Steps #shorts",
+   "playlist": "PLWacXjacei-A",
+   "folder": "shorts/2026-12-29-powerpoint-loop-slideshow",
+   "description": "Make a PowerPoint slideshow loop and play automatically — perfect for shop screens, events and kiosks.\n\n1️⃣ Open the Slide Show tab\n2️⃣ Click Set Up Slide Show\n3️⃣ Tick \"Loop continuously until 'Esc'\" → OK\n4️⃣ Transitions tab → tick After → set 00:05 (5 seconds) → Apply To All\n5️⃣ Press F5 — the slideshow plays and loops until you press Esc\n\nWorks in PowerPoint 2016, 2019, 2021 and Microsoft 365.\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Microsoft PowerPoint tutorials: https://www.youtube.com/playlist?list=PLWacXjacei-A\n\n#shorts #powerpoint #powerpointtips #slideshow #presentation #officetips #excelnova",
+   "tags": [
+    "loop powerpoint slideshow",
+    "powerpoint play automatically",
+    "powerpoint loop until esc",
+    "auto advance slides",
+    "microsoft powerpoint tutorial",
+    "excelnova"
+   ],
+   "voice": "kokoro",
+   "status": "pending"
+  },
+  {
+   "slug": "fix-print-screen-not-working",
+   "title": "Print Screen Not Working? Try These 5 Fixes 📸 #shorts",
+   "playlist": "PLLixvGopgLnE",
+   "folder": "shorts/2026-12-29-fix-print-screen-not-working",
+   "description": "Print Screen (PrtSc) key not working on Windows 11 or Windows 10? Take screenshots again with these 5 fixes.\n\n1️⃣ Press Win + Shift + S to open the Snipping Tool and take a screenshot\n2️⃣ Settings → Accessibility → Keyboard → \"Use the Print screen key to open screen capture\" — turn it on (or off, to copy the full screen instead)\n3️⃣ On many laptops press Fn + PrtSc (or turn off Fn Lock)\n4️⃣ OneDrive, Dropbox or another screenshot app can take over the key — check their screenshot settings\n5️⃣ Microsoft Store → Library → Get updates (updates the Snipping Tool)\n\nFull-screen screenshot saved straight to Pictures → Screenshots: Win + PrtSc.\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Computer Tips & Tricks: https://www.youtube.com/playlist?list=PLLixvGopgLnE\n\n#shorts #printscreen #screenshot #windows11 #pcfix #techtips #excelnova",
+   "tags": [
+    "print screen not working",
+    "prtsc not working windows 11",
+    "screenshot not working",
+    "win shift s",
+    "snipping tool",
+    "pc fix",
+    "excelnova"
+   ],
+   "voice": "kokoro",
+   "status": "pending"
+  }
+ ]
+}
