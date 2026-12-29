@@ -2,6 +2,27 @@
  "date": "2026-12-29",
  "pending": [
   {
+   "slug": "fix-print-screen-not-working",
+   "title": "Print Screen Not Working? Try These 5 Fixes 📸 #shorts",
+   "playlist": "PLLixvGopgLnE",
+   "folder": "shorts/2026-12-29-fix-print-screen-not-working",
+   "description": "Print Screen (PrtSc) key not working on Windows 11 or Windows 10? Take screenshots again with these 5 fixes.\n\n1️⃣ Press Win + Shift + S to open the Snipping Tool and take a screenshot\n2️⃣ Settings → Accessibility → Keyboard → \"Use the Print screen key to open screen capture\" — turn it on (or off, to copy the full screen instead)\n3️⃣ On many laptops press Fn + PrtSc (or turn off Fn Lock)\n4️⃣ OneDrive, Dropbox or another screenshot app can take over the key — check their screenshot settings\n5️⃣ Microsoft Store → Library → Get updates (updates the Snipping Tool)\n\nFull-screen screenshot saved straight to Pictures → Screenshots: Win + PrtSc.\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Computer Tips & Tricks: https://www.youtube.com/playlist?list=PLLixvGopgLnE\n\n#shorts #printscreen #screenshot #windows11 #pcfix #techtips #excelnova",
+   "tags": [
+    "print screen not working",
+    "prtsc not working windows 11",
+    "screenshot not working",
+    "win shift s",
+    "snipping tool",
+    "pc fix",
+    "excelnova"
+   ],
+   "voice": "kokoro",
+   "status": "pending",
+   "note": "12-29: Zapier throttled + Buffer daily posting limit → upload first on 2026-12-30"
+  }
+ ],
+ "done": [
+  {
    "slug": "fix-ethernet-not-working",
    "title": "Ethernet Not Working on Windows? Try These 5 Fixes 🔌 #shorts",
    "playlist": "PLLixvGopgLnE",
@@ -17,7 +38,9 @@
     "excelnova"
    ],
    "voice": "kokoro",
-   "status": "pending"
+   "status": "published",
+   "id": "x_LEvy7AKbw",
+   "via": "zapier"
   },
   {
    "slug": "excel-find-duplicates-countif",
@@ -35,7 +58,9 @@
     "excelnova"
    ],
    "voice": "kokoro",
-   "status": "pending"
+   "status": "published",
+   "id": "mESfxf8HqSQ",
+   "via": "zapier"
   },
   {
    "slug": "fix-pc-wont-shut-down",
@@ -53,7 +78,9 @@
     "excelnova"
    ],
    "voice": "kokoro",
-   "status": "pending"
+   "status": "published",
+   "id": "924ewcCuLbY",
+   "via": "zapier"
   },
   {
    "slug": "fix-sd-card-not-showing",
@@ -70,7 +97,9 @@
     "excelnova"
    ],
    "voice": "kokoro",
-   "status": "pending"
+   "status": "published",
+   "id": "F5xRw_f4U2M",
+   "via": "zapier"
   },
   {
    "slug": "powerpoint-loop-slideshow",
@@ -87,25 +116,9 @@
     "excelnova"
    ],
    "voice": "kokoro",
-   "status": "pending"
-  },
-  {
-   "slug": "fix-print-screen-not-working",
-   "title": "Print Screen Not Working? Try These 5 Fixes 📸 #shorts",
-   "playlist": "PLLixvGopgLnE",
-   "folder": "shorts/2026-12-29-fix-print-screen-not-working",
-   "description": "Print Screen (PrtSc) key not working on Windows 11 or Windows 10? Take screenshots again with these 5 fixes.\n\n1️⃣ Press Win + Shift + S to open the Snipping Tool and take a screenshot\n2️⃣ Settings → Accessibility → Keyboard → \"Use the Print screen key to open screen capture\" — turn it on (or off, to copy the full screen instead)\n3️⃣ On many laptops press Fn + PrtSc (or turn off Fn Lock)\n4️⃣ OneDrive, Dropbox or another screenshot app can take over the key — check their screenshot settings\n5️⃣ Microsoft Store → Library → Get updates (updates the Snipping Tool)\n\nFull-screen screenshot saved straight to Pictures → Screenshots: Win + PrtSc.\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Computer Tips & Tricks: https://www.youtube.com/playlist?list=PLLixvGopgLnE\n\n#shorts #printscreen #screenshot #windows11 #pcfix #techtips #excelnova",
-   "tags": [
-    "print screen not working",
-    "prtsc not working windows 11",
-    "screenshot not working",
-    "win shift s",
-    "snipping tool",
-    "pc fix",
-    "excelnova"
-   ],
-   "voice": "kokoro",
-   "status": "pending"
+   "status": "published",
+   "id": "FIqwL1SI_E8",
+   "via": "zapier"
   }
  ]
 }
