@@ -217,12 +217,12 @@ Add a video: YouTube API `POST playlistItems?part=snippet` with `{"snippet":{"pl
 | 2026-12-29 | PC Won't Shut Down? Try These 5 Fixes ⏻ #shorts | ✅ Public 2026-12-29 — https://youtube.com/shorts/924ewcCuLbY (in playlist, vertical thumbnail verified; Kokoro) |
 | 2026-12-29 | SD Card Not Showing Up? Try These 5 Fixes 💾 #shorts | ✅ Public 2026-12-29 — https://youtube.com/shorts/F5xRw_f4U2M (in playlist, vertical thumbnail verified; Kokoro) |
 | 2026-12-29 | Loop a PowerPoint Slideshow 🔁 Play Automatically in 5 Steps #shorts | ✅ Public 2026-12-29 — https://youtube.com/shorts/FIqwL1SI_E8 (in playlist, vertical thumbnail verified; Kokoro) |
-| 2026-12-29 | Print Screen Not Working? Try These 5 Fixes 📸 #shorts | ⏳ pending upload — Kokoro (12-29: Zapier throttled after 5 + Buffer "daily posting limit" → upload FIRST on 12-30; the 12-30 run makes only 5 new) |
-| 2026-12-30 | HDMI No Sound on Windows? Try These 5 Fixes 🔊 #shorts | ⏳ pending upload — Kokoro |
-| 2026-12-30 | Make ONE Page Landscape in Word 📄 Easy Section Break Trick #shorts | ⏳ pending upload — Kokoro |
-| 2026-12-30 | File Won't Delete? Try These 5 Fixes 🗑️ #shorts | ⏳ pending upload — Kokoro |
-| 2026-12-30 | Add a YouTube Video to PowerPoint ▶️ Play It in Your Slides #shorts | ⏳ pending upload — Kokoro |
-| 2026-12-30 | Right Click Not Working? Try These 5 Fixes 🖱️ #shorts | ⏳ pending upload — Kokoro |
+| 2026-12-29 | Print Screen Not Working? Try These 5 Fixes 📸 #shorts | ✅ Public 2026-12-30 — https://youtube.com/shorts/D38impQ288c (in playlist, vertical thumbnail verified; Kokoro) |
+| 2026-12-30 | HDMI No Sound on Windows? Try These 5 Fixes 🔊 #shorts | ✅ Public 2026-12-30 — https://youtube.com/shorts/gV3SYBH5vhI (in playlist, vertical thumbnail verified; Kokoro) |
+| 2026-12-30 | Make ONE Page Landscape in Word 📄 Easy Section Break Trick #shorts | ✅ Public 2026-12-30 — https://youtube.com/shorts/ikFLYj_1E5I (in playlist, vertical thumbnail verified; Kokoro) |
+| 2026-12-30 | File Won't Delete? Try These 5 Fixes 🗑️ #shorts | ✅ Public 2026-12-30 — https://youtube.com/shorts/h8CUTBD5_68 (in playlist, vertical thumbnail verified; Kokoro) |
+| 2026-12-30 | Add a YouTube Video to PowerPoint ▶️ Play It in Your Slides #shorts | ✅ Public 2026-12-30 — https://youtube.com/shorts/IcGSMSzsU-M (in playlist, vertical thumbnail verified; Kokoro) |
+| 2026-12-30 | Right Click Not Working? Try These 5 Fixes 🖱️ #shorts | ⏳ pending upload — Kokoro (12-30: Zapier throttled after 5 + Buffer daily limit → upload FIRST on 12-31; the 12-31 run makes only 5 new) |
 
 ## Tools
 See `tools/README.md` — config-driven voice, video and thumbnail generators.
