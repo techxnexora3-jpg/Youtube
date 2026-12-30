@@ -1,0 +1,101 @@
+{
+ "kind": "list",
+ "slug": "fix-hdmi-no-sound",
+ "pl": [
+  "Computer Tips & Tricks",
+  "PLLixvGopgLnE"
+ ],
+ "title": "HDMI No Sound on Windows? Try These 5 Fixes 🔊 #shorts",
+ "accent": [
+  0,
+  200,
+  255
+ ],
+ "accent2": [
+  255,
+  80,
+  80
+ ],
+ "thumb_first": true,
+ "intro": [
+  "HDMI",
+  "NO SOUND?",
+  "5 fixes"
+ ],
+ "tips": [
+  [
+   "Output",
+   "Pick the TV as Output",
+   "Settings → System → Sound"
+  ],
+  [
+   "Replug",
+   "Replug the HDMI Cable",
+   "With the TV turned on"
+  ],
+  [
+   "TV volume",
+   "Check the TV Volume",
+   "Not muted, right input"
+  ],
+  [
+   "Driver",
+   "Update the Audio Driver",
+   "Device Manager"
+  ],
+  [
+   "Troubleshoot",
+   "Run the Sound Troubleshooter",
+   "Settings → Sound"
+  ]
+ ],
+ "lines": [
+  "HDMI connected, but no sound? Try these five fixes!",
+  "One. In sound settings, pick your TV as the output.",
+  "Two. Unplug and replug the HDMI cable, with the TV on.",
+  "Three. Check the TV volume is not muted.",
+  "Four. Update the display audio driver.",
+  "Five. Run the sound troubleshooter.",
+  "Which fix worked for you? Comment below, and subscribe to Excel Nova!"
+ ],
+ "outro": [
+  "Which fix",
+  "worked for you?"
+ ],
+ "thumb": {
+  "line1": "HDMI",
+  "line2": "NO SOUND?",
+  "badge": "5 FIXES",
+  "v_keys": [
+   "Pick the TV as Output"
+  ]
+ },
+ "desc": [
+  "Laptop or PC connected to a TV or monitor with HDMI, but no sound from the TV? Try these 5 fixes on Windows 11 or Windows 10.",
+  "",
+  "1️⃣ Settings → System → Sound → Output → choose your TV or monitor (or click the speaker icon on the taskbar → pick the output)",
+  "2️⃣ Turn the TV on first, then unplug and replug the HDMI cable (try another HDMI port too)",
+  "3️⃣ Check the TV's own volume is up, not muted, and set to the right HDMI input",
+  "4️⃣ Win + X → Device Manager → Sound, video and game controllers → right-click the Intel / NVIDIA / AMD High Definition Audio → Update driver",
+  "5️⃣ Settings → System → Sound → Troubleshoot common sound problems → Output devices",
+  "",
+  "Tip: updating the graphics driver from Intel, NVIDIA or AMD also updates the HDMI audio driver."
+ ],
+ "hashtags": "#shorts #hdmi #nosound #windows11 #pcfix #techtips #excelnova",
+ "tags": [
+  "hdmi no sound windows 11",
+  "hdmi no audio tv",
+  "laptop hdmi sound not working",
+  "hdmi audio driver",
+  "no sound fix",
+  "pc fix",
+  "excelnova"
+ ],
+ "voice": "kokoro",
+ "work_dir": ".",
+ "vo_dir": "./vo",
+ "out": "fix-hdmi-no-sound.mp4",
+ "thumb_v_out": "fix-hdmi-no-sound_thumbnail.jpg",
+ "description": "Laptop or PC connected to a TV or monitor with HDMI, but no sound from the TV? Try these 5 fixes on Windows 11 or Windows 10.\n\n1️⃣ Settings → System → Sound → Output → choose your TV or monitor (or click the speaker icon on the taskbar → pick the output)\n2️⃣ Turn the TV on first, then unplug and replug the HDMI cable (try another HDMI port too)\n3️⃣ Check the TV's own volume is up, not muted, and set to the right HDMI input\n4️⃣ Win + X → Device Manager → Sound, video and game controllers → right-click the Intel / NVIDIA / AMD High Definition Audio → Update driver\n5️⃣ Settings → System → Sound → Troubleshoot common sound problems → Output devices\n\nTip: updating the graphics driver from Intel, NVIDIA or AMD also updates the HDMI audio driver.\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Computer Tips & Tricks: https://www.youtube.com/playlist?list=PLLixvGopgLnE\n\n#shorts #hdmi #nosound #windows11 #pcfix #techtips #excelnova",
+ "playlist": "PLLixvGopgLnE"
+}

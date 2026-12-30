@@ -1,0 +1,100 @@
+{
+ "kind": "list",
+ "slug": "powerpoint-insert-youtube-video",
+ "pl": [
+  "Microsoft PowerPoint tutorials",
+  "PLWacXjacei-A"
+ ],
+ "title": "Add a YouTube Video to PowerPoint ▶️ Play It in Your Slides #shorts",
+ "accent": [
+  255,
+  60,
+  60
+ ],
+ "accent2": [
+  255,
+  200,
+  0
+ ],
+ "thumb_first": true,
+ "intro": [
+  "YOUTUBE VIDEO",
+  "IN POWERPOINT",
+  "5 steps"
+ ],
+ "tips": [
+  [
+   "Copy",
+   "Copy the YouTube Link",
+   "From the address bar"
+  ],
+  [
+   "Insert",
+   "Open the Insert Tab",
+   "Top ribbon"
+  ],
+  [
+   "Video",
+   "Video → Online Videos",
+   "Right side of Insert"
+  ],
+  [
+   "Paste",
+   "Paste the Link → Insert",
+   "Resize it on the slide"
+  ],
+  [
+   "F5",
+   "Press F5 → Click Play",
+   "Needs internet"
+  ]
+ ],
+ "lines": [
+  "Add a YouTube video to PowerPoint!",
+  "One. Copy the YouTube link.",
+  "Two. Open the insert tab.",
+  "Three. Click video, then online videos.",
+  "Four. Paste the link, and click insert.",
+  "Five. Press F5, and click play!",
+  "Try it in your next presentation, and subscribe to Excel Nova!"
+ ],
+ "outro": [
+  "Try it in your",
+  "next presentation!"
+ ],
+ "thumb": {
+  "line1": "YOUTUBE VIDEO",
+  "line2": "IN POWERPOINT",
+  "badge": "POWERPOINT",
+  "v_keys": [
+   "Video → Online Videos"
+  ]
+ },
+ "desc": [
+  "Insert a YouTube video into a PowerPoint slide and play it during your slideshow — no download needed.",
+  "",
+  "1️⃣ Open the video on YouTube and copy the link from the address bar",
+  "2️⃣ In PowerPoint, click the slide → Insert tab",
+  "3️⃣ Video → Online Videos (called Online Video in some versions)",
+  "4️⃣ Paste the link → Insert, then drag the corners to resize it",
+  "5️⃣ Press F5 to start the slideshow and click the video to play it",
+  "",
+  "The video streams from YouTube, so you need internet while presenting. Works in PowerPoint 2019, 2021 and Microsoft 365."
+ ],
+ "hashtags": "#shorts #powerpoint #powerpointtips #youtube #presentation #officetips #excelnova",
+ "tags": [
+  "insert youtube video in powerpoint",
+  "add youtube video to ppt",
+  "powerpoint online video",
+  "embed youtube in powerpoint",
+  "microsoft powerpoint tutorial",
+  "excelnova"
+ ],
+ "voice": "kokoro",
+ "work_dir": ".",
+ "vo_dir": "./vo",
+ "out": "powerpoint-insert-youtube-video.mp4",
+ "thumb_v_out": "powerpoint-insert-youtube-video_thumbnail.jpg",
+ "description": "Insert a YouTube video into a PowerPoint slide and play it during your slideshow — no download needed.\n\n1️⃣ Open the video on YouTube and copy the link from the address bar\n2️⃣ In PowerPoint, click the slide → Insert tab\n3️⃣ Video → Online Videos (called Online Video in some versions)\n4️⃣ Paste the link → Insert, then drag the corners to resize it\n5️⃣ Press F5 to start the slideshow and click the video to play it\n\nThe video streams from YouTube, so you need internet while presenting. Works in PowerPoint 2019, 2021 and Microsoft 365.\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Microsoft PowerPoint tutorials: https://www.youtube.com/playlist?list=PLWacXjacei-A\n\n#shorts #powerpoint #powerpointtips #youtube #presentation #officetips #excelnova",
+ "playlist": "PLWacXjacei-A"
+}

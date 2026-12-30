@@ -1,0 +1,101 @@
+{
+ "kind": "list",
+ "slug": "word-one-page-landscape",
+ "pl": [
+  "Microsoft Word tutorials",
+  "PLR8wZHwACII4"
+ ],
+ "title": "Make ONE Page Landscape in Word 📄 Easy Section Break Trick #shorts",
+ "accent": [
+  40,
+  120,
+  255
+ ],
+ "accent2": [
+  255,
+  200,
+  0
+ ],
+ "thumb_first": true,
+ "intro": [
+  "ONE PAGE",
+  "LANDSCAPE",
+  "in Word"
+ ],
+ "tips": [
+  [
+   "Breaks",
+   "Break Before the Page",
+   "Layout → Breaks → Next Page"
+  ],
+  [
+   "Breaks",
+   "Break After the Page",
+   "Layout → Breaks → Next Page"
+  ],
+  [
+   "Click",
+   "Click Inside That Page",
+   "It is its own section now"
+  ],
+  [
+   "Orientation",
+   "Orientation → Landscape",
+   "Layout tab"
+  ],
+  [
+   "Done",
+   "Only That Page Turns",
+   "The rest stays portrait"
+  ]
+ ],
+ "lines": [
+  "Make only one page landscape in Word!",
+  "One. Click at the start of the page. Layout, breaks, next page.",
+  "Two. Click at the end of that page. Add another next page break.",
+  "Three. Click anywhere inside that page.",
+  "Four. Layout, orientation, landscape.",
+  "Five. Only that page turns. The rest stays portrait!",
+  "Try it in your next document, and subscribe to Excel Nova!"
+ ],
+ "outro": [
+  "Try it in",
+  "your next document!"
+ ],
+ "thumb": {
+  "line1": "ONE PAGE",
+  "line2": "LANDSCAPE",
+  "badge": "WORD",
+  "v_keys": [
+   "Orientation → Landscape"
+  ]
+ },
+ "desc": [
+  "Make just one page landscape in Microsoft Word, and keep the other pages portrait — perfect for a wide table or chart.",
+  "",
+  "1️⃣ Click at the very start of the page → Layout → Breaks → Next Page",
+  "2️⃣ Click at the very end of that page → Layout → Breaks → Next Page",
+  "3️⃣ Click anywhere inside that page (it is now its own section)",
+  "4️⃣ Layout → Orientation → Landscape",
+  "5️⃣ Only that page turns landscape — the pages before and after stay portrait",
+  "",
+  "Quick way: select the content → Layout → Margins → Custom Margins → Landscape → Apply to: Selected text → OK. Press Ctrl + Shift + 8 to see the section breaks.",
+  "Works in Word 2016, 2019, 2021 and Microsoft 365."
+ ],
+ "hashtags": "#shorts #word #wordtips #msword #landscape #officetips #excelnova",
+ "tags": [
+  "one page landscape in word",
+  "word landscape one page",
+  "section break word",
+  "word page orientation",
+  "microsoft word tutorial",
+  "excelnova"
+ ],
+ "voice": "kokoro",
+ "work_dir": ".",
+ "vo_dir": "./vo",
+ "out": "word-one-page-landscape.mp4",
+ "thumb_v_out": "word-one-page-landscape_thumbnail.jpg",
+ "description": "Make just one page landscape in Microsoft Word, and keep the other pages portrait — perfect for a wide table or chart.\n\n1️⃣ Click at the very start of the page → Layout → Breaks → Next Page\n2️⃣ Click at the very end of that page → Layout → Breaks → Next Page\n3️⃣ Click anywhere inside that page (it is now its own section)\n4️⃣ Layout → Orientation → Landscape\n5️⃣ Only that page turns landscape — the pages before and after stay portrait\n\nQuick way: select the content → Layout → Margins → Custom Margins → Landscape → Apply to: Selected text → OK. Press Ctrl + Shift + 8 to see the section breaks.\nWorks in Word 2016, 2019, 2021 and Microsoft 365.\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Microsoft Word tutorials: https://www.youtube.com/playlist?list=PLR8wZHwACII4\n\n#shorts #word #wordtips #msword #landscape #officetips #excelnova",
+ "playlist": "PLR8wZHwACII4"
+}
