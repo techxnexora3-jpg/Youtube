@@ -2,6 +2,27 @@
  "date": "2026-12-31",
  "pending": [
   {
+   "slug": "fix-mouse-cursor-disappeared",
+   "title": "Mouse Cursor Disappeared? Try These 5 Fixes 🖱️ #shorts",
+   "playlist": "PLLixvGopgLnE",
+   "folder": "shorts/2026-12-31-fix-mouse-cursor-disappeared",
+   "description": "Mouse pointer or cursor disappeared on Windows 11 or Windows 10? Use the keyboard (Tab, arrow keys, Enter) and try these 5 fixes.\n\n1️⃣ Laptop: press Fn + the touchpad key (often F5, F6, F7 or F9 — it has a touchpad icon)\n2️⃣ Win + I → Bluetooth & devices → Touchpad → turn Touchpad On\n3️⃣ Unplug the mouse and plug it into another USB port (wireless: change the battery, replug the receiver)\n4️⃣ Win + X → Device Manager → Mice and other pointing devices → right-click → Update driver\n5️⃣ Win + R → main.cpl → Pointer Options → tick \"Show location of pointer when I press the CTRL key\" → OK → press Ctrl to find it\n\nStill gone? Restart the PC — Win + X → U → R.\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Computer Tips & Tricks: https://www.youtube.com/playlist?list=PLLixvGopgLnE\n\n#shorts #mousecursor #touchpad #windows11 #pcfix #techtips #excelnova",
+   "tags": [
+    "mouse cursor disappeared windows 11",
+    "cursor not showing",
+    "touchpad not working",
+    "mouse pointer missing",
+    "show pointer location",
+    "pc fix",
+    "excelnova"
+   ],
+   "voice": "kokoro",
+   "status": "pending",
+   "note": "12-31: Zapier throttled after 5; Buffer refused at 12:59 UTC (daily posting limit). Try Buffer just after midnight Riyadh (21:05 UTC) — else upload FIRST on 2027-01-01"
+  }
+ ],
+ "done": [
+  {
    "slug": "fix-right-click-not-working",
    "title": "Right Click Not Working? Try These 5 Fixes 🖱️ #shorts",
    "playlist": "PLLixvGopgLnE",
@@ -17,9 +38,10 @@
     "excelnova"
    ],
    "voice": "kokoro",
-   "status": "pending",
+   "status": "published",
    "note": "backlog from 2026-12-30 — upload FIRST via BUFFER (owner 2026-12-30, rule 28), then the other 5 via Zapier",
-   "gateway": "buffer"
+   "id": "0yakuXZCX20",
+   "via": "zapier"
   },
   {
    "slug": "fix-speakers-crackling",
@@ -37,7 +59,9 @@
     "excelnova"
    ],
    "voice": "kokoro",
-   "status": "pending"
+   "status": "published",
+   "id": "ExN2wXKLK5w",
+   "via": "zapier"
   },
   {
    "slug": "google-sheets-compare-two-columns",
@@ -54,7 +78,9 @@
     "excelnova"
    ],
    "voice": "kokoro",
-   "status": "pending"
+   "status": "published",
+   "id": "WMDoVOv8suc",
+   "via": "zapier"
   },
   {
    "slug": "fix-windows-key-not-working",
@@ -72,7 +98,9 @@
     "excelnova"
    ],
    "voice": "kokoro",
-   "status": "pending"
+   "status": "published",
+   "id": "aYIv3HiQiho",
+   "via": "zapier"
   },
   {
    "slug": "powerpoint-screen-recording",
@@ -89,25 +117,9 @@
     "excelnova"
    ],
    "voice": "kokoro",
-   "status": "pending"
-  },
-  {
-   "slug": "fix-mouse-cursor-disappeared",
-   "title": "Mouse Cursor Disappeared? Try These 5 Fixes 🖱️ #shorts",
-   "playlist": "PLLixvGopgLnE",
-   "folder": "shorts/2026-12-31-fix-mouse-cursor-disappeared",
-   "description": "Mouse pointer or cursor disappeared on Windows 11 or Windows 10? Use the keyboard (Tab, arrow keys, Enter) and try these 5 fixes.\n\n1️⃣ Laptop: press Fn + the touchpad key (often F5, F6, F7 or F9 — it has a touchpad icon)\n2️⃣ Win + I → Bluetooth & devices → Touchpad → turn Touchpad On\n3️⃣ Unplug the mouse and plug it into another USB port (wireless: change the battery, replug the receiver)\n4️⃣ Win + X → Device Manager → Mice and other pointing devices → right-click → Update driver\n5️⃣ Win + R → main.cpl → Pointer Options → tick \"Show location of pointer when I press the CTRL key\" → OK → press Ctrl to find it\n\nStill gone? Restart the PC — Win + X → U → R.\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Computer Tips & Tricks: https://www.youtube.com/playlist?list=PLLixvGopgLnE\n\n#shorts #mousecursor #touchpad #windows11 #pcfix #techtips #excelnova",
-   "tags": [
-    "mouse cursor disappeared windows 11",
-    "cursor not showing",
-    "touchpad not working",
-    "mouse pointer missing",
-    "show pointer location",
-    "pc fix",
-    "excelnova"
-   ],
-   "voice": "kokoro",
-   "status": "pending"
+   "status": "published",
+   "id": "SmLWfm49tsk",
+   "via": "zapier"
   }
  ]
 }

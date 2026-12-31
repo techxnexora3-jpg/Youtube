@@ -1,26 +1,6 @@
 {
  "date": "2026-12-30",
- "pending": [
-  {
-   "slug": "fix-right-click-not-working",
-   "title": "Right Click Not Working? Try These 5 Fixes 🖱️ #shorts",
-   "playlist": "PLLixvGopgLnE",
-   "folder": "shorts/2026-12-30-fix-right-click-not-working",
-   "description": "Right click not working on the desktop or in File Explorer on Windows 11 or Windows 10? Try these 5 fixes.\n\n1️⃣ Ctrl + Shift + Esc → Task Manager → right-click Windows Explorer → Restart\n2️⃣ Settings → Bluetooth & devices → Mouse → Primary mouse button → Left\n3️⃣ Laptop: Settings → Bluetooth & devices → Touchpad → Taps → tick \"Tap with two fingers to right-click\" and \"Press the lower right corner of the touchpad to right-click\"\n4️⃣ Shift + F10 (or the Menu key) opens the right-click menu with the keyboard\n5️⃣ Right-click Start → Terminal (Admin) → sfc /scannow → restart\n\nMouse button itself broken? Try another mouse or USB port to check.\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Computer Tips & Tricks: https://www.youtube.com/playlist?list=PLLixvGopgLnE\n\n#shorts #rightclick #windows11 #pcfix #windowstips #techtips #excelnova",
-   "tags": [
-    "right click not working windows 11",
-    "right click not working on desktop",
-    "touchpad right click",
-    "mouse right click fix",
-    "shift f10",
-    "pc fix",
-    "excelnova"
-   ],
-   "voice": "kokoro",
-   "status": "pending",
-   "note": "12-30: Zapier throttled after 5 + Buffer daily posting limit → upload FIRST on 2026-12-31"
-  }
- ],
+ "pending": [],
  "done": [
   {
    "slug": "fix-print-screen-not-working",
@@ -119,6 +99,27 @@
    "voice": "kokoro",
    "status": "published",
    "id": "IcGSMSzsU-M",
+   "via": "zapier"
+  },
+  {
+   "slug": "fix-right-click-not-working",
+   "title": "Right Click Not Working? Try These 5 Fixes 🖱️ #shorts",
+   "playlist": "PLLixvGopgLnE",
+   "folder": "shorts/2026-12-30-fix-right-click-not-working",
+   "description": "Right click not working on the desktop or in File Explorer on Windows 11 or Windows 10? Try these 5 fixes.\n\n1️⃣ Ctrl + Shift + Esc → Task Manager → right-click Windows Explorer → Restart\n2️⃣ Settings → Bluetooth & devices → Mouse → Primary mouse button → Left\n3️⃣ Laptop: Settings → Bluetooth & devices → Touchpad → Taps → tick \"Tap with two fingers to right-click\" and \"Press the lower right corner of the touchpad to right-click\"\n4️⃣ Shift + F10 (or the Menu key) opens the right-click menu with the keyboard\n5️⃣ Right-click Start → Terminal (Admin) → sfc /scannow → restart\n\nMouse button itself broken? Try another mouse or USB port to check.\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Computer Tips & Tricks: https://www.youtube.com/playlist?list=PLLixvGopgLnE\n\n#shorts #rightclick #windows11 #pcfix #windowstips #techtips #excelnova",
+   "tags": [
+    "right click not working windows 11",
+    "right click not working on desktop",
+    "touchpad right click",
+    "mouse right click fix",
+    "shift f10",
+    "pc fix",
+    "excelnova"
+   ],
+   "voice": "kokoro",
+   "status": "published",
+   "note": "published 2026-12-31 (Buffer refused, went via Zapier)",
+   "id": "0yakuXZCX20",
    "via": "zapier"
   }
  ]
