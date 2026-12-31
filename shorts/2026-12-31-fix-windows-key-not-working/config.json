@@ -1,0 +1,101 @@
+{
+ "kind": "list",
+ "slug": "fix-windows-key-not-working",
+ "pl": [
+  "Computer Tips & Tricks",
+  "PLLixvGopgLnE"
+ ],
+ "title": "Windows Key Not Working? Try These 5 Fixes ⊞ #shorts",
+ "accent": [
+  0,
+  160,
+  255
+ ],
+ "accent2": [
+  255,
+  80,
+  80
+ ],
+ "thumb_first": true,
+ "intro": [
+  "WINDOWS KEY",
+  "NOT WORKING?",
+  "5 fixes"
+ ],
+ "tips": [
+  [
+   "Fn + Win",
+   "Check the Win Lock Key",
+   "Gaming keyboards lock it"
+  ],
+  [
+   "Task Manager",
+   "Restart Windows Explorer",
+   "Ctrl + Shift + Esc"
+  ],
+  [
+   "Filter Keys",
+   "Turn Off Filter Keys",
+   "Settings → Accessibility"
+  ],
+  [
+   "Driver",
+   "Update the Keyboard Driver",
+   "Device Manager → Keyboards"
+  ],
+  [
+   "sfc /scannow",
+   "Repair System Files",
+   "Terminal (Admin)"
+  ]
+ ],
+ "lines": [
+  "Windows key not working? Try these five fixes!",
+  "One. Check the windows lock key on your keyboard.",
+  "Two. Restart Windows Explorer in Task Manager.",
+  "Three. Turn off filter keys.",
+  "Four. Update the keyboard driver.",
+  "Five. Run S F C scan now as admin.",
+  "Which fix worked for you? Comment below, and subscribe to Excel Nova!"
+ ],
+ "outro": [
+  "Which fix",
+  "worked for you?"
+ ],
+ "thumb": {
+  "line1": "WINDOWS KEY",
+  "line2": "NOT WORKING?",
+  "badge": "5 FIXES",
+  "v_keys": [
+   "Check the Win Lock Key"
+  ]
+ },
+ "desc": [
+  "Windows key (Start key) not working on Windows 11 or Windows 10 — Win + R, Win + E and the Start menu do nothing? Try these 5 fixes.",
+  "",
+  "1️⃣ Many gaming keyboards and laptops have a Win Lock key — press Fn + Win, or turn off \"Game mode\" on the keyboard",
+  "2️⃣ Ctrl + Shift + Esc → Task Manager → right-click Windows Explorer → Restart",
+  "3️⃣ Settings → Accessibility → Keyboard → Filter keys → Off",
+  "4️⃣ Right-click Start → Device Manager → Keyboards → right-click your keyboard → Update driver (or Uninstall device → restart)",
+  "5️⃣ Right-click Start → Terminal (Admin) → sfc /scannow → restart",
+  "",
+  "Quick check: try another keyboard — if the Win key works there, your keyboard is the problem."
+ ],
+ "hashtags": "#shorts #windowskey #keyboard #windows11 #pcfix #techtips #excelnova",
+ "tags": [
+  "windows key not working",
+  "start button key not working windows 11",
+  "win lock key",
+  "windows key disabled",
+  "keyboard fix",
+  "pc fix",
+  "excelnova"
+ ],
+ "voice": "kokoro",
+ "work_dir": ".",
+ "vo_dir": "./vo",
+ "out": "fix-windows-key-not-working.mp4",
+ "thumb_v_out": "fix-windows-key-not-working_thumbnail.jpg",
+ "description": "Windows key (Start key) not working on Windows 11 or Windows 10 — Win + R, Win + E and the Start menu do nothing? Try these 5 fixes.\n\n1️⃣ Many gaming keyboards and laptops have a Win Lock key — press Fn + Win, or turn off \"Game mode\" on the keyboard\n2️⃣ Ctrl + Shift + Esc → Task Manager → right-click Windows Explorer → Restart\n3️⃣ Settings → Accessibility → Keyboard → Filter keys → Off\n4️⃣ Right-click Start → Device Manager → Keyboards → right-click your keyboard → Update driver (or Uninstall device → restart)\n5️⃣ Right-click Start → Terminal (Admin) → sfc /scannow → restart\n\nQuick check: try another keyboard — if the Win key works there, your keyboard is the problem.\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Computer Tips & Tricks: https://www.youtube.com/playlist?list=PLLixvGopgLnE\n\n#shorts #windowskey #keyboard #windows11 #pcfix #techtips #excelnova",
+ "playlist": "PLLixvGopgLnE"
+}

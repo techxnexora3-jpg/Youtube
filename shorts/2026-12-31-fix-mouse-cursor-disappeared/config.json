@@ -1,0 +1,101 @@
+{
+ "kind": "list",
+ "slug": "fix-mouse-cursor-disappeared",
+ "pl": [
+  "Computer Tips & Tricks",
+  "PLLixvGopgLnE"
+ ],
+ "title": "Mouse Cursor Disappeared? Try These 5 Fixes 🖱️ #shorts",
+ "accent": [
+  180,
+  100,
+  255
+ ],
+ "accent2": [
+  255,
+  80,
+  80
+ ],
+ "thumb_first": true,
+ "intro": [
+  "MOUSE CURSOR",
+  "DISAPPEARED?",
+  "5 fixes"
+ ],
+ "tips": [
+  [
+   "Fn key",
+   "Turn the Touchpad Back On",
+   "Fn + touchpad key"
+  ],
+  [
+   "Settings",
+   "Check Touchpad Settings",
+   "Bluetooth & devices → Touchpad"
+  ],
+  [
+   "USB",
+   "Replug the Mouse",
+   "Try another USB port"
+  ],
+  [
+   "Driver",
+   "Update the Mouse Driver",
+   "Device Manager"
+  ],
+  [
+   "Ctrl",
+   "Find It with Ctrl",
+   "Show pointer location"
+  ]
+ ],
+ "lines": [
+  "Mouse cursor disappeared? Try these five fixes!",
+  "One. On a laptop, press F N and the touchpad key.",
+  "Two. Check the touchpad is turned on in settings.",
+  "Three. Replug the mouse, or try another U S B port.",
+  "Four. Update the mouse driver.",
+  "Five. Turn on show pointer location, then press control.",
+  "Which fix worked for you? Comment below, and subscribe to Excel Nova!"
+ ],
+ "outro": [
+  "Which fix",
+  "worked for you?"
+ ],
+ "thumb": {
+  "line1": "MOUSE CURSOR",
+  "line2": "DISAPPEARED?",
+  "badge": "5 FIXES",
+  "v_keys": [
+   "Turn the Touchpad Back On"
+  ]
+ },
+ "desc": [
+  "Mouse pointer or cursor disappeared on Windows 11 or Windows 10? Use the keyboard (Tab, arrow keys, Enter) and try these 5 fixes.",
+  "",
+  "1️⃣ Laptop: press Fn + the touchpad key (often F5, F6, F7 or F9 — it has a touchpad icon)",
+  "2️⃣ Win + I → Bluetooth & devices → Touchpad → turn Touchpad On",
+  "3️⃣ Unplug the mouse and plug it into another USB port (wireless: change the battery, replug the receiver)",
+  "4️⃣ Win + X → Device Manager → Mice and other pointing devices → right-click → Update driver",
+  "5️⃣ Win + R → main.cpl → Pointer Options → tick \"Show location of pointer when I press the CTRL key\" → OK → press Ctrl to find it",
+  "",
+  "Still gone? Restart the PC — Win + X → U → R."
+ ],
+ "hashtags": "#shorts #mousecursor #touchpad #windows11 #pcfix #techtips #excelnova",
+ "tags": [
+  "mouse cursor disappeared windows 11",
+  "cursor not showing",
+  "touchpad not working",
+  "mouse pointer missing",
+  "show pointer location",
+  "pc fix",
+  "excelnova"
+ ],
+ "voice": "kokoro",
+ "work_dir": ".",
+ "vo_dir": "./vo",
+ "out": "fix-mouse-cursor-disappeared.mp4",
+ "thumb_v_out": "fix-mouse-cursor-disappeared_thumbnail.jpg",
+ "description": "Mouse pointer or cursor disappeared on Windows 11 or Windows 10? Use the keyboard (Tab, arrow keys, Enter) and try these 5 fixes.\n\n1️⃣ Laptop: press Fn + the touchpad key (often F5, F6, F7 or F9 — it has a touchpad icon)\n2️⃣ Win + I → Bluetooth & devices → Touchpad → turn Touchpad On\n3️⃣ Unplug the mouse and plug it into another USB port (wireless: change the battery, replug the receiver)\n4️⃣ Win + X → Device Manager → Mice and other pointing devices → right-click → Update driver\n5️⃣ Win + R → main.cpl → Pointer Options → tick \"Show location of pointer when I press the CTRL key\" → OK → press Ctrl to find it\n\nStill gone? Restart the PC — Win + X → U → R.\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Computer Tips & Tricks: https://www.youtube.com/playlist?list=PLLixvGopgLnE\n\n#shorts #mousecursor #touchpad #windows11 #pcfix #techtips #excelnova",
+ "playlist": "PLLixvGopgLnE"
+}

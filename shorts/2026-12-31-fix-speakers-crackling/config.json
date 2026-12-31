@@ -1,0 +1,101 @@
+{
+ "kind": "list",
+ "slug": "fix-speakers-crackling",
+ "pl": [
+  "Computer Tips & Tricks",
+  "PLLixvGopgLnE"
+ ],
+ "title": "Speakers Crackling or Buzzing? Try These 5 Fixes 🔈 #shorts",
+ "accent": [
+  255,
+  140,
+  0
+ ],
+ "accent2": [
+  255,
+  80,
+  80
+ ],
+ "thumb_first": true,
+ "intro": [
+  "SPEAKERS",
+  "CRACKLING?",
+  "5 fixes"
+ ],
+ "tips": [
+  [
+   "Format",
+   "Change the Audio Format",
+   "24 bit, 48000 Hz"
+  ],
+  [
+   "Enhancements",
+   "Turn Off Audio Enhancements",
+   "Speaker → Properties"
+  ],
+  [
+   "Driver",
+   "Update the Audio Driver",
+   "Device Manager"
+  ],
+  [
+   "Cable",
+   "Check the Cable & Port",
+   "Try another jack or USB port"
+  ],
+  [
+   "Troubleshoot",
+   "Run the Sound Troubleshooter",
+   "Settings → Sound"
+  ]
+ ],
+ "lines": [
+  "Speakers crackling or buzzing? Try these five fixes!",
+  "One. Change the audio format to 24 bit, 48000 hertz.",
+  "Two. Turn off audio enhancements.",
+  "Three. Update the audio driver.",
+  "Four. Check the cable, and try another port.",
+  "Five. Run the sound troubleshooter.",
+  "Which fix worked for you? Comment below, and subscribe to Excel Nova!"
+ ],
+ "outro": [
+  "Which fix",
+  "worked for you?"
+ ],
+ "thumb": {
+  "line1": "SPEAKERS",
+  "line2": "CRACKLING?",
+  "badge": "5 FIXES",
+  "v_keys": [
+   "Change the Audio Format"
+  ]
+ },
+ "desc": [
+  "Speakers or headphones crackling, popping or buzzing on Windows 11 or Windows 10? Try these 5 fixes.",
+  "",
+  "1️⃣ Settings → System → Sound → click your speaker → Format → choose 24 bit, 48000 Hz (Studio Quality) — or try 16 bit, 44100 Hz",
+  "2️⃣ Same page → Audio enhancements → Off",
+  "3️⃣ Win + X → Device Manager → Sound, video and game controllers → right-click your audio device → Update driver",
+  "4️⃣ Push the cable in fully, try another audio jack or USB port, and keep phones away from the speaker wire",
+  "5️⃣ Settings → System → Sound → Troubleshoot common sound problems → Output devices",
+  "",
+  "Crackling only on Bluetooth? Move closer to the PC and turn off other Bluetooth devices nearby."
+ ],
+ "hashtags": "#shorts #speakers #crackling #windows11 #pcfix #techtips #excelnova",
+ "tags": [
+  "speakers crackling windows 11",
+  "audio crackling fix",
+  "speaker buzzing pc",
+  "headphones crackling",
+  "audio enhancements",
+  "pc fix",
+  "excelnova"
+ ],
+ "voice": "kokoro",
+ "work_dir": ".",
+ "vo_dir": "./vo",
+ "out": "fix-speakers-crackling.mp4",
+ "thumb_v_out": "fix-speakers-crackling_thumbnail.jpg",
+ "description": "Speakers or headphones crackling, popping or buzzing on Windows 11 or Windows 10? Try these 5 fixes.\n\n1️⃣ Settings → System → Sound → click your speaker → Format → choose 24 bit, 48000 Hz (Studio Quality) — or try 16 bit, 44100 Hz\n2️⃣ Same page → Audio enhancements → Off\n3️⃣ Win + X → Device Manager → Sound, video and game controllers → right-click your audio device → Update driver\n4️⃣ Push the cable in fully, try another audio jack or USB port, and keep phones away from the speaker wire\n5️⃣ Settings → System → Sound → Troubleshoot common sound problems → Output devices\n\nCrackling only on Bluetooth? Move closer to the PC and turn off other Bluetooth devices nearby.\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Computer Tips & Tricks: https://www.youtube.com/playlist?list=PLLixvGopgLnE\n\n#shorts #speakers #crackling #windows11 #pcfix #techtips #excelnova",
+ "playlist": "PLLixvGopgLnE"
+}

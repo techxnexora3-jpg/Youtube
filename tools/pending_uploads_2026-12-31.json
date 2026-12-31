@@ -1,0 +1,113 @@
+{
+ "date": "2026-12-31",
+ "pending": [
+  {
+   "slug": "fix-right-click-not-working",
+   "title": "Right Click Not Working? Try These 5 Fixes 🖱️ #shorts",
+   "playlist": "PLLixvGopgLnE",
+   "folder": "shorts/2026-12-30-fix-right-click-not-working",
+   "description": "Right click not working on the desktop or in File Explorer on Windows 11 or Windows 10? Try these 5 fixes.\n\n1️⃣ Ctrl + Shift + Esc → Task Manager → right-click Windows Explorer → Restart\n2️⃣ Settings → Bluetooth & devices → Mouse → Primary mouse button → Left\n3️⃣ Laptop: Settings → Bluetooth & devices → Touchpad → Taps → tick \"Tap with two fingers to right-click\" and \"Press the lower right corner of the touchpad to right-click\"\n4️⃣ Shift + F10 (or the Menu key) opens the right-click menu with the keyboard\n5️⃣ Right-click Start → Terminal (Admin) → sfc /scannow → restart\n\nMouse button itself broken? Try another mouse or USB port to check.\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Computer Tips & Tricks: https://www.youtube.com/playlist?list=PLLixvGopgLnE\n\n#shorts #rightclick #windows11 #pcfix #windowstips #techtips #excelnova",
+   "tags": [
+    "right click not working windows 11",
+    "right click not working on desktop",
+    "touchpad right click",
+    "mouse right click fix",
+    "shift f10",
+    "pc fix",
+    "excelnova"
+   ],
+   "voice": "kokoro",
+   "status": "pending",
+   "note": "backlog from 2026-12-30 — upload FIRST via BUFFER (owner 2026-12-30, rule 28), then the other 5 via Zapier",
+   "gateway": "buffer"
+  },
+  {
+   "slug": "fix-speakers-crackling",
+   "title": "Speakers Crackling or Buzzing? Try These 5 Fixes 🔈 #shorts",
+   "playlist": "PLLixvGopgLnE",
+   "folder": "shorts/2026-12-31-fix-speakers-crackling",
+   "description": "Speakers or headphones crackling, popping or buzzing on Windows 11 or Windows 10? Try these 5 fixes.\n\n1️⃣ Settings → System → Sound → click your speaker → Format → choose 24 bit, 48000 Hz (Studio Quality) — or try 16 bit, 44100 Hz\n2️⃣ Same page → Audio enhancements → Off\n3️⃣ Win + X → Device Manager → Sound, video and game controllers → right-click your audio device → Update driver\n4️⃣ Push the cable in fully, try another audio jack or USB port, and keep phones away from the speaker wire\n5️⃣ Settings → System → Sound → Troubleshoot common sound problems → Output devices\n\nCrackling only on Bluetooth? Move closer to the PC and turn off other Bluetooth devices nearby.\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Computer Tips & Tricks: https://www.youtube.com/playlist?list=PLLixvGopgLnE\n\n#shorts #speakers #crackling #windows11 #pcfix #techtips #excelnova",
+   "tags": [
+    "speakers crackling windows 11",
+    "audio crackling fix",
+    "speaker buzzing pc",
+    "headphones crackling",
+    "audio enhancements",
+    "pc fix",
+    "excelnova"
+   ],
+   "voice": "kokoro",
+   "status": "pending"
+  },
+  {
+   "slug": "google-sheets-compare-two-columns",
+   "title": "Compare Two Columns in Google Sheets ✅ Match or No Match (IF Formula) #shorts",
+   "playlist": "PLcC74oyr1w_I",
+   "folder": "shorts/2026-12-31-google-sheets-compare-two-columns",
+   "description": "Compare two columns in Google Sheets with one easy IF formula — find every row where the two lists don't match.\nWorks the same way in Microsoft Excel.\n\n1️⃣ List 1 in A2:A7, List 2 in B2:B7\n2️⃣ In C2 type: =IF(A2=B2,\"Match\",\"No Match\")\n3️⃣ Press Enter (Ali = Ali → Match)\n4️⃣ Drag the fill handle down to C7\n5️⃣ Done: Sarah and Zaraa are spelled differently → No Match\n\nNote: the = check ignores capital letters (ali = Ali). For an exact, case-sensitive check use =IF(EXACT(A2,B2),\"Match\",\"No Match\").\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Microsoft Office tutorials: https://www.youtube.com/playlist?list=PLcC74oyr1w_I\n\n#shorts #googlesheets #spreadsheet #ifformula #comparecolumns #officetips #excelnova",
+   "tags": [
+    "compare two columns google sheets",
+    "google sheets match two columns",
+    "if formula google sheets",
+    "compare two lists excel",
+    "google sheets formula",
+    "excelnova"
+   ],
+   "voice": "kokoro",
+   "status": "pending"
+  },
+  {
+   "slug": "fix-windows-key-not-working",
+   "title": "Windows Key Not Working? Try These 5 Fixes ⊞ #shorts",
+   "playlist": "PLLixvGopgLnE",
+   "folder": "shorts/2026-12-31-fix-windows-key-not-working",
+   "description": "Windows key (Start key) not working on Windows 11 or Windows 10 — Win + R, Win + E and the Start menu do nothing? Try these 5 fixes.\n\n1️⃣ Many gaming keyboards and laptops have a Win Lock key — press Fn + Win, or turn off \"Game mode\" on the keyboard\n2️⃣ Ctrl + Shift + Esc → Task Manager → right-click Windows Explorer → Restart\n3️⃣ Settings → Accessibility → Keyboard → Filter keys → Off\n4️⃣ Right-click Start → Device Manager → Keyboards → right-click your keyboard → Update driver (or Uninstall device → restart)\n5️⃣ Right-click Start → Terminal (Admin) → sfc /scannow → restart\n\nQuick check: try another keyboard — if the Win key works there, your keyboard is the problem.\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Computer Tips & Tricks: https://www.youtube.com/playlist?list=PLLixvGopgLnE\n\n#shorts #windowskey #keyboard #windows11 #pcfix #techtips #excelnova",
+   "tags": [
+    "windows key not working",
+    "start button key not working windows 11",
+    "win lock key",
+    "windows key disabled",
+    "keyboard fix",
+    "pc fix",
+    "excelnova"
+   ],
+   "voice": "kokoro",
+   "status": "pending"
+  },
+  {
+   "slug": "powerpoint-screen-recording",
+   "title": "Record Your Screen with PowerPoint 🎥 Free Screen Recorder #shorts",
+   "playlist": "PLWacXjacei-A",
+   "folder": "shorts/2026-12-31-powerpoint-screen-recording",
+   "description": "Record your screen for free with PowerPoint's built-in screen recorder — no extra app needed.\n\n1️⃣ Open PowerPoint → Insert tab\n2️⃣ Click Screen Recording (right side of the Insert tab)\n3️⃣ Click Select Area and drag a box around what you want to record (Audio and Record Pointer are on by default)\n4️⃣ Click Record — press Windows + Shift + Q to stop\n5️⃣ The video lands on your slide → right-click it → Save Media As → saves an MP4 file\n\nWorks in PowerPoint 2016, 2019, 2021 and Microsoft 365 on Windows.\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Microsoft PowerPoint tutorials: https://www.youtube.com/playlist?list=PLWacXjacei-A\n\n#shorts #powerpoint #screenrecording #powerpointtips #screenrecorder #officetips #excelnova",
+   "tags": [
+    "record screen with powerpoint",
+    "powerpoint screen recording",
+    "free screen recorder windows",
+    "how to record screen on pc",
+    "microsoft powerpoint tutorial",
+    "excelnova"
+   ],
+   "voice": "kokoro",
+   "status": "pending"
+  },
+  {
+   "slug": "fix-mouse-cursor-disappeared",
+   "title": "Mouse Cursor Disappeared? Try These 5 Fixes 🖱️ #shorts",
+   "playlist": "PLLixvGopgLnE",
+   "folder": "shorts/2026-12-31-fix-mouse-cursor-disappeared",
+   "description": "Mouse pointer or cursor disappeared on Windows 11 or Windows 10? Use the keyboard (Tab, arrow keys, Enter) and try these 5 fixes.\n\n1️⃣ Laptop: press Fn + the touchpad key (often F5, F6, F7 or F9 — it has a touchpad icon)\n2️⃣ Win + I → Bluetooth & devices → Touchpad → turn Touchpad On\n3️⃣ Unplug the mouse and plug it into another USB port (wireless: change the battery, replug the receiver)\n4️⃣ Win + X → Device Manager → Mice and other pointing devices → right-click → Update driver\n5️⃣ Win + R → main.cpl → Pointer Options → tick \"Show location of pointer when I press the CTRL key\" → OK → press Ctrl to find it\n\nStill gone? Restart the PC — Win + X → U → R.\n\n💬 Did this help? Tell me in the comments!\n🔔 Subscribe to ExcelNova for daily Excel, Office & PC tips!\n▶ More Computer Tips & Tricks: https://www.youtube.com/playlist?list=PLLixvGopgLnE\n\n#shorts #mousecursor #touchpad #windows11 #pcfix #techtips #excelnova",
+   "tags": [
+    "mouse cursor disappeared windows 11",
+    "cursor not showing",
+    "touchpad not working",
+    "mouse pointer missing",
+    "show pointer location",
+    "pc fix",
+    "excelnova"
+   ],
+   "voice": "kokoro",
+   "status": "pending"
+  }
+ ]
+}

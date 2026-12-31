@@ -223,6 +223,11 @@ Add a video: YouTube API `POST playlistItems?part=snippet` with `{"snippet":{"pl
 | 2026-12-30 | File Won't Delete? Try These 5 Fixes 🗑️ #shorts | ✅ Public 2026-12-30 — https://youtube.com/shorts/h8CUTBD5_68 (in playlist, vertical thumbnail verified; Kokoro) |
 | 2026-12-30 | Add a YouTube Video to PowerPoint ▶️ Play It in Your Slides #shorts | ✅ Public 2026-12-30 — https://youtube.com/shorts/IcGSMSzsU-M (in playlist, vertical thumbnail verified; Kokoro) |
 | 2026-12-30 | Right Click Not Working? Try These 5 Fixes 🖱️ #shorts | ⏳ pending upload — Kokoro (12-30: Zapier throttled after 5 + Buffer daily limit → upload FIRST on 12-31; the 12-31 run makes only 5 new) |
+| 2026-12-31 | Speakers Crackling or Buzzing? Try These 5 Fixes 🔈 #shorts | ⏳ pending upload — Kokoro |
+| 2026-12-31 | Compare Two Columns in Google Sheets ✅ Match or No Match (IF Formula) #shorts | ⏳ pending upload — Kokoro |
+| 2026-12-31 | Windows Key Not Working? Try These 5 Fixes ⊞ #shorts | ⏳ pending upload — Kokoro |
+| 2026-12-31 | Record Your Screen with PowerPoint 🎥 Free Screen Recorder #shorts | ⏳ pending upload — Kokoro |
+| 2026-12-31 | Mouse Cursor Disappeared? Try These 5 Fixes 🖱️ #shorts | ⏳ pending upload — Kokoro |
 
 ## Tools
 See `tools/README.md` — config-driven voice, video and thumbnail generators.
