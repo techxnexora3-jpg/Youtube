@@ -228,6 +228,10 @@ Add a video: YouTube API `POST playlistItems?part=snippet` with `{"snippet":{"pl
 | 2026-12-31 | Windows Key Not Working? Try These 5 Fixes ⊞ #shorts | ✅ Public 2026-12-31 — https://youtube.com/shorts/aYIv3HiQiho (in playlist, vertical thumbnail verified; Kokoro) |
 | 2026-12-31 | Record Your Screen with PowerPoint 🎥 Free Screen Recorder #shorts | ✅ Public 2026-12-31 — https://youtube.com/shorts/SmLWfm49tsk (in playlist, vertical thumbnail verified; Kokoro) |
 | 2026-12-31 | Mouse Cursor Disappeared? Try These 5 Fixes 🖱️ #shorts | ⏳ pending upload — Kokoro (12-31: Zapier throttled after 5, Buffer refused → Buffer retry 00:05 Riyadh, else FIRST on 01-01) |
+| 2027-01-01 | Screen Keeps Turning Off? Try These 5 Fixes 🖥️ #shorts | ⏳ pending upload — Kokoro |
+| 2027-01-01 | Find Missing Names in Excel 🔍 Compare Two Lists with COUNTIF #shorts | ⏳ pending upload — Kokoro |
+| 2027-01-01 | Make PowerPoint File Smaller 📉 Compress Pictures in 5 Steps #shorts | ⏳ pending upload — Kokoro |
+| 2027-01-01 | USB Write Protected? Try These 5 Fixes 🔒 #shorts | ⏳ pending upload — Kokoro |
 
 ## Tools
 See `tools/README.md` — config-driven voice, video and thumbnail generators.
