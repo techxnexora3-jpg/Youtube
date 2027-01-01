@@ -16,7 +16,9 @@
     "excelnova"
    ],
    "voice": "kokoro",
-   "status": "pending"
+   "status": "published",
+   "video_id": "feqBM_x0Fio",
+   "via": "zapier"
   },
   {
    "slug": "excel-find-missing-names-countif",
@@ -34,7 +36,9 @@
     "excelnova"
    ],
    "voice": "kokoro",
-   "status": "pending"
+   "status": "published",
+   "video_id": "1YibP0gFeDk",
+   "via": "zapier"
   },
   {
    "slug": "powerpoint-compress-pictures",
@@ -51,7 +55,9 @@
     "excelnova"
    ],
    "voice": "kokoro",
-   "status": "pending"
+   "status": "published",
+   "video_id": "hv-4I_mLFmg",
+   "via": "zapier"
   },
   {
    "slug": "fix-usb-write-protected",
@@ -69,7 +75,9 @@
     "excelnova"
    ],
    "voice": "kokoro",
-   "status": "pending"
+   "status": "published",
+   "video_id": "_MLGT5zp1fA",
+   "via": "zapier"
   }
  ],
  "note": "12-31 backlog fix-mouse-cursor-disappeared uploaded first today (aY5ag0x33Xk)"

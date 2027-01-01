@@ -17,8 +17,10 @@
     "excelnova"
    ],
    "voice": "kokoro",
-   "status": "pending",
-   "note": "12-31: Zapier throttled after 5; Buffer refused at 12:59 UTC (daily posting limit). Try Buffer just after midnight Riyadh (21:05 UTC) — else upload FIRST on 2027-01-01"
+   "status": "published",
+   "note": "12-31: Zapier throttled after 5; Buffer refused at 12:59 UTC (daily posting limit). Try Buffer just after midnight Riyadh (21:05 UTC) — else upload FIRST on 2027-01-01",
+   "video_id": "aY5ag0x33Xk",
+   "via": "zapier 2027-01-01"
   }
  ],
  "done": [
